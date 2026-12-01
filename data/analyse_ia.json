@@ -33052,6 +33052,1882 @@
    "impact": "mineur",
    "resume": "Amélioration de l'arrêt et de l'explication de la dictée vocale.",
    "le": "2026-11-25T06:01:23Z"
+  },
+  "63717d5caf845c28": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Les revues de code locales respectent désormais votre fichier REVIEW.md à la racine du dépôt.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "9b0f4670d083c65b": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Possibilité d'arrêter un agent spécifique au sein d'un workflow sans interrompre les autres.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "3b7cb4eb8f8320f5": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Identification précise de l'erreur 429 lorsque la limite de dépenses est atteinte.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "494ed9efe246ca64": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Optimisation du parser PowerShell pour éviter l'exécution simultanée de deux processus lents.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "af1764e7c9b3dfc3": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Notification en cas d'expiration d'un message en attente d'une autre session.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "4635509c5b18f6e2": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Avertissement sur la perte possible de modifications de fichiers non poussées lors de la reprise d'un sous-agent.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "6e69eab1d1bebcef": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Affichage de la liste des exécutions lors de la validation d'un plugin.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "3e586a42059b714c": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Nouvel onglet pour lister et gérer les plugins intégrés et les restrictions d'organisation.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "410939dc2eb13620": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Les modules peuvent désormais envoyer leurs propres événements vers un collecteur OpenTelemetry.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "78009cb489991435": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Amélioration des détails JSON pour la validation des noms enregistrés par les modules.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "b4878cc50e26d5b9": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Meilleure distinction des tours de parole initiés par l'utilisateur lors de l'utilisation de modules.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "e85ddde5bf9e8f34": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Possibilité pour un module d'injecter un prompt immédiatement sans attendre la fin du tour actuel.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "75f35b402a4e2781": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Les modules peuvent désormais personnaliser l'étiquette du menu des commandes slash.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "51267f665baf148f": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Gestion de la fin de session pour les modules lors d'un redémarrage ou d'une désinstallation.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "2a902b8b9aff4cea": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Persistance accrue des données de module lors des reprises, forks ou réécritures de l'historique.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "9d3b84618cafb85a": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Amélioration du rendu visuel des lignes personnalisées par les modules dans le terminal.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "57af2f7dab608ce9": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Possibilité pour les modules d'ajouter et de lire des lignes de session nommées.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "37c2aa75e09b45f3": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Les modules peuvent désormais dessiner des composants interactifs réutilisables.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "926eda265b67fd69": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Ajout d'options de terminal et de sandbox pour l'exécution de processus via les modules.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "cc31df7ecf87f604": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Nouvelles capacités réseau pour les modules : streaming HTTP, base64 et gestion des timeouts.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "e6431aa2327e9050": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Ajout d'une méthode de nettoyage pour libérer les ressources des commandes et agents enregistrés.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "2ce9ed8ddde1304d": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Les modules peuvent désormais lire le contenu d'autres sessions sauvegardées.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "e7e8e96cdd0d8f17": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Accès facilité pour les modules aux messages de la session en cours depuis la dernière compaction.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "5b76c71e7e9884d6": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Nouveau mode de rendu permettant aux modules d'expliquer visuellement les demandes de permission.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "a2c51727b932e6b3": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Contrôle avancé de la conversation pour les modules : reprise, nettoyage ou branchement.",
+   "le": "2026-12-01T06:03:41Z"
+  },
+  "16a9a41a28288e4b": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Nouveaux événements de session permettent aux mods de bloquer certaines commandes comme /resume ou /clear.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "13715e52e4b8c7a0": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Les mods peuvent désormais suivre l'état de session (occupé, en attente, inactif) via de nouveaux événements.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "d26c4e81003a9e0a": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Les caractères de ponctuation comme '/' ou '?' peuvent désormais servir de raccourcis pour les boutons des mods.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "a774d3f6292ba8de": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Nouveau contrôle des touches du clavier pour les mods afin de gérer les interactions dans le terminal.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "9dbed06eb277ba8a": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Ajout de la gestion de version pour les fichiers, permettant des écritures sécurisées via un système de comparaison.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "445fe06dff6d1b3c": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Extension des capacités de gestion de fichiers pour les mods (renommer, copier, suppression).",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "9e7916e628906ff3": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Sécurisation des modifications de données stockées par les mods grâce à la vérification de version.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "b8102cb92154daa8": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Les outils enregistrés par les mods peuvent désormais définir des propriétés comme la sécurité ou le mode lecture seule.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "0d506024137129e1": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Les outils des mods peuvent désormais renvoyer du contenu textuel ou des images pour enrichir les réponses.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "26a32b3419804b1c": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Possibilité pour les mods de personnaliser l'exemple de prompt et de désactiver les suggestions d'exemples.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "a00dfdeee4b83082": {
+   "version": "2.1.333",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Meilleure visibilité sur l'utilisation du cache de prompt pour optimiser les coûts et la performance.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "c16c20a35aaf7263": {
+   "version": "2.1.333",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Les mods peuvent désormais lire les réponses du modèle en streaming, mot par mot.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "cec935a8139d0d75": {
+   "version": "2.1.333",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Support du format JSON et du raisonnement étendu (thinking) pour les appels de modèles par les mods.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "04117b5dd85f1fd9": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Permet aux processus en ligne de commande d'attendre la fin des tâches des mods avant de s'arrêter.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "a1973b122ec292e7": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Identification plus précise de l'origine des appels pour améliorer la fiabilité des tests de mods.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "5f34642d923fe88f": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Les mods peuvent consulter l'état des permissions, des serveurs MCP et du focus du terminal.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "dc8592c3de223724": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Les mods peuvent désormais lister les plugins chargés dans leur état système.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "fb3e5a414bd4479b": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Meilleur contrôle des notifications (toasts) pour les mods : position, remplacement ou suppression.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "50150e3878b170e3": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Les mods peuvent désormais attendre la fermeture d'un volet d'interface pour récupérer une valeur.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "23016fc9f528fa1f": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Support du streaming pour les fonctions fournies par les mods.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "bff8478e2969e43c": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Identification précise de l'agent ou de l'outil à l'origine d'un événement pour les hooks.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "1ee5b293feb6b1a7": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Affichage dans l'interface des mods qui utilisent une fonction spécifique fournie par un autre mod.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "44bcb62b0e09ca57": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction d'un bug de perte de données en sortie de commande lors de l'utilisation de pipes sur macOS/Linux.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "02000d65f0299f28": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Évite les attentes interminables de Claude si une commande comme 'git status' est trop lente.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "fd4fca892aaaba61": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction des blocages lors de la lecture de gros fichiers ou de résultats MCP volumineux.",
+   "le": "2026-12-01T06:03:50Z"
+  },
+  "fa982936fd9f195e": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Correction d'un blocage de 5 minutes lors de l'utilisation de serveurs MCP HTTP sans flux de réponse.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "85c1ba5ace66ae0a": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "majeur",
+   "resume": "Résolution d'une fuite de mémoire et d'une utilisation CPU excessive sur Linux lors de builds intensifs.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "f647229333ef7b22": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des erreurs de modèle lors du lancement ou de la reprise de sessions en arrière-plan.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "ca19065194555447": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Amélioration de la gestion des serveurs de langage de plugins qui s'arrêtent ou restent silencieux.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "445c7569b3fe7bb5": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction des commandes '!' qui bloquaient en mode cloud/headless lors d'une attente de saisie.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "9e10bfccdf51be26": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Protection contre les boucles infinies de réveil causées par des hooks de type asyncRewake.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "8204b74248257a62": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction des sorties silencieuses de Claude Code lorsque le sandbox ne peut pas démarrer.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "19ea773445812dc8": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction d'un bug où une réponse arrêtée pouvait se relancer lors d'un redémarrage de session.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "46883bcfa788a693": {
+   "version": "2.1.333",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Correction du comptage des pull requests créées via l'API GitHub dans les sessions.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "17fc91d818312912": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction du rapport du niveau d'effort de la conversation aux hooks après un changement de modèle.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "05e8d4a3a83860d4": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Correction d'un conflit de descriptions d'outils entre sous-agents et serveurs MCP de même nom.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "9bf0c2cbc8b34356": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Amélioration de la gestion des certificats mTLS et des messages d'erreur HTTP 400.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "da877e24285e8b0b": {
+   "version": "2.1.333",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Ajout de tentatives automatiques lors du changement de modèle si l'API est surchargée.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "84fa7677a9392807": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de l'envoi de requêtes fantômes lors de la reprise de sessions interrompues.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "4bbde1080fbff69d": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Correction des erreurs d'authentification cloud (AWS/GCP) lors de l'annulation d'une session.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "27650e02290d57ed": {
+   "version": "2.1.333",
+   "domaine": "autre",
+   "impact": "notable",
+   "resume": "Correction de la commande '/rewind' qui pouvait supprimer par erreur un fichier manquant.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "7f5e81450853355b": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction d'un problème de changement de répertoire de travail après un redémarrage.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "948c5c1b170501c1": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Correction de l'échec des hooks de fin de session pour les plugins chargés depuis un ZIP.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "0f69449f0a550c39": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de l'envoi de messages sans le résultat de l'outil lors d'une interruption (Echap).",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "a25657c9bcc7a414": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Résolution des conflits lors de l'installation simultanée de plugins via le marketplace.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "6cf1f4bb6e6ff464": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction du blocage de la saisie sur Windows/WSL quand le presse-papier ne répond pas.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "fce48e062e1840a7": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Windows : Correction d'une utilisation CPU excessive lors de la suppression de dossiers surveillés.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "339469711bf6e928": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Windows : Correction du refus d'exécution d'outils sur certains lecteurs réseau ou virtuels.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "00693e54d00ce3d7": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'ignorance des paramètres de langue dans les chats en lecture seule.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "f0ca4e1467d2dafb": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Remote Control : Correction de la consommation CPU élevée et des problèmes de reconnexion.",
+   "le": "2026-12-01T06:04:00Z"
+  },
+  "f99569d2c0e0d451": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage du défilement du terminal et des invites de permission sur Windows.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "aa9cd161fee6bcf6": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction des outils de liste de tâches et de résumé proposés inutilement aux sous-agents.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "5f43e6352e9c0b69": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction des mentions @ qui attachaient de mauvais fichiers après un changement de dossier.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "7ce0baa122e7f054": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Le plan de travail ne disparaît plus après une fonction Rewind dans l'application desktop.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "4252162f2f9c80c6": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Correction des hooks FileChanged qui ne détectaient qu'un seul fichier sur plusieurs.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "c4015102e57bc447": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction de la lenteur de frappe dans la vue agents lors de sessions avec de longs prompts.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "7de22a84d10a5b6b": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Réduction de l'utilisation CPU liée à la surveillance des fichiers dans certains cas d'inactivité.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "aafeaee5b46358db": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du rafraîchissement continu de la ligne de dictation vocale avec les lecteurs d'écran.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "5613b8f0a1044285": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction de la consommation CPU élevée dans les dossiers de plugins contenant beaucoup de fichiers.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "2eacce13b93b758d": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction d'une fuite de mémoire causée par des sorties massives de serveurs ou de hooks.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "1aa219bc21d8c43c": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des problèmes de lecture/écriture et de boucles infinies dans les boîtes de réception d'équipe.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "54a3b01c4d9f436e": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Correction de l'importation des serveurs MCP depuis Claude Desktop vers WSL.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "4bbb44582cbf7de5": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction d'un script de workflow consommant trop de mémoire en boucle de connexion.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "533a591c4e6f2872": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Réduction de la consommation mémoire liée à l'activation des logs OpenTelemetry.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "b8d7516906445631": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction d'un gel et d'une hausse de mémoire lors de la publication de diagnostics par un serveur de langage.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "e4f1a92191241a1c": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction d'un gel lors de l'ouverture de transcriptions sur des fichiers avec de nombreux diagnostics.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "d48d4b02282401a7": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Amélioration de la fiabilité de la dictation vocale lors des pauses ou pressions de touches.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "a239841556cce0c1": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "majeur",
+   "resume": "Correction d'une faille où la dictation pouvait être exécutée directement comme commande shell.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "d9aecd8c0b04dcfa": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des avertissements et de la vue plein écran sur les terminaux étroits.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "91d10dae8523f1a0": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction du crash de la commande remote-control et de son état de connexion.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "c3d2a35203333597": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de la perte de statut et de résumé des sessions cloud après une compaction.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "4af6001e1060f0e5": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Correction de l'ignorance des en-têtes de configuration sur Windows avec certains caractères.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "33b43a4bcc2f94bd": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de la corruption de fichiers UTF-16LE lors des opérations d'édition.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "d4108aa45838ffe1": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du spinner de session qui restait bloqué lors de l'utilisation de hooks de compaction.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "2644dfe68455f31f": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'écran blanc d'un coéquipier lors de l'exécution de commandes ou appels MCP longs.",
+   "le": "2026-12-01T06:04:08Z"
+  },
+  "d9c563693678572e": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction d'un bug où des tâches supprimées réapparaissaient lors de suppressions groupées.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "a0205736ee4d36ea": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Évite l'exécution en double d'un outil MCP distant lors du passage d'une session en arrière-plan.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "65afb677abf7b18f": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Notification ajoutée quand les règles d'autorisation automatique ne peuvent pas être sauvegardées.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "cb25a6cba3fca877": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction d'une demande de permission réseau inutile sur macOS lors de sessions Google Cloud.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "e5a28ea721d7d235": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Correction d'un rapport erroné de résultat vide pour les outils MCP en lecture seule.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "56e8acd19c568791": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Réduction de la consommation de mémoire lors de la lecture simultanée de plusieurs grandes images.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "1bff8fda5c6d2f47": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Empêche la perte des messages saisis pendant que Claude travaille lors de la fermeture de l'outil.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "6fc3f3b280cb3a84": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction d'un bug lançant une copie inutile d'un agent de workflow lors d'un message.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "abe6a386f217f682": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du lancement de Claude Desktop sur Windows qui ne montrait pas la fenêtre.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "4a3850068c569dd8": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Amélioration de la précision des messages concernant l'état et les rôles des équipes d'agents.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "da708f7fffc75120": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage erroné de certaines sessions cloud comme étant hors ligne.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "e344753f96e4ed84": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Claude Code réessaie désormais l'envoi de messages en cas de courte interruption de service.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "e092baf8e560ffca": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction d'une erreur de décompression des réponses en streaming derrière certains proxys.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "ab4d91f3cf44f47b": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction d'un crash sur Windows lié à certains logiciels de sécurité.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "97f3e4b541aa996f": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction des blocages de requêtes sur Google Cloud en cas d'absence de credentials.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "aee3d1f831975cb1": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Réduction des questions répétitives de Claude après la création d'un nouvel artefact.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "28a290c81a36a510": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Suppression d'un avertissement inutile concernant le marketplace des plugins.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "ee6bb7434cd6191f": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction d'un gel de l'interface lors de recherches Grep massives avec des règles de lecture restreintes.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "efb23240e70d8d8c": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction d'un gel causé par des erreurs 400 trop volumineuses contenant des images ou PDF.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "3db7f9d744a85222": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'onglet Code qui semblait inactif après une commande /goal.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "b69c233e06cb6879": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "L'onglet Code affiche désormais les notifications de fin de tâche sans nécessiter de rechargement.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "f965c8bbf608171e": {
+   "version": "2.1.333",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Amélioration de la précision des résumés Git et de l'état des pull requests.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "2a3c782e459f42e4": {
+   "version": "2.1.333",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Correction de l'utilisation inappropriée de certains modèles pour les requêtes de fond.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "e2c3a9127b9eec41": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des chemins de fichiers dans les sessions de coworking cloud.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "bc9693d3d93dc7e7": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction des diffs Bash sur Linux pour inclure les changements dans les dossiers recréés.",
+   "le": "2026-12-01T06:04:16Z"
+  },
+  "622b4ce3c12de2cb": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des messages d'instruction concernant l'archivage des sessions cloud.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "6a240f407ba5a417": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction d'un gel du terminal Linux lors de manipulations massives de dossiers dans un dépôt Git.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "c960e9db9cf76ace": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Suppression d'une pause inutile après l'exécution de commandes sandboxées sur Linux.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "b616c1e64bca46e0": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Correction de l'installation incomplète des dépendances optionnelles lors de l'ajout de plugins.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "9fc6e593d00f72a2": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Résolution d'un conflit de noms entre dossiers de compétences de plugins avec un nouvel avertissement.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "61e7c305ed26ce36": {
+   "version": "2.1.333",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Les descriptions des outils envoyées au modèle sont désormais actualisées après un changement de mode.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "31716dbbae27e03b": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Réduction de la consommation mémoire élevée lors de l'utilisation de gros résultats MCP ou commandes.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "76e54994c741d390": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage de textes internes de l'application dans divers scénarios d'erreur.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "dcfd48e3199a242c": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Correction des problèmes de renouvellement de session AWS Bedrock après authentification.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "7aec82ac157b5f6b": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des échecs Git sur les runners auto-hébergés lors du renouvellement de jeton.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "f962565331268443": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la suggestion de fichiers masquée après l'exécution d'un sous-agent.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "eb43a006185cce13": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la recherche d'historique (ctrl+r) pour les caractères accentués ou non latins.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "0cd6e6e2618d542d": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'un plantage en mode plein écran lors de la réduction de longs résultats d'outils.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "97e9e64faa36378a": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du raccourci ctrl+x pour le changement de focus entre les panneaux ouverts.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "669e37457296c916": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de l'affichage vide dans le terminal de claude remote-control lors de transferts de messages.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "cfe37e09cb2a3bf4": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Correction d'un écrasement de paramètres lors de l'utilisation de hooks de modification de config.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "e30f4d7bb8814ba4": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Réduction de l'usage CPU élevé lié à la surveillance de dossiers très volumineux ou actifs.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "481454a153ebde6e": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction des processus shell qui restent actifs et consomment du CPU après la fermeture de Claude.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "3dfc99ecc3bc5b52": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des sessions en arrière-plan qui ne s'arrêtent jamais après la fin d'une tâche.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "ce2592b761278cab": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Réduction de l'écriture inutile de logs par remote-control quand aucun changement n'est détecté.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "23398781e0def365": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'un plantage lors de l'affichage de blocs de code côte à côte avec du texte long.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "784da4ef25031c74": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de divers clignotements visuels et erreurs de couleurs lors de l'affichage des réponses.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "5c01313ebefef887": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la fermeture automatique du navigateur après dix minutes ou à la sortie de Claude.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "631e4c72af338af4": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la perte de visibilité des blocs de code ou des prompts lors du défilement.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "cd05b51617a79515": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction du répertoire de travail ignoré lors du lancement de sous-agents.",
+   "le": "2026-12-01T06:04:25Z"
+  },
+  "97a837513975c4c8": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Réduction de l'attente lors de l'édition de diffs Bash dans les très grands dépôts Git.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "3f9b4e6240ef7f27": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Meilleur diagnostic des erreurs de permission de sandbox sur macOS.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "d56270d4dd950234": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Optimisation de la consommation de mémoire vive dans le terminal et l'historique d'usage.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "aac565f91cf25539": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Affichage plus fluide des longs diffs pour les lecteurs d'écran et sans coloration syntaxique.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "ded02059c5decfd4": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Amélioration de la réactivité PowerShell et des hooks Git Bash sur Windows.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "4b3229bb94da3917": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Meilleure réactivité de la saisie pendant l'exécution d'outils dans les sessions complexes.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "eb049dc69625d6e6": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Accélération du collage d'images sous Windows.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "3d2158fb8d44df1b": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Logs d'erreur plus précis pour les échecs de démarrage en arrière-plan.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "28a894572eec5d46": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Meilleure réactivité des touches (Esc, Ctrl+C) lors de grosses écritures de fichiers.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "23b74cd351054790": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Calcul des diffs de fichiers plus rapide, surtout pour les réécritures massives.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "c24c8c17c2a76e04": {
+   "version": "2.1.333",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Gestion plus fine du retrait des images trop volumineuses refusées par l'API.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "7ef6b0139ec44665": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Gestion des tentatives de mise à jour des plugins Git sur Windows en cas de fichier verrouillé.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "a59958e50879a0eb": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "La limite de taille des fichiers uploadés via l'outil Artifact passe de 20 à 32 MiB.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "0434f9f681ab68e8": {
+   "version": "2.1.333",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Messages d'erreur plus clairs pour la configuration des régions Amazon Bedrock.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "db16df03e3224aff": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Validation des plugins plus détaillée concernant l'enregistrement des commandes et outils.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "3062de8bc1fd90c4": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Information ajoutée quand le bouton de la commande /diff n'inclut pas de fichier.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "cb02e2c9bcf2176c": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Accélération de l'exécution quand les mods chargés ne correspondent pas aux appels.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "49883b6ab7294df4": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Saisie au clavier plus rapide lors de l'utilisation de mods avec des hooks de saisie.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "d756762bfba6ef95": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Chargement plus rapide des mods au démarrage et lors de la validation.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "97c7378189e042f5": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Vérification de type plus rapide pour les mods possédant de nombreux sélecteurs d'outils.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "da416080c1e78cfd": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Alerte de validation pour les hooks de clé UI pouvant interférer avec la touche Entrée.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "6e243006f36af27d": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "L'autorisation de session via claude.ai reste stable après un rafraîchissement de connexion.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "5e59eaf781d61a75": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Possibilité pour un mod de décliner la notification de fermeture d'un ticket.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "0857f483c1c7b949": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Arrêt automatique des processus en arrière-plan quand l'hôte se ferme.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "12ec248995ed4ef9": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction de la syntaxe pour les listes d'outils autorisés via les arguments de lancement.",
+   "le": "2026-12-01T06:04:34Z"
+  },
+  "59166f8ce10e6c3c": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Les fichiers et résultats d'outils ne sont plus réattachés après compaction, permettant à Claude de les relire si besoin.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "2641ffed6abc3312": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Le Code Mode est désormais compatible avec le traçage OpenTelemetry pour un suivi détaillé de chaque appel d'outil.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "a3eba7879ee40784": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Le partage d'équipe via /team-onboarding est désormais limité aux sessions sur votre compte claude.ai.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "6035e1283a98bb36": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Le plugin 'You should know' peut désormais réutiliser des sujets abordés précédemment, même avec des mots différents.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "24e39b8265459e8a": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Sur Linux, le hook de fin de session ferme désormais aussi les programmes lancés en arrière-plan.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "3d88b5ef8b84268e": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Sur macOS, les recherches find et grep ignorent désormais les dossiers système Library/Containers et Group Containers.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "b4fc01ce5610af53": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "L'ajout de serveurs MCP via Claude Desktop sur WSL gère mieux les chemins Windows et précise le fichier de config utilisé.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "7010420c2a0147cd": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "La barre de progression et les indicateurs visuels deviennent des plugins désactivables via /plugin.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "5c1c104982bee98a": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Les éléments cosmétiques comme /stickers ou le spinner nécessitent désormais que leurs plugins soient actifs.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "92783842c7967f0c": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Les messages d'erreur indiquent désormais précisément le nom du plugin concerné.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "406fa32d8394e708": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Le changement de format de /compact peut casser les modifications (mods) qui s'appuient sur son affichage.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "408cbf02730133f6": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Les hooks de pièces jointes conservent leurs modifications lors d'une reprise de session sans redemander l'autorisation.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "aa011e239c00df84": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Le texte du spinner et les mots de fin de tour sont désormais un module désactivable via /plugin.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "22f4fb64a7116e94": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Le module de verbes s'applique désormais aussi au SDK, Desktop et aux extensions IDE.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "161c389fbd471561": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Les réponses aux commandes mentionnent désormais uniquement le plugin qui les a générées.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "cf05684f6aff8295": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Ajout d'un paramètre pour tester une nouvelle apparence du panneau Claude Code.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "290525eb150edbec": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Une note indique désormais dans la conversation quand un modèle de secours est utilisé.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "15a2715f444d7773": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Notification ajoutée quand Claude écrase un fichier que l'éditeur ne peut pas afficher.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "f303068c5765ff31": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "[VSCode] Alerte ajoutée lorsqu'un serveur MCP demande une saisie impossible à afficher dans le panneau.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "33b593f9756bcd32": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "[VSCode] Nouveaux boutons pour gérer les messages en attente provenant d'autres sessions.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "a179be3a0a762fc2": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "[VSCode] Ajout d'un lien de connexion direct en cas d'expiration de la session via la passerelle.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "67c9187b9983e4f8": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Amélioration de l'accessibilité du mode terminal pour les lecteurs d'écran.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "b5ddedcee87a6b6f": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "[VSCode] Correction d'un bug où la fenêtre de connexion s'ouvrait avant la fin de la déconnexion.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "8e9be9264b9af00d": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "[VSCode] Correction de l'affichage des transcriptions d'agents et de la perte d'appels d'outils.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "83a8527ee32e453f": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Correction d'un problème d'affichage du panneau lors de la fermeture de l'éditeur.",
+   "le": "2026-12-01T06:04:44Z"
+  },
+  "086cc7fa521a5e00": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de plusieurs bugs d'interaction clavier et de saisie de texte dans les boîtes de dialogue VSCode.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "4703f2e232546d08": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction d'une erreur lors de la suppression de règles de permission manuelles.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "1b39d5fb9ffc5d2d": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des connecteurs et de la gestion du focus clavier dans le dialogue MCP.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "5734cb0907551889": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Ajout d'un indicateur visuel lorsqu'une commande est modifiée avant son exécution.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "4edf214160966281": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage du type d'authentification dans l'onglet Compte et Usage.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "1ab59004237653e2": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'une question de confirmation inutile sur les plans de travail.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "629ee61a60d0ae60": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Les marque-pages ne sont plus perdus lors d'un retour en arrière ou d'une bifurcation de session.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "58fcac1c049916d7": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de l'absence de sortie pour les mentions de terminaux en arrière-plan en mode distant.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "553b923d9593f895": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'une bannière de connexion navigateur erronée.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "304b60d76cf930c0": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des problèmes de défilement et d'affichage de la conversation lors de l'utilisation de menus.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "6125a5e450ba9547": {
+   "version": "2.1.333",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Correction de la perte de rapports de feedback et de modèles de sandbox lors d'échecs de sauvegarde.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "09f4afb8020798e9": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Amélioration de la stabilité et de l'accessibilité de l'écran de connexion.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "dfc91f4c5d9d560a": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la commande /focus et de l'ordre d'affichage des commandes slash.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "dfb5ed10cbfe4d9c": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage d'erreur persistant dans l'onglet de comparaison des modifications.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "e7f7f706e8c9bcfe": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des plantages et des messages d'erreur génériques lors d'appels d'outils mal formés.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "f2cc114573b3da63": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de divers problèmes d'affichage et de superposition des fenêtres de plugins.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "86aae11e40620999": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Amélioration de la zone de message : micro, suggestions de commandes et gestion des fichiers vides.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "7ccb341b0631748a": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'accessibilité du lecteur d'écran Orca sur Linux pour les longs messages.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "ed0a23fef07df28f": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de l'affichage de la carte des agents et ajout de notes sur les rapports des sous-agents.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "889439267a8cf4fe": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction d'une répétition d'erreurs API lors de l'utilisation de sessions cloud.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "e71005070f2484b3": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du focus clavier de la zone de message dans les fenêtres distantes.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "f31289a9f63124e7": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Réduction des déconnexions intempestives grâce à un délai prolongé pour le renouvellement de session.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "d6a36aa9f728ba1e": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des messages d'agents en arrière-plan qui affichaient du texte destiné à Claude.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "1110cb9ab6415464": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Correction de la perte de modifications lors de la validation de permissions sur des éditeurs lents.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "0d69aa743154fed9": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Amélioration de la visibilité de l'arrêt d'une boucle /loop et instructions de redémarrage.",
+   "le": "2026-12-01T06:04:52Z"
+  },
+  "9bfb432e6ef6ece3": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du copier-coller des patchs SVN ou diff pour éviter les erreurs lors de l'application avec Git.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "8f071e7f0e479ac0": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Suppression de la bannière suggérant de passer au terminal si l'option est déjà activée.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "f4902198e5a2072d": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Réparation des raccourcis clavier pour accepter ou rejeter les modifications proposées.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "654d3c7e3f040cf9": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de divers problèmes d'affichage de texte et de couleurs dans le chat VS Code.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "386dfb9184a2326c": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'une erreur d'affichage du panneau si le modèle n'est pas défini comme une chaîne de caractères.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "28628a402f9ac7d9": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Correction du dialogue des serveurs MCP qui restait bloqué sur 'Connexion...'.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "3fc3668108e5de61": {
+   "version": "2.1.333",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Correction de la commande /plugin qui lançait la mauvaise fonctionnalité.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "4ace178516114dda": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Amélioration de l'affichage des menus et du défilement des questions dans les panneaux étroits.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "7712cb9fd3bbbbd1": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'ouverture des liens de chat et des liens d'édition multi-lignes.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "1d05fbbb41d33fc8": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction des gels de 5 secondes lors de grosses modifications et amélioration de l'affichage des diffs.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "a5c33e81cd55915b": {
+   "version": "2.1.333",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Correction de l'utilisation du mauvais modèle lors de l'envoi de messages successifs rapides.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "a4ca0deb4ef2f4ea": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'absence de notification de nouveau message quand VS Code est en arrière-plan.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "7cd0c3d3790ade67": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction de la synchronisation de la liste des sessions avec Claude Desktop et le terminal.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "3df73887c0d2c77a": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du problème de réouverture des onglets Claude partageant le même titre de chat.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "5270e6bbb294b6d4": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage et du suivi de la checklist d'apprentissage de Claude Code.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "443180d50826e221": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction du raccourci Alt+Enter qui envoyait le message au lieu de créer une nouvelle ligne.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "f3be8cd451f1d000": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des problèmes liés au transfert de sessions et à l'ouverture des liens de fichiers locaux.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "a33b77ad972309f4": {
+   "version": "2.1.333",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de la perte de messages utilisant @browser en cas de problème de connexion.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "040e2d43820d2151": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la disparition prématurée de l'avis de redémarrage après la gestion des plugins.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "f4c997d17857c887": {
+   "version": "2.1.333",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Correction du redémarrage intempestif des hooks de session dans certains contextes d'extensions.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "1bac8deea53a6862": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction de la réactivité des clics sur les demandes de permission dans les nouveaux panneaux.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "b6a7424f43ec5e57": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la fermeture accidentelle du sélecteur de modèle lors d'une tâche en cours.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "d1771f37be184b91": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction des clics répétés qui provoquaient des désinstallations ou suppressions accidentelles.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "122ff10153376c59": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage du bouton de modèle qui ne se mettait pas à jour après un changement.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "8840730e49e179af": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la perte de caractères lors de l'enregistrement immédiat d'une modification multi-curseurs.",
+   "le": "2026-12-01T06:05:00Z"
+  },
+  "5f911f06753b5e20": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du problème de copier-coller vide dans le chat de VSCode.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "3784614fdca02564": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction de la perte de texte ou de l'arrêt des réponses lors du clic sur Envoyer ou Arrêter.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "8954760d9149ff64": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage et de l'accessibilité de la dictée vocale dans VSCode.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "e1d0fd8b1b695241": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des caractères invisibles pour les langues complexes dans le terminal.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "5fa8cef8da26dd2a": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des prompts qui disparaissaient du chat pendant le chargement.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "96027c24b3b99409": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction de la perte de parties de réponses lors du déplacement du panneau ou du rechargement.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "de2b03ba985221bb": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Amélioration de la fluidité de la recherche des commandes Slash avec de nombreux plugins.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "25bad8ad30d8a1f0": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Accélération de l'ouverture et de la recherche dans la gestion des plugins.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "5ff2130840a103e7": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Meilleure performance des conversations longues lors du rafraîchissement d'un plugin.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "9a333dc11392c3b6": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Copie plus rapide des conversations longues contenant des formules mathématiques.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "423ab9b37f239ff9": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Amélioration majeure de l'accessibilité via les lecteurs d'écran dans tout le panneau.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "6af91569331cc1b1": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Meilleure gestion et clarté des messages lors de l'ouverture de sessions depuis le Cloud.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "f181f2834e48ec1d": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Démarrage plus rapide du premier chat en chargeant le profil shell en arrière-plan.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "d36356fb0608eee4": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Optimisation de la vitesse et de la mémoire pour les dépôts Git et les sessions multiples.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "49a26582ef355c2e": {
+   "version": "2.1.333",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Réduction de la consommation mémoire lors de la restauration de très longues sessions.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "71640fed7435c2e3": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Ajustement de l'affichage des sessions synchronisées dans la liste Cloud.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "0e997f49b9acad22": {
+   "version": "2.1.333",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Limitation de la taille des prompts via les liens de commande VSCode à 5 000 caractères.",
+   "le": "2026-12-01T06:05:06Z"
+  },
+  "c3d2940ae094d3c3": {
+   "version": "2.1.333",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Filtrage des lignes de débogage dans les journaux de sortie après le démarrage.",
+   "le": "2026-12-01T06:05:06Z"
   }
  }
 }
