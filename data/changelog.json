@@ -1,15 +1,16 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-02 07:00:03",
-    "latestVersion": "2.1.334",
-    "latestDate": "December 1, 2026",
-    "totalVersions": 450,
-    "totalItems": 11158,
-    "highImpactCount": 2259,
-    "lastUpdatedUtc": "2026-12-02T06:00:03Z",
+    "lastUpdated": "2026-12-03 07:00:07",
+    "latestVersion": "2.1.335",
+    "latestDate": "December 2, 2026",
+    "totalVersions": 451,
+    "totalItems": 11283,
+    "highImpactCount": 2277,
+    "lastUpdatedUtc": "2026-12-03T06:00:07Z",
     "sourceLive": true,
     "analyseIA": {
       "versionsAnalysees": [
+        "2.1.335",
         "2.1.334",
         "2.1.333",
         "2.1.332",
@@ -59,13 +60,1566 @@
         "2.1.282"
       ],
       "entreesAnalysees": 4932,
-      "enAttente": 283,
+      "enAttente": 408,
       "pannes": [
         "carte GPU occupée"
       ]
     }
   },
   "versions": [
+    {
+      "version": "2.1.335",
+      "date": "December 2, 2026",
+      "isoDate": "2026-12-02",
+      "yearMonth": "2026-12",
+      "yearQuarter": "2026-Q4",
+      "itemCount": 125,
+      "items": [
+        {
+          "text": "Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
+          "cleanText": "Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "MCP & Tools",
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row",
+          "cleanText": "Added Tab completion for `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` and `/color` arguments; in these and the `/plugin` and `/config` menus, Enter runs what you typed unless you arrow to a row",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "MCP & Tools",
+            "Models & Intelligence",
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named",
+          "cleanText": "Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Added support for cloud sessions loading the plugins and mods in a repository's `.claude/skills`; a hook that reaches out of its plugin's folder with `../` fails there and can block shell commands",
+          "cleanText": "Added support for cloud sessions loading the plugins and mods in a repository's `.claude/skills`; a hook that reaches out of its plugin's folder with `../` fails there and can block shell commands",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Added a way to finish signing in to your organization's gateway through its identity provider from `/login`, over SSH or on Linux with no display",
+          "cleanText": "Added a way to finish signing in to your organization's gateway through its identity provider from `/login`, over SSH or on Linux with no display",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Linux: Added `/desktop` and `claude --desktop` on Linux desktops",
+          "cleanText": "Linux: Added `/desktop` and `claude --desktop` on Linux desktops",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Added `/claude-api harness-audit` to find agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and propose fixes as a diff",
+          "cleanText": "Added `/claude-api harness-audit` to find agent harness code written for older models (loop limits, sub-agents, context management, injected reminders, session-start code) and propose fixes as a diff",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Added support for mods calling `on()` inside their `session.start` hook, so hooks can be registered based on a fetch or MCP call",
+          "cleanText": "Added support for mods calling `on()` inside their `session.start` hook, so hooks can be registered based on a fetch or MCP call",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "MCP & Tools",
+            "Plugins & Skills"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Added `source` and `via` to the `session.stop` mod event, saying who sent the Stop and how it arrived",
+          "cleanText": "Added `source` and `via` to the `session.stop` mod event, saying who sent the Stop and how it arrived",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Added `requiredByOrganization` to `claude plugin list --json` for plugins your organization requires",
+          "cleanText": "Added `requiredByOrganization` to `claude plugin list --json` for plugins your organization requires",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Added an `Interrupt` hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it",
+          "cleanText": "Added an `Interrupt` hook event that fires when a turn is interrupted and says whether a person, another session or the system stopped it",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Added `/access` to view the verification programs your claude.ai account is in, such as the Cyber Verification Program",
+          "cleanText": "Added `/access` to view the verification programs your claude.ai account is in, such as the Cyber Verification Program",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Windows: Added the `disableWindowsBashCommandSplit` managed setting: on Pro and Max, `true` keeps Bash commands in one argument for tools matching command lines; long ones may fail (v2.1.319 or later)",
+          "cleanText": "Windows: Added the `disableWindowsBashCommandSplit` managed setting: on Pro and Max, `true` keeps Bash commands in one argument for tools matching command lines; long ones may fail (v2.1.319 or later)",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed the model button in the Claude mobile apps keeping the old model after `/model` in a cloud session",
+          "cleanText": "Fixed the model button in the Claude mobile apps keeping the old model after `/model` in a cloud session",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed self-hosted runners reporting a session as failed after the service had archived it or taken it from them; post-session hooks now usually get `completed` or `interrupted` there",
+          "cleanText": "Fixed self-hosted runners reporting a session as failed after the service had archived it or taken it from them; post-session hooks now usually get `completed` or `interrupted` there",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/schedule` not listing your organization's self-hosted environments, and creating a cloud environment where one of those could be used",
+          "cleanText": "Fixed `/schedule` not listing your organization's self-hosted environments, and creating a cloud environment where one of those could be used",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed charts misreading some cells: `(7` drawn as a negative number, `$1.2bn` without its multiple, `1e-400` and malformed durations as zero, and a first row lost from a table with no header",
+          "cleanText": "Fixed charts misreading some cells: `(7` drawn as a negative number, `$1.2bn` without its multiple, `1e-400` and malformed durations as zero, and a first row lost from a table with no header",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed the result of a running command missing from the session transcript when `claude -p` is stopped with SIGTERM",
+          "cleanText": "Fixed the result of a running command missing from the session transcript when `claude -p` is stopped with SIGTERM",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed TaskUpdate reporting a dependency as added when the other task does not exist",
+          "cleanText": "Fixed TaskUpdate reporting a dependency as added when the other task does not exist",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed starting several worktree-isolated agents at once sometimes failing with \"failed to read commondir\"",
+          "cleanText": "Fixed starting several worktree-isolated agents at once sometimes failing with \"failed to read commondir\"",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `forceLoginOrgUUID` in managed settings refusing its own organization when the ID is written in capital letters",
+          "cleanText": "Fixed `forceLoginOrgUUID` in managed settings refusing its own organization when the ID is written in capital letters",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed the Artifact tool blaming the owner's organization when Claude can't reach the stored data of an artifact shared from another organization",
+          "cleanText": "Fixed the Artifact tool blaming the owner's organization when Claude can't reach the stored data of an artifact shared from another organization",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed the Artifact tool dropping your edits to most pages' built-in styles or body tag on the next publish, after it restored the page's missing source file",
+          "cleanText": "Fixed the Artifact tool dropping your edits to most pages' built-in styles or body tag on the next publish, after it restored the page's missing source file",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed code display: syntax highlighting breaking a line before `${` in some CSS template literals, and inline code losing its formatting or turning into a link after a `~` right before a backtick",
+          "cleanText": "Fixed code display: syntax highlighting breaking a line before `${` in some CSS template literals, and inline code losing its formatting or turning into a link after a `~` right before a backtick",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed \"nice(5) failed: operation not permitted\" printed for each background job of a zsh command in the macOS sandbox",
+          "cleanText": "Fixed \"nice(5) failed: operation not permitted\" printed for each background job of a zsh command in the macOS sandbox",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed a reply stopped at a permission prompt running again after a cloud, self-hosted runner or Remote Control session restarted",
+          "cleanText": "Fixed a reply stopped at a permission prompt running again after a cloud, self-hosted runner or Remote Control session restarted",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `claude stop` and `claude rm` sometimes exiting with no output and no effect right after the background service died",
+          "cleanText": "Fixed `claude stop` and `claude rm` sometimes exiting with no output and no effect right after the background service died",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed Claude in Chrome not connecting on Windows when the path to Claude Code contains non-ASCII characters",
+          "cleanText": "Fixed Claude in Chrome not connecting on Windows when the path to Claude Code contains non-ASCII characters",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed the report URL from `/insights` not opening on Windows or when the path contains spaces",
+          "cleanText": "Fixed the report URL from `/insights` not opening on Windows or when the path contains spaces",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed the `/setup-vertex` wizard on Windows not finding a service account key given as `~\\keys\\key.json`",
+          "cleanText": "Fixed the `/setup-vertex` wizard on Windows not finding a service account key given as `~\\keys\\key.json`",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/terminal-setup` refusing to update a VS Code `settings.json` that has trailing commas",
+          "cleanText": "Fixed `/terminal-setup` refusing to update a VS Code `settings.json` that has trailing commas",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/import` destroying an existing `CLAUDE.md` that isn't saved as UTF-8",
+          "cleanText": "Fixed `/import` destroying an existing `CLAUDE.md` that isn't saved as UTF-8",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed dropping an image whose file name has an apostrophe pasting its path instead of attaching it, in terminals that quote dropped paths",
+          "cleanText": "Fixed dropping an image whose file name has an apostrophe pasting its path instead of attaching it, in terminals that quote dropped paths",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/keybindings` and `/plan open` reporting a file as opened, and Ctrl+G doing nothing, when no editor is installed",
+          "cleanText": "Fixed `/keybindings` and `/plan open` reporting a file as opened, and Ctrl+G doing nothing, when no editor is installed",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `~/.claude.json` being replaced with default settings at startup when the drive returned an I/O error or timed out",
+          "cleanText": "Fixed `~/.claude.json` being replaced with default settings at startup when the drive returned an I/O error or timed out",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/model` listing no gateway models when the gateway returned `\"display_name\": null` for one of them",
+          "cleanText": "Fixed `/model` listing no gateway models when the gateway returned `\"display_name\": null` for one of them",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `claude --resume <name>` and `/resume <name>` not finding a session whose name has zero-width characters, as in Persian and Hindi words and some emoji",
+          "cleanText": "Fixed `claude --resume <name>` and `/resume <name>` not finding a session whose name has zero-width characters, as in Persian and Hindi words and some emoji",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed MCP forms that couldn't be accepted after an optional text field was filled in and emptied again",
+          "cleanText": "Fixed MCP forms that couldn't be accepted after an optional text field was filled in and emptied again",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/config` not saying so when \"Show tips\" or \"Reduce motion\" could not be saved",
+          "cleanText": "Fixed `/config` not saying so when \"Show tips\" or \"Reduce motion\" could not be saved",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `claude plugin list` and VS Code's Manage plugins showing the wrong on or off state for a plugin that managed settings decide",
+          "cleanText": "Fixed `claude plugin list` and VS Code's Manage plugins showing the wrong on or off state for a plugin that managed settings decide",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed messages in IDE extensions and the Desktop app waiting up to a minute behind a plugin's unanswered question or a pane waiting for an answer",
+          "cleanText": "Fixed messages in IDE extensions and the Desktop app waiting up to a minute behind a plugin's unanswered question or a pane waiting for an answer",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed a retried or edited message coming back into a cloud session's context after a failed request and a restart",
+          "cleanText": "Fixed a retried or edited message coming back into a cloud session's context after a failed request and a restart",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/diff` leaving out blank lines and showing wrong line numbers when git's `diff.suppressBlankEmpty` is on",
+          "cleanText": "Fixed `/diff` leaving out blank lines and showing wrong line numbers when git's `diff.suppressBlankEmpty` is on",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed terminal color codes in the git status Claude sees at the start of a conversation when git's `color.ui` is set to `always`",
+          "cleanText": "Fixed terminal color codes in the git status Claude sees at the start of a conversation when git's `color.ui` is set to `always`",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed added and removed line counts in cloud and Remote Control sessions leaving out changed lines that begin with `++` or `--`",
+          "cleanText": "Fixed added and removed line counts in cloud and Remote Control sessions leaving out changed lines that begin with `++` or `--`",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/context` listing MCP tools as deferred after the API endpoint had refused tool search",
+          "cleanText": "Fixed `/context` listing MCP tools as deferred after the API endpoint had refused tool search",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/code-review` with no target printing \"REVIEW.md wasn't followed\" in repos where only folders untouched by the committed changes have a REVIEW.md",
+          "cleanText": "Fixed `/code-review` with no target printing \"REVIEW.md wasn't followed\" in repos where only folders untouched by the committed changes have a REVIEW.md",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/rewind` leaving out the row of a stopped `context: fork` skill when a message was queued as you pressed Esc, so its edits counted under the prompt before",
+          "cleanText": "Fixed `/rewind` leaving out the row of a stopped `context: fork` skill when a message was queued as you pressed Esc, so its edits counted under the prompt before",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed a Haiku, Sonnet or Opus subagent model set in a project's settings not applying in Claude Desktop's Code tab",
+          "cleanText": "Fixed a Haiku, Sonnet or Opus subagent model set in a project's settings not applying in Claude Desktop's Code tab",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed Remote Control showing a session as waiting for input after Stop left an MCP form open, or after an MCP link was accepted",
+          "cleanText": "Fixed Remote Control showing a session as waiting for input after Stop left an MCP form open, or after an MCP link was accepted",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools",
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/design-sync` and artifact updates overwriting a teammate's newer edit after a compacted session was resumed",
+          "cleanText": "Fixed `/design-sync` and artifact updates overwriting a teammate's newer edit after a compacted session was resumed",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `claude plugin marketplace add --claudeai` refusing right after a first sign-in, until two sessions had been started",
+          "cleanText": "Fixed `claude plugin marketplace add --claudeai` refusing right after a first sign-in, until two sessions had been started",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed cloud and Remote Control sessions forgetting the focus view when they wake or restart",
+          "cleanText": "Fixed cloud and Remote Control sessions forgetting the focus view when they wake or restart",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed resumed sessions, also in VS Code, showing \"Background shell command didn't finish\" for a Monitor that had expired or ended by itself",
+          "cleanText": "Fixed resumed sessions, also in VS Code, showing \"Background shell command didn't finish\" for a Monitor that had expired or ended by itself",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed MCP servers with five-minute OAuth access tokens getting a token refresh before every request; short-lived tokens are now used for half their lifetime",
+          "cleanText": "Fixed MCP servers with five-minute OAuth access tokens getting a token refresh before every request; short-lived tokens are now used for half their lifetime",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools",
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed sandboxed `git` on macOS failing on every HTTPS host when a certificate in `NODE_EXTRA_CA_CERTS` has blank lines in it",
+          "cleanText": "Fixed sandboxed `git` on macOS failing on every HTTPS host when a certificate in `NODE_EXTRA_CA_CERTS` has blank lines in it",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed Remove at the worktree exit question deleting files or commits made while it was open, when it had shown none",
+          "cleanText": "Fixed Remove at the worktree exit question deleting files or commits made while it was open, when it had shown none",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed computer use on macOS refusing \"Try again\" after you grant Accessibility, until Claude Code restarted",
+          "cleanText": "Fixed computer use on macOS refusing \"Try again\" after you grant Accessibility, until Claude Code restarted",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed pull requests opened or merged with `gh api` not being recognized as such in the transcript",
+          "cleanText": "Fixed pull requests opened or merged with `gh api` not being recognized as such in the transcript",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/background` leaving its own command in the conversation that the background session continues",
+          "cleanText": "Fixed `/background` leaving its own command in the conversation that the background session continues",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed a background agent losing its task when it was woken in a session that saves no transcript",
+          "cleanText": "Fixed a background agent losing its task when it was woken in a session that saves no transcript",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Mods: Fixed a toast pushing a warning off the notification line outside fullscreen, a `placement: \"full\"` pane docking after a long wait, and ctrl+x ctrl+a saying \"plugin panel hidden\" with no panel",
+          "cleanText": "Mods: Fixed a toast pushing a warning off the notification line outside fullscreen, a `placement: \"full\"` pane docking after a long wait, and ctrl+x ctrl+a saying \"plugin panel hidden\" with no panel",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/design-sync` stopping with \"no design system\" on a large design system that someone outside your organization can edit",
+          "cleanText": "Fixed `/design-sync` stopping with \"no design system\" on a large design system that someone outside your organization can edit",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed the one-time auto-compact prompt opening over a history search or menu",
+          "cleanText": "Fixed the one-time auto-compact prompt opening over a history search or menu",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed computer use on macOS leaving your terminal behind the app Claude was using after a turn, if your terminal was in front when Claude started",
+          "cleanText": "Fixed computer use on macOS leaving your terminal behind the app Claude was using after a turn, if your terminal was in front when Claude started",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/exit` in an idle terminal hiding turns made in another terminal when the session was resumed",
+          "cleanText": "Fixed `/exit` in an idle terminal hiding turns made in another terminal when the session was resumed",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Performance & Reliability",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Fixed `/exit` in a new session leaving an empty conversation for `--continue` to open",
+          "cleanText": "Fixed `/exit` in a new session leaving an empty conversation for `--continue` to open",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Windows: Fixed long Bash commands reaching Git Bash cut short: they now arrive whole, or are refused with a message (on Pro and Max plans)",
+          "cleanText": "Windows: Fixed long Bash commands reaching Git Bash cut short: they now arrive whole, or are refused with a message (on Pro and Max plans)",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Improved `/claude-api prompt-audit`: it now flags broad ask-first rules, always-delegate instructions and \"treat earlier answers as done\" lines, and keeps stop-early guidance the model needs",
+          "cleanText": "Improved `/claude-api prompt-audit`: it now flags broad ask-first rules, always-delegate instructions and \"treat earlier answers as done\" lines, and keeps stop-early guidance the model needs",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "Models & Intelligence",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Improved the \"Autocompact is thrashing\" error to name instruction files such as CLAUDE.md when they take up more of the context than anything else",
+          "cleanText": "Improved the \"Autocompact is thrashing\" error to name instruction files such as CLAUDE.md when they take up more of the context than anything else",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Improved `/usage` for screen readers: each limit's percentage is now read once, not twice",
+          "cleanText": "Improved `/usage` for screen readers: each limit's percentage is now read once, not twice",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Improved sessions whose host app is disconnected: Claude is told that the app's tools can't run, so it moves on instead of retrying each one",
+          "cleanText": "Improved sessions whose host app is disconnected: Claude is told that the app's tools can't run, so it moves on instead of retrying each one",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Windows: Improved what Claude is told about Git Bash paths and failed commands, and working-folder tracking (on Pro and Max plans)",
+          "cleanText": "Windows: Improved what Claude is told about Git Bash paths and failed commands, and working-folder tracking (on Pro and Max plans)",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Updated computer use on macOS to newer safety rules, so more actions are refused and more apps have less access",
+          "cleanText": "Updated computer use on macOS to newer safety rules, so more actions are refused and more apps have less access",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Updated the `/claude-api managed-agents-onboard` Bug hunter template to run at most 20 agents at once, matching the Claude Console",
+          "cleanText": "Updated the `/claude-api managed-agents-onboard` Bug hunter template to run at most 20 agents at once, matching the Claude Console",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Updated the `/claude-api` skill with the SDKs' error codes and stream errors, simplified its retry guidance, and fixed its rate limit header names and C# exception classes",
+          "cleanText": "Updated the `/claude-api` skill with the SDKs' error codes and stream errors, simplified its retry guidance, and fixed its rate limit header names and C# exception classes",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "Plugins & Skills",
+            "Performance & Reliability",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed Claude Code in an organization managed in Anthropic's Enterprise Admin Console to stop local MCP servers when \"Allow local MCP servers\" is off, unless an admin's allowlist names them",
+          "cleanText": "Changed Claude Code in an organization managed in Anthropic's Enterprise Admin Console to stop local MCP servers when \"Allow local MCP servers\" is off, unless an admin's allowlist names them",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "MCP & Tools"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed the managed settings approval dialog to stop showing when an organization only enables a plugin",
+          "cleanText": "Changed the managed settings approval dialog to stop showing when an organization only enables a plugin",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed computer use approvals to end after 2 hours without computer use (30 minutes for the clipboard and system shortcuts), and always 24 hours after you approve",
+          "cleanText": "Changed computer use approvals to end after 2 hours without computer use (30 minutes for the clipboard and system shortcuts), and always 24 hours after you approve",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed turning on computer use in `/mcp` on macOS to ask first in a dialog with its warnings; people who already have it on aren't asked",
+          "cleanText": "Changed turning on computer use in `/mcp` on macOS to ask first in a dialog with its warnings; people who already have it on aren't asked",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "MCP & Tools",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed Claude Code to treat ssh.bitbucket.org as Bitbucket Cloud: sessions name bitbucket.org as their source, `--teleport` matches them, and OpenTelemetry repository attributes report bitbucket.org",
+          "cleanText": "Changed Claude Code to treat ssh.bitbucket.org as Bitbucket Cloud: sessions name bitbucket.org as their source, `--teleport` matches them, and OpenTelemetry repository attributes report bitbucket.org",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Self-hosted runner: Changed `--git-ssh-rewrite ssh.bitbucket.org` to also cover bitbucket.org sources, so its key needs access to those repositories; update runners before users' CLIs update",
+          "cleanText": "Self-hosted runner: Changed `--git-ssh-rewrite ssh.bitbucket.org` to also cover bitbucket.org sources, so its key needs access to those repositories; update runners before users' CLIs update",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed subagent progress summaries in terminal sessions on Amazon Bedrock (Mantle) and Claude Platform on AWS to use far fewer tokens by writing them from short notes",
+          "cleanText": "Changed subagent progress summaries in terminal sessions on Amazon Bedrock (Mantle) and Claude Platform on AWS to use far fewer tokens by writing them from short notes",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence",
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed Read's PDF page images: hooks and scripts should read them while the call and the `PostToolUse` hooks it waits for run, not later",
+          "cleanText": "Changed Read's PDF page images: hooks and scripts should read them while the call and the `PostToolUse` hooks it waits for run, not later",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed the Telemetry row of `/status` to say what the session is set to send to your organization's collector, since it can't tell whether the data arrived",
+          "cleanText": "Changed the Telemetry row of `/status` to say what the session is set to send to your organization's collector, since it can't tell whether the data arrived",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed how `ssh.bitbucket.org` and `altssh.bitbucket.org` sources are sent: update self-hosted runners whose `--git-ssh-rewrite` lists only those hosts before users' CLIs do, or they clone over https",
+          "cleanText": "Changed how `ssh.bitbucket.org` and `altssh.bitbucket.org` sources are sent: update self-hosted runners whose `--git-ssh-rewrite` lists only those hosts before users' CLIs do, or they clone over https",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed `/mcp enable` and `/mcp disable` with no server name in the terminal to open the MCP screen; type `all` to change every server",
+          "cleanText": "Changed `/mcp enable` and `/mcp disable` with no server name in the terminal to open the MCP screen; type `all` to change every server",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "MCP & Tools",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed Bedrock and Mantle requests for a main model that is the small fast model under another spelling to use your main AWS region, not `ANTHROPIC_SMALL_FAST_MODEL_AWS_REGION`",
+          "cleanText": "Changed Bedrock and Mantle requests for a main model that is the small fast model under another spelling to use your main AWS region, not `ANTHROPIC_SMALL_FAST_MODEL_AWS_REGION`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "Changed plugins fetched during a headless first start (`-p`, Agent SDK): they may not load until a later start or an SDK reload",
+          "cleanText": "Changed plugins fetched during a headless first start (`-p`, Agent SDK): they may not load until a later start or an SDK reload",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Plugins & Skills"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Added a Switch model button in the new look under a reply that failed because the model is unavailable",
+          "cleanText": "Added a Switch model button in the new look under a reply that failed because the model is unavailable",
+          "scope": "VSCode",
+          "actionType": "Added",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Added the `claudeCode.openSessionsInActiveGroup` setting to open sessions from the session list in the active editor group instead of a new one",
+          "cleanText": "Added the `claudeCode.openSessionsInActiveGroup` setting to open sessions from the session list in the active editor group instead of a new one",
+          "scope": "VSCode",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Added a Reload window button to the \"Something went wrong\" page",
+          "cleanText": "Added a Reload window button to the \"Something went wrong\" page",
+          "scope": "VSCode",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed `~/.claude/settings.json` being left empty on macOS and Windows when a save was interrupted in a folder that refuses renames",
+          "cleanText": "Fixed `~/.claude/settings.json` being left empty on macOS and Windows when a save was interrupted in a folder that refuses renames",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed plugin installs and updates saying the source couldn't be reached for a name with \"network\" or a package npm says doesn't exist, and showing a general error when git lost its connection",
+          "cleanText": "Fixed plugin installs and updates saying the source couldn't be reached for a name with \"network\" or a package npm says doesn't exist, and showing a general error when git lost its connection",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed rejecting a single proposed change leaving a broken character when the change swaps one emoji for another",
+          "cleanText": "Fixed rejecting a single proposed change leaving a broken character when the change swaps one emoji for another",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed the chat showing only \"Loading…\" for about 7 seconds on Windows after moving the panel or running Reload Webviews while Claude was working",
+          "cleanText": "Fixed the chat showing only \"Loading…\" for about 7 seconds on Windows after moving the panel or running Reload Webviews while Claude was working",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed plugins that redraw often: clicks on their buttons being ignored, and long conversations getting slower by the minute",
+          "cleanText": "Fixed plugins that redraw often: clicks on their buttons being ignored, and long conversations getting slower by the minute",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed clicks on a permission prompt's Yes being ignored in some cases in the new look",
+          "cleanText": "Fixed clicks on a permission prompt's Yes being ignored in some cases in the new look",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed typing being lost after closing an agent's transcript or a background command's output in the new look, and the plan card's hint saying \"Esc to cancel\" when Escape sends your comments",
+          "cleanText": "Fixed typing being lost after closing an agent's transcript or a background command's output in the new look, and the plan card's hint saying \"Esc to cancel\" when Escape sends your comments",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed the panel crashing on a reply with very deeply nested quotes or lists",
+          "cleanText": "Fixed the panel crashing on a reply with very deeply nested quotes or lists",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed the chat sometimes no longer following new output after a command finished",
+          "cleanText": "Fixed the chat sometimes no longer following new output after a command finished",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed the Cloud tab: sessions with several repositories missing when the open folder isn't their first repository, and archived sessions looking live; they now appear under Archived sessions",
+          "cleanText": "Fixed the Cloud tab: sessions with several repositories missing when the open folder isn't their first repository, and archived sessions looking live; they now appear under Archived sessions",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed the context usage indicator showing full after a session went back from the 400K auto-compact window to 1M",
+          "cleanText": "Fixed the context usage indicator showing full after a session went back from the 400K auto-compact window to 1M",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed a new session starting in an earlier permission mode after the mode was picked in another tab or window, or while Claude was not running",
+          "cleanText": "Fixed a new session starting in an earlier permission mode after the mode was picked in another tab or window, or while Claude was not running",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed voice dictation dropping the last words spoken just before you stopped it or pressed Send",
+          "cleanText": "Fixed voice dictation dropping the last words spoken just before you stopped it or pressed Send",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed most background tasks, such as dev servers, running on in Windows after their chat was closed or the window reloaded between turns",
+          "cleanText": "Fixed most background tasks, such as dev servers, running on in Windows after their chat was closed or the window reloaded between turns",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed browser tabs being listed above files when typing `@t` or `@te` in the message box",
+          "cleanText": "Fixed browser tabs being listed above files when typing `@t` or `@te` in the message box",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed the warning about a broken settings file being replaced by usage and error banners, and added an Open file link to it",
+          "cleanText": "Fixed the warning about a broken settings file being replaced by usage and error banners, and added an Open file link to it",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed `/memory` not leading to CLAUDE.md files: the Memory dialog now has an Instructions row, and Context usage no longer points to the removed `/agents`",
+          "cleanText": "Fixed `/memory` not leading to CLAUDE.md files: the Memory dialog now has an Instructions row, and Context usage no longer points to the removed `/agents`",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Performance & Reliability",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed a garbled first Korean, Japanese or Chinese word after picking a model or mode in the new look, in each new tab or after a reload; click the message box to type there",
+          "cleanText": "Fixed a garbled first Korean, Japanese or Chinese word after picking a model or mode in the new look, in each new tab or after a reload; click the message box to type there",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed the Effort label breaking inside words in a narrow panel in the new look",
+          "cleanText": "Fixed the Effort label breaking inside words in a narrow panel in the new look",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed Manage plugins showing a running MCP server as not loaded when a plugin's own name differs from the name its marketplace lists",
+          "cleanText": "Fixed Manage plugins showing a running MCP server as not loaded when a plugin's own name differs from the name its marketplace lists",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools",
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Fixed the Account & usage dialog vanishing when a permission request arrived",
+          "cleanText": "Fixed the Account & usage dialog vanishing when a permission request arrived",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Improved the session list: you can drop a session anywhere on a group, not only on its header, and View details opens Account & usage there instead of in a chat",
+          "cleanText": "Improved the session list: you can drop a session anywhere on a group, not only on its header, and View details opens Account & usage there instead of in a chat",
+          "scope": "VSCode",
+          "actionType": "Improved",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Improved the new look: the sessions view puts sessions first with usage limits at the bottom, and the `/` menu, right-click menu, session history and Account and usage are easier to read",
+          "cleanText": "Improved the new look: the sessions view puts sessions first with usage limits at the bottom, and the `/` menu, right-click menu, session history and Account and usage are easier to read",
+          "scope": "VSCode",
+          "actionType": "Improved",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Changed the \"Remote Control is active\" message to stop showing each time a session connects at startup, and the \"Browser connected\" banner in every session with Claude in Chrome on by default",
+          "cleanText": "Changed the \"Remote Control is active\" message to stop showing each time a session connects at startup, and the \"Browser connected\" banner in every session with Claude in Chrome on by default",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Performance & Reliability"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Changed sessions you put in plan mode to reopen in plan mode after a reload, a restart or from session history",
+          "cleanText": "Changed sessions you put in plan mode to reopen in plan mode after a reload, a restart or from session history",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Changed edits to `.env` and similar files in the new look to show only the text Claude wrote, as in the old look",
+          "cleanText": "Changed edits to `.env` and similar files in the new look to show only the text Claude wrote, as in the old look",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Changed permission prompts that wait for an unfinished Japanese or Chinese word to take keys again once the wait of up to 20 seconds is over",
+          "cleanText": "Changed permission prompts that wait for an unfinished Japanese or Chinese word to take keys again once the wait of up to 20 seconds is over",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Changed the `claudeCode.newLook` setting to a checkbox",
+          "cleanText": "Changed the `claudeCode.newLook` setting to a checkbox",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Changed the mode menu: \"Edit automatically\" is now \"Accept edits\", as in Desktop and the terminal; the new look lists only modes, with Effort and Ultracode in the model and `/` menus",
+          "cleanText": "Changed the mode menu: \"Edit automatically\" is now \"Accept edits\", as in Desktop and the terminal; the new look lists only modes, with Effort and Ultracode in the model and `/` menus",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Changed the prompt cache clock in the new look to show only once the cache has likely expired or after a compaction, without a countdown",
+          "cleanText": "Changed the prompt cache clock in the new look to show only once the cache has likely expired or after a compaction, without a countdown",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Changed sign-out: with no Claude view open, a failed sign-out now shows an error and you may stay signed in; behind a process wrapper, the notice says where the sign-out ran",
+          "cleanText": "Changed sign-out: with no Claude view open, a failed sign-out now shows an error and you may stay signed in; behind a process wrapper, the notice says where the sign-out ran",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Changed the Windows shortcuts to Alt+Y (focus Claude) and Shift+Alt+Y (new tab), since Windows takes Ctrl+Esc and Ctrl+Shift+Esc",
+          "cleanText": "Changed the Windows shortcuts to Alt+Y (focus Claude) and Shift+Alt+Y (new tab), since Windows takes Ctrl+Esc and Ctrl+Shift+Esc",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        },
+        {
+          "text": "[VSCode] Changed the working indicator and the in-progress to-do mark from a star to three dots",
+          "cleanText": "Changed the working indicator and the in-progress to-do mark from a star to three dots",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.335",
+          "date": "2026-12-02"
+        }
+      ]
+    },
     {
       "version": "2.1.334",
       "date": "December 1, 2026",
