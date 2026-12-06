@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-05 07:00:07",
+    "lastUpdated": "2026-12-06 07:00:08",
     "latestVersion": "2.1.337",
     "latestDate": "December 4, 2026",
     "totalVersions": 453,
     "totalItems": 11585,
     "highImpactCount": 2324,
-    "lastUpdatedUtc": "2026-12-05T06:00:07Z",
+    "lastUpdatedUtc": "2026-12-06T06:00:08Z",
     "sourceLive": true,
     "analyseIA": {
       "versionsAnalysees": [
@@ -61,11 +61,9 @@
         "2.1.283",
         "2.1.282"
       ],
-      "entreesAnalysees": 4932,
-      "enAttente": 710,
-      "pannes": [
-        "carte GPU occupée"
-      ]
+      "entreesAnalysees": 5642,
+      "enAttente": 0,
+      "pannes": []
     }
   },
   "actionCounts": {
