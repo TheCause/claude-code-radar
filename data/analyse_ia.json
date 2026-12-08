@@ -39898,6 +39898,692 @@
    "impact": "notable",
    "resume": "Amélioration du tableau des dépôts avec affichage du niveau de revue et ouverture directe.",
    "le": "2026-12-06T06:20:22Z"
+  },
+  "9cf5c5eb5a1c1ded": {
+   "version": "2.1.339",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Disponibilité du modèle Haiku 5.5 sur Bedrock, Vertex et Foundry via la commande /model.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "f68cda43682ce263": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Alerte de sécurité en cas de changement de compte ou d'organisation en cours de session.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "caf0626ad7ccfe26": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Option pour ne plus afficher l'alerte de changement de compte et variable de désactivation.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "fd4f42586c8c193f": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "majeur",
+   "resume": "Nouveaux modes de contrôle à distance, exécution en arrière-plan et duplication de session.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "7ffa29df0cd0cfd8": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Possibilité de voir la sortie en direct des commandes lors des sessions de contrôle à distance.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "8a8c9b1e1a15b611": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Avertissement sur la fin des vérifications de sécurité intégrées du mode auto pour certains accès.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "849763c34fe560bb": {
+   "version": "2.1.339",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Avertissement concernant l'impact sur les hooks modifiant les entrées d'outils après la fin du mode auto.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "1813dab18757753e": {
+   "version": "2.1.339",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Amélioration des fonctions de complétion et streaming pour reprendre une conversation via le cache.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "91d4ba90329ecd62": {
+   "version": "2.1.339",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Avertissement au démarrage pour les serveurs auto-hébergés si la configuration ne peut être copiée.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "7e1ab25f538e728a": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de la suppression accidentelle de worktrees en cours d'utilisation ou de sauvegarde.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "bcfe9a1727c91510": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'un bug de réécriture de lignes lors du mélange de fins de ligne CRLF et LF.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "ba822496b54d2567": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la disparition des réponses partielles lors d'une perte de connexion.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "fbb358d6fac05d85": {
+   "version": "2.1.339",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Correction de l'envoi en double du premier message après une pause, évitant un surcoût d'usage.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "93db0612d693bdfd": {
+   "version": "2.1.339",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Optimisation de la commande /btw pour mieux utiliser le cache de prompt et réduire les coûts.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "6da3fcae2137713f": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction du calendrier des tâches récurrentes qui sautaient ou s'exécutaient en trop.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "51c7c0e67b723481": {
+   "version": "2.1.339",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Correction du problème de sauvegarde des conversations sur les dossiers Linux chiffrés.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "a07138805423ef23": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la perte de texte (Japonais, Chinois, Coréen) lors de la saisie dans les prompts de permission.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "a76b7c35384366e3": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des raccourcis Ctrl+C et Ctrl+D pour annuler ou quitter les formulaires et permissions.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "b05d335ace3b8307": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des menus et listes qui ignoraient les clics ou touches juste après leur ouverture.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "a8ec155f449e7a30": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'envoi ligne par ligne des collages multi-lignes sur les connexions lentes.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "080a8f39dda0a77a": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du défilement Page Up sautant des messages en mode plein écran.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "e6455324722f9973": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du défilement à la molette sur les éléments qui ne sont pas sous le pointeur.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "fae8f02edf4eaf03": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du double collage au clic milieu en plein écran sur les terminaux Linux.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "9d7aaf1d5114029f": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du raccourci Ctrl+B pour mettre une commande en arrière-plan.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "04d3c8375a3eaf7a": {
+   "version": "2.1.339",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des alertes de limite d'utilisation sur mobile et pour les comptes Pro.",
+   "le": "2026-12-08T06:12:00Z"
+  },
+  "f796a48af83f7dd9": {
+   "version": "2.1.339",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Les binaires sont désormais pré-compilés, nécessitant une limite de pile de 540 Ko sur Linux et macOS.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "44dd5883187ab2ff": {
+   "version": "2.1.339",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "De nouvelles contraintes de configuration système (mémoire, ulimit) sont requises pour démarrer sous Linux.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "93d67e6862ddc8fb": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Les demandes de permission attendent désormais que vous envoyiez ou effaciez votre message en cours.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "b1cbcc34546f1ed2": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Le contrôle à distance demande désormais une confirmation explicite dans le terminal avant de s'activer.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "d0824d89257257d4": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Modification de la méthode de lecture de l'option pour désactiver le contrôle à distance.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "abfa996d8416e92d": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Le mode auto demande plus souvent votre accord en cas d'incertitude sur la sécurité ou les hôtes réseau.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "30f7d660994be2f4": {
+   "version": "2.1.339",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Les modifications apportées par un plugin local nécessitent désormais une validation préalable.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "b992f3e8f9fd16af": {
+   "version": "2.1.339",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "L'installation de plugins via le marketplace est désormais directe et s'effectue au niveau utilisateur.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "a98e9f8bb4dcd889": {
+   "version": "2.1.339",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Les nouveaux plugins sont désormais chargés automatiquement lors de l'ouverture des sessions.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "b8bfe37438f5b07e": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "La reprise d'une session Code Mode désactivée bascule désormais vers les outils standards.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "6239c20c53f3cfe6": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Configuration requise des domaines autorisés pour les hooks HTTP derrière un proxy avec le bac à sable.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "9f6b35d2957c1a86": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Le choix par défaut lors de la question sur les paramètres gérés est désormais la sortie de l'outil.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "2013a1191a5b5859": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Sur macOS, l'utilisation de l'ordinateur requiert macOS 14 et respecte la liste des apps interdites.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "37454a389aaad05c": {
+   "version": "2.1.339",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Sous Windows, l'utilisation de noms de chemins longs est désormais privilégiée pour les dossiers temporaires.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "b8de96f2bfa83111": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Le code des Mods s'exécute sans JIT, ce qui ralentit les calculs intensifs.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "568fefe696f95b74": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "majeur",
+   "resume": "Changement majeur pour les runners auto-hébergés : configuration des règles de confiance requise avant mise à jour.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "5baa705d62996a5b": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "majeur",
+   "resume": "Changement critique sur la lecture des configurations montées en lecture seule via Kubernetes.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "332bb41435699da7": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Nouvelles exigences de permissions et de gestion des fichiers pour les configurations Kubernetes.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "86092d030af18f0c": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Nécessité de lister les hôtes des hooks HTTP dans les domaines autorisés pour les runners auto-hébergés.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "025c7bde214fa8bc": {
+   "version": "2.1.339",
+   "domaine": "autre",
+   "impact": "notable",
+   "resume": "Liste fixe de variables de session désormais obligatoire pour les scripts wrappers des runners.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "304756e16616ed0a": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Suppression de la question unique pour la lecture hors répertoire de travail en mode auto.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "b6bade3d987afb7f": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Simplification de l'affichage des questions dans le terminal en supprimant les aperçus d'options.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "51c7f9d9748b988b": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "[VSCode] Nouvelle interface par défaut pour les nouvelles installations, désactivable dans les réglages.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "eedf640d9b193bad": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "[VSCode] Ajout de suggestions de tâches en un clic dans la nouvelle interface.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "a7b3711b520b06cd": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "[VSCode] Ajout d'une fonction de recherche dans le chat de la nouvelle interface.",
+   "le": "2026-12-08T06:13:27Z"
+  },
+  "910c0dbe2bdc3fbe": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Claude peut désormais renommer automatiquement ses sessions selon le sujet ou à votre demande.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "c91dd4a9e56781c5": {
+   "version": "2.1.339",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "De nouveaux formulaires permettent de répondre directement aux demandes des serveurs MCP.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "4ea1e062a0ba0b46": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Ajout de commandes pour naviguer rapidement entre les sessions et les prompts.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "2786258e7c00ebd7": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des pertes d'éditions de Claude lors de la saisie simultanée dans un fichier.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "0266ccc3e66994b8": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction d'un bug de perte de données lors de la lecture de fichiers en conflit de fusion.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "0bd0198aee1b2a94": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Amélioration de la persistance des messages et des réponses en cours lors des changements de session.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "3b84e6d8c31a166b": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la perte de messages en cas d'arrêt inattendu ou de validation de dossier.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "9a72e794386c6522": {
+   "version": "2.1.339",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Correction de la perte d'un message lors de l'arrêt d'un hook de soumission.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "e1c4a10c557c7b50": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Les onglets de chat peuvent désormais être rouverts après un crash ou une perte de connexion.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "f4dc4b29e059cbdc": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des conflits de commandes avec d'autres extensions VS Code.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "c7800d784abbbbdf": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'un échec de chargement des chats après une mise à jour de la fenêtre.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "0dc5ea0308612a03": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction d'une erreur de permission qui bloquait l'utilisation du panneau de chat.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "fc25bbb8ec62fdb9": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la perte de texte saisi lors du changement de modèle ou de fenêtre.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "7675668d718ee016": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'un problème de focus clavier lors des propositions d'éditions de Claude.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "86a24197851bb628": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Amélioration de la réactivité et de la saisie lors des demandes de permission.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "3ec47d4adc2e4f46": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des demandes de permission sur les mauvais diffs.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "1dc0d4762d0c9806": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction du comportement des diffs proposés et de la validation des changements.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "6eb369969dc2c96b": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Les réponses s'affichent désormais en temps réel dans les environnements distants.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "8c6309d46db51c5b": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction de l'ouverture des liens localhost vers les ports redirigés en mode distant.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "a680bb064eb4de94": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'absence de certaines sessions dans la liste historique.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "34da3dbafb17c77c": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des fonctions Rewind et Fork qui perdaient des données ou des images.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "366ebc065646eea6": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des sessions cloud et des questions en attente.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "780bae0ad21a6056": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'état de fonctionnement et de la persistance du contrôle à distance.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "c6c3f5f3d0907881": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des liens de fichiers pointant vers le mauvais espace de travail.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "fbee55bdebc7c820": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de la gestion des agents en arrière-plan après une commande de nettoyage.",
+   "le": "2026-12-08T06:13:58Z"
+  },
+  "842d1ec2765c0746": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des problèmes de collage de cellules, de refus de certains fichiers texte et des accents dans les CSV sur Windows.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "73f626ba02cf2a7e": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction de l'affichage des fichiers dans le menu @, même hors workspace ou sans ripgrep.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "ea1161738dc01e81": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des bugs de la dictée vocale qui s'arrêtait prématurément ou perdait le texte saisi.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "c4ccc9449a7c50da": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'impossibilité d'insérer du texte via la dictée ou Shift+Insert dans le terminal Windows.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "1f7a6fec1bb0e841": {
+   "version": "2.1.339",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction du blocage de Shift+Tab et ajout des règles d'autorisation manquantes dans le dialogue des permissions.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "6c11d2f554b6e099": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des formules, matrices et des listes numérotées dans les réponses.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "14537be4653aafb5": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Amélioration du menu @ : support des fichiers hors workspace et des noms contenant des espaces.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "8e8ef792aa4f22bb": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Amélioration de la liste des sessions : recherche dans les messages et options de suppression ou d'archivage.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "65ced7631e00e0ba": {
+   "version": "2.1.339",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Démarrage plus rapide de la boîte de message lors de l'ouverture d'une session.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "89a73559d00cb99b": {
+   "version": "2.1.339",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Accélération de l'enchaînement entre l'édition d'un fichier et l'exécution d'une commande.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "6872fed81d2573d2": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Le retour en arrière dans une session se fait désormais dans le même onglet avec archivage des messages suivants.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "b34e7b9b376f6a82": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "La touche Flèche Haut conserve désormais votre brouillon au lieu de le remplacer par l'ancien prompt.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "5e67c633a328de5c": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Le raccourci de focus fonctionne aussi dans le terminal et corrige un conflit Alt+Y sur Windows.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "6ccfe24f72c375c9": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "La commande /effort sans niveau ouvre désormais le sélecteur de modèle avec le curseur d'effort.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "10ae2eb22a8e22ca": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Ajout de l'option pour copier l'ID de session dans le menu des sessions web.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "b6fe7ec2e9a19e39": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction des échecs de démarrage de sessions cloud sur les dépôts utilisant le format Git SHA-256.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "acd0bc5419700970": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de la réouverture des sessions cloud si la branche d'origine a été supprimée.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "b3005130137f9b75": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction des tâches planifiées liées aux Pull Requests avec un système de tentative de récupération (retry).",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "5b8e019bf3946ec6": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction d'un échec lors de la création d'environnements cloud dans certaines organisations.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "a627124435e5d04f": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de l'impossibilité d'ajouter un dépôt nommé .github dans les sessions cloud.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "c92d50a04392b01d": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Les erreurs de clonage GitHub sont plus explicites (SSO, liste d'IP, connexion manquante).",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "b9715d556dec97e2": {
+   "version": "2.1.339",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Ajout d'un sélecteur de dossier pour démarrer une session Remote Control dans un sous-dossier spécifique.",
+   "le": "2026-12-08T06:14:36Z"
+  },
+  "a51adbca4d88adf7": {
+   "version": "2.1.339",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des tâches planifiées pour les administrateurs de Claude Tag.",
+   "le": "2026-12-08T06:14:36Z"
   }
  }
 }
