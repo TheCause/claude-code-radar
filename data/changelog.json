@@ -1,15 +1,16 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-08 07:06:03",
-    "latestVersion": "2.1.339",
-    "latestDate": "December 7, 2026",
-    "totalVersions": 454,
-    "totalItems": 11708,
-    "highImpactCount": 2351,
-    "lastUpdatedUtc": "2026-12-08T06:06:03Z",
+    "lastUpdated": "2026-12-09 07:00:08",
+    "latestVersion": "2.1.340",
+    "latestDate": "December 8, 2026",
+    "totalVersions": 455,
+    "totalItems": 11783,
+    "highImpactCount": 2363,
+    "lastUpdatedUtc": "2026-12-09T06:00:08Z",
     "sourceLive": true,
     "analyseIA": {
       "versionsAnalysees": [
+        "2.1.340",
         "2.1.339",
         "2.1.337",
         "2.1.336",
@@ -62,7 +63,7 @@
         "2.1.283",
         "2.1.282"
       ],
-      "entreesAnalysees": 5740,
+      "entreesAnalysees": 5816,
       "enAttente": 25,
       "pannes": [
         "numérotation incomplète"
@@ -70,6 +71,1307 @@
     }
   },
   "versions": [
+    {
+      "version": "2.1.340",
+      "date": "December 8, 2026",
+      "isoDate": "2026-12-08",
+      "yearMonth": "2026-12",
+      "yearQuarter": "2026-Q4",
+      "itemCount": 75,
+      "items": [
+        {
+          "text": "Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization",
+          "cleanText": "Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "notable",
+            "resume": "Les administrateurs peuvent désormais verrouiller le niveau d'effort autorisé pour leur organisation."
+          }
+        },
+        {
+          "text": "Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
+          "cleanText": "Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Ajout de la connexion Google pour les organisations utilisant Vertex AI via la console Enterprise."
+          }
+        },
+        {
+          "text": "Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript",
+          "cleanText": "Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Affichage d'avertissements en cas d'échec d'installation d'un plugin ou de sauvegarde de transcript."
+          }
+        },
+        {
+          "text": "Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings",
+          "cleanText": "Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Sécurité renforcée : les requêtes sont refusées si les paramètres de l'organisation ne sont pas chargés."
+          }
+        },
+        {
+          "text": "Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events",
+          "cleanText": "Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "L'adresse IP et l'agent utilisateur sont désormais ajoutés aux événements d'audit pour plus de traçabilité."
+          }
+        },
+        {
+          "text": "Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`",
+          "cleanText": "Gateway: Added startup warnings for four settings that Claude Desktop stops accepting on December 17, 2026, such as `chatTabEnabled`",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Avertissements concernant la fin de support de certains paramètres de Claude Desktop en 2026."
+          }
+        },
+        {
+          "text": "Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon",
+          "cleanText": "Fixed Claude Code crashing in Intel (x64) Linux containers on Macs with Apple silicon",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Correction d'un plantage de Claude Code dans les conteneurs Linux Intel sur Mac Apple Silicon."
+          }
+        },
+        {
+          "text": "Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response",
+          "cleanText": "Fixed messages sometimes missing from a resumed conversation after Claude Code was killed in the middle of a response",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction de la perte de messages lors de la reprise d'une conversation interrompue."
+          }
+        },
+        {
+          "text": "Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree",
+          "cleanText": "Fixed Claude Code hanging when git doesn't respond, such as when you quit, resume a session or use a worktree",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Performance & Reliability",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Correction des blocages de Claude Code liés à des réponses lentes de l'outil Git."
+          }
+        },
+        {
+          "text": "Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters",
+          "cleanText": "Fixed pasted text being lost when you paste twice in quick succession, and some garbled non-English characters",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction des problèmes de texte collé perdu ou de caractères non-English mal affichés."
+          }
+        },
+        {
+          "text": "Fixed a message you type at startup being taken as your answer to the question about Remote Control",
+          "cleanText": "Fixed a message you type at startup being taken as your answer to the question about Remote Control",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Performance & Reliability"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction d'une confusion entre le message de démarrage et la question sur le Remote Control."
+          }
+        },
+        {
+          "text": "Fixed computer use not being available after you sign in until you restart Claude Code",
+          "cleanText": "Fixed computer use not being available after you sign in until you restart Claude Code",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Correction du problème nécessitant un redémarrage pour activer le 'computer use' après connexion."
+          }
+        },
+        {
+          "text": "Fixed Code Mode sometimes closing questions and permission prompts before you could answer, and holding back your messages while a background agent was busy",
+          "cleanText": "Fixed Code Mode sometimes closing questions and permission prompts before you could answer, and holding back your messages while a background agent was busy",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Amélioration de la stabilité du Code Mode pour éviter la fermeture prématurée des questions."
+          }
+        },
+        {
+          "text": "Fixed Code Mode stopping when it took over 20 seconds to read or edit a file; it now waits up to 5 minutes",
+          "cleanText": "Fixed Code Mode stopping when it took over 20 seconds to read or edit a file; it now waits up to 5 minutes",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Le Code Mode attend désormais jusqu'à 5 minutes pour lire ou éditer un fichier au lieu de s'arrêter."
+          }
+        },
+        {
+          "text": "Fixed long waits with nothing on screen after an API error when telemetry is turned off",
+          "cleanText": "Fixed long waits with nothing on screen after an API error when telemetry is turned off",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Correction des attentes infinies sans affichage après une erreur API quand la télémétrie est désactivée."
+          }
+        },
+        {
+          "text": "Fixed auto mode refusing many actions that one of your hooks had changed",
+          "cleanText": "Fixed auto mode refusing many actions that one of your hooks had changed",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "Plugins & Skills"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "notable",
+            "resume": "Correction du mode auto qui refusait des actions modifiées par des hooks."
+          }
+        },
+        {
+          "text": "Fixed MCP tools staying unavailable after a slow reply from a remote server, calls hanging after a bad reply, and results with many images being cut short",
+          "cleanText": "Fixed MCP tools staying unavailable after a slow reply from a remote server, calls hanging after a bad reply, and results with many images being cut short",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "notable",
+            "resume": "Correction des problèmes de disponibilité et de blocage des outils MCP après des réponses lentes."
+          }
+        },
+        {
+          "text": "Fixed HTTP hooks at `localhost` being refused on some computers, and SessionStart hooks' output not reaching Claude after you edit an earlier message in the desktop app",
+          "cleanText": "Fixed HTTP hooks at `localhost` being refused on some computers, and SessionStart hooks' output not reaching Claude after you edit an earlier message in the desktop app",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "notable",
+            "resume": "Correction des erreurs de hooks HTTP sur localhost et des problèmes de transmission de données."
+          }
+        },
+        {
+          "text": "Fixed artifacts that couldn't be published after `/clear`, a rewind or a fork, couldn't be opened after switching accounts, or were wrongly reported as missing",
+          "cleanText": "Fixed artifacts that couldn't be published after `/clear`, a rewind or a fork, couldn't be opened after switching accounts, or were wrongly reported as missing",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Correction des erreurs de publication et d'accès aux artefacts après certaines actions."
+          }
+        },
+        {
+          "text": "Fixed `pkill` and `kill` commands that Claude runs sometimes crashing the desktop app or ending their own session",
+          "cleanText": "Fixed `pkill` and `kill` commands that Claude runs sometimes crashing the desktop app or ending their own session",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction des plantages de l'application lors de l'exécution de commandes de terminaison de processus."
+          }
+        },
+        {
+          "text": "Fixed Claude being told, in side chats and forks in the desktop app, that running background commands had stopped",
+          "cleanText": "Fixed Claude being told, in side chats and forks in the desktop app, that running background commands had stopped",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction des fausses notifications indiquant l'arrêt des commandes en arrière-plan."
+          }
+        },
+        {
+          "text": "Fixed `/goal clear` doing nothing in the desktop app while Claude is working",
+          "cleanText": "Fixed `/goal clear` doing nothing in the desktop app while Claude is working",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de l'inefficacité de la commande /goal clear dans l'application desktop."
+          }
+        },
+        {
+          "text": "Fixed a `grep` or `diff` that was killed being reported as \"No matches found\" or \"Files differ\"",
+          "cleanText": "Fixed a `grep` or `diff` that was killed being reported as \"No matches found\" or \"Files differ\"",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Correction des faux résultats négatifs lors de l'interruption de commandes grep ou diff."
+          }
+        },
+        {
+          "text": "Fixed pressing Esc in a cloud session sometimes stopping background agents too",
+          "cleanText": "Fixed pressing Esc in a cloud session sometimes stopping background agents too",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction de l'arrêt accidentel des agents en arrière-plan lors de l'appui sur Échap."
+          }
+        },
+        {
+          "text": "Fixed messages to a running subagent being refused in organizations that turn on the security-guidance plugin",
+          "cleanText": "Fixed messages to a running subagent being refused in organizations that turn on the security-guidance plugin",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Correction du refus des messages vers un sous-agent dans les organisations avec le plugin de sécurité."
+          }
+        },
+        {
+          "text": "Fixed some plugins being turned off by an update (regression in 2.1.339)",
+          "cleanText": "Fixed some plugins being turned off by an update (regression in 2.1.339)",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "mineur",
+            "resume": "Correction d'un bug qui désactivait certains plugins après une mise à jour."
+          }
+        },
+        {
+          "text": "Fixed `claude respawn --all` repeating shell commands that had already run, and leaving finished background sessions on the old version after an update",
+          "cleanText": "Fixed `claude respawn --all` repeating shell commands that had already run, and leaving finished background sessions on the old version after an update",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction de la répétition de commandes et de la gestion des sessions en arrière-plan lors d'une mise à jour."
+          }
+        },
+        {
+          "text": "Fixed Ctrl+C and Ctrl+D doing nothing at some prompts, such as the ones about Chrome and Remote Control",
+          "cleanText": "Fixed Ctrl+C and Ctrl+D doing nothing at some prompts, such as the ones about Chrome and Remote Control",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Restauration de la réactivité des touches Ctrl+C et Ctrl+D sur certains prompts."
+          }
+        },
+        {
+          "text": "Fixed a mistyped `maxEffortLevel` or `forceLoginMethod` in managed settings being ignored without a warning",
+          "cleanText": "Fixed a mistyped `maxEffortLevel` or `forceLoginMethod` in managed settings being ignored without a warning",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "mineur",
+            "resume": "Correction de l'ignorance silencieuse de certaines erreurs de configuration dans les paramètres gérés."
+          }
+        },
+        {
+          "text": "Fixed `/logout` not being available on Bedrock, Vertex and Foundry in organizations managed in Anthropic's Enterprise Admin Console",
+          "cleanText": "Fixed `/logout` not being available on Bedrock, Vertex and Foundry in organizations managed in Anthropic's Enterprise Admin Console",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "mineur",
+            "resume": "Rétablissement de la commande de déconnexion pour les utilisateurs Enterprise sur Bedrock, Vertex et Foundry."
+          }
+        },
+        {
+          "text": "Fixed Claude Code crashing when `~/.claude.json` contains an invalid value",
+          "cleanText": "Fixed Claude Code crashing when `~/.claude.json` contains an invalid value",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Correction d'un plantage lié à une valeur invalide dans le fichier de configuration utilisateur."
+          }
+        },
+        {
+          "text": "Fixed Claude Code not starting when `NODE_OPTIONS` has `--inspect` in it",
+          "cleanText": "Fixed Claude Code not starting when `NODE_OPTIONS` has `--inspect` in it",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Correction d'un problème empêchant le démarrage de l'outil avec l'option d'inspection Node.js."
+          }
+        },
+        {
+          "text": "Fixed workflows sometimes stopping with a \"bad file descriptor\" error",
+          "cleanText": "Fixed workflows sometimes stopping with a \"bad file descriptor\" error",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction d'erreurs de type 'bad file descriptor' interrompant parfois les workflows."
+          }
+        },
+        {
+          "text": "Fixed a freeze when a long file or notebook cell is shown in a very narrow window",
+          "cleanText": "Fixed a freeze when a long file or notebook cell is shown in a very narrow window",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction d'un gel de l'affichage lors de la lecture de fichiers longs dans des fenêtres étroites."
+          }
+        },
+        {
+          "text": "Fixed descriptions of running commands not showing in Hindi, Thai and some other languages",
+          "cleanText": "Fixed descriptions of running commands not showing in Hindi, Thai and some other languages",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de l'affichage des descriptions de commandes dans plusieurs langues (Hindi, Thaï, etc.)."
+          }
+        },
+        {
+          "text": "Remote Control: Fixed messages being lost when Claude Code closed or restarted before Claude had read them",
+          "cleanText": "Remote Control: Fixed messages being lost when Claude Code closed or restarted before Claude had read them",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Évite la perte de messages lors d'un redémarrage ou de la fermeture de Claude Code en mode Remote Control."
+          }
+        },
+        {
+          "text": "Windows: Fixed tools of local Python MCP servers hanging when they start another program, such as Git",
+          "cleanText": "Windows: Fixed tools of local Python MCP servers hanging when they start another program, such as Git",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "notable",
+            "resume": "Résolution des blocages des serveurs Python MCP sur Windows lors du lancement d'autres programmes."
+          }
+        },
+        {
+          "text": "Windows: Fixed commands that hang or keep running after you stop them, on an unreachable network drive or over SSH",
+          "cleanText": "Windows: Fixed commands that hang or keep running after you stop them, on an unreachable network drive or over SSH",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Correction des commandes qui restent bloquées sur Windows via SSH ou sur un lecteur réseau inaccessible."
+          }
+        },
+        {
+          "text": "Improved the speed of diffs for small edits in very large files",
+          "cleanText": "Improved the speed of diffs for small edits in very large files",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Accélération de la génération des diffs pour les petites modifications dans les fichiers volumineux."
+          }
+        },
+        {
+          "text": "Improved cloud scheduled tasks: if nobody answers when Claude asks to open a web page, it now searches for the page instead",
+          "cleanText": "Improved cloud scheduled tasks: if nobody answers when Claude asks to open a web page, it now searches for the page instead",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Amélioration des tâches planifiées : Claude effectue une recherche si vous ne répondez pas pour ouvrir une page web."
+          }
+        },
+        {
+          "text": "Windows: Improved memory use, by about a quarter for each session, and how quickly hooks start on Bedrock, Vertex and Foundry",
+          "cleanText": "Windows: Improved memory use, by about a quarter for each session, and how quickly hooks start on Bedrock, Vertex and Foundry",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "Security & Governance",
+            "Plugins & Skills",
+            "Performance & Reliability",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Optimisation de la mémoire sur Windows et démarrage plus rapide des hooks pour les services cloud."
+          }
+        },
+        {
+          "text": "Changed accept edits mode to ask before every `mv`; headless, background and scheduled runs in that mode now need an allow rule such as `Bash(mv *)`",
+          "cleanText": "Changed accept edits mode to ask before every `mv`; headless, background and scheduled runs in that mode now need an allow rule such as `Bash(mv *)`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Le mode acceptation demande désormais une confirmation avant chaque commande de déplacement de fichier."
+          }
+        },
+        {
+          "text": "Changed auto mode to block browser and simulator actions from MCP servers, such as Playwright clicks, when its safety check flags them, even if a rule allows them",
+          "cleanText": "Changed auto mode to block browser and simulator actions from MCP servers, such as Playwright clicks, when its safety check flags them, even if a rule allows them",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "MCP & Tools",
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Le mode auto bloque désormais les actions navigateur suspectes des serveurs MCP, même si une règle l'autorise."
+          }
+        },
+        {
+          "text": "Changed computer use on macOS 15 or later to work in the background, so you can keep using your Mac; to go back, change \"How Claude uses the apps you allow\" in `/config`",
+          "cleanText": "Changed computer use on macOS 15 or later to work in the background, so you can keep using your Mac; to go back, change \"How Claude uses the apps you allow\" in `/config`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "L'utilisation de l'ordinateur sur macOS peut désormais se faire en arrière-plan sans bloquer votre usage."
+          }
+        },
+        {
+          "text": "Changed Claude Code to usually stop when a Team or Enterprise login expires, instead of continuing on a saved Console sign-in",
+          "cleanText": "Changed Claude Code to usually stop when a Team or Enterprise login expires, instead of continuing on a saved Console sign-in",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Claude Code s'arrête désormais proprement lorsque la session Team ou Enterprise expire."
+          }
+        },
+        {
+          "text": "Changed Remote Control to stop when the computer signs in to a different account, and in the desktop app to start without earlier messages that belong to another account",
+          "cleanText": "Changed Remote Control to stop when the computer signs in to a different account, and in the desktop app to start without earlier messages that belong to another account",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Sécurisation du Remote Control : arrêt automatique lors d'un changement de compte utilisateur."
+          }
+        },
+        {
+          "text": "Changed plugins from third-party marketplaces: most edits to a plugin's marketplace listing now reach you only with a new version or a reinstall",
+          "cleanText": "Changed plugins from third-party marketplaces: most edits to a plugin's marketplace listing now reach you only with a new version or a reinstall",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "mineur",
+            "resume": "Les mises à jour de fiches de plugins tiers nécessitent désormais une réinstallation ou une nouvelle version."
+          }
+        },
+        {
+          "text": "Changed plugin downloads to fail when git can't apply an address rewrite (`insteadOf`) from your git template",
+          "cleanText": "Changed plugin downloads to fail when git can't apply an address rewrite (`insteadOf`) from your git template",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "mineur",
+            "resume": "Échec du téléchargement de plugins si la configuration Git 'insteadOf' ne peut pas être appliquée."
+          }
+        },
+        {
+          "text": "Changed skills, commands, and agents from a project or plugin to not load if the frontmatter at the top of their file is over 64 KB; `/status` names the file",
+          "cleanText": "Changed skills, commands, and agents from a project or plugin to not load if the frontmatter at the top of their file is over 64 KB; `/status` names the file",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "mineur",
+            "resume": "Limitation de la taille de l'en-tête des fichiers de configuration pour les agents et commandes."
+          }
+        },
+        {
+          "text": "Changed Esc to also cancel a workflow that you asked to resume while Claude was working",
+          "cleanText": "Changed Esc to also cancel a workflow that you asked to resume while Claude was working",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "La touche Échap permet désormais d'annuler un workflow que vous aviez demandé de reprendre."
+          }
+        },
+        {
+          "text": "Changed the \"You should know\" plugin to ask why you dismissed a note only about one time in five",
+          "cleanText": "Changed the \"You should know\" plugin to ask why you dismissed a note only about one time in five",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "mineur",
+            "resume": "Le plugin de rappel demande moins souvent la raison de l'ignorance d'une note."
+          }
+        },
+        {
+          "text": "Windows: Changed how Bash commands treat backslashes, to match Git Bash; check skills and instructions for commands with two backslashes in a row",
+          "cleanText": "Windows: Changed how Bash commands treat backslashes, to match Git Bash; check skills and instructions for commands with two backslashes in a row",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Sous Windows, le traitement des antislashs dans Bash est désormais aligné sur Git Bash."
+          }
+        },
+        {
+          "text": "Self-hosted runner: Changed (breaking) sessions to use the cloud provider and sign-in command in `managed-settings.json`, on your cloud bill; before you update, delete any there that you don't want",
+          "cleanText": "Self-hosted runner: Changed (breaking) sessions to use the cloud provider and sign-in command in `managed-settings.json`, on your cloud bill; before you update, delete any there that you don't want",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "majeur",
+            "resume": "Changement majeur pour les runners auto-hébergés : les sessions utilisent désormais vos identifiants cloud."
+          }
+        },
+        {
+          "text": "Self-hosted runner: Changed the orchestrator to delete the files it wrote to `--debug-dir` when it exits",
+          "cleanText": "Self-hosted runner: Changed the orchestrator to delete the files it wrote to `--debug-dir` when it exits",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "L'orchestrateur supprime désormais les fichiers de debug à la fermeture."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed typed text being lost and clicks being ignored in the chat panel, and keyboard shortcuts acting on the open file after you answer a prompt",
+          "cleanText": "Fixed typed text being lost and clicks being ignored in the chat panel, and keyboard shortcuts acting on the open file after you answer a prompt",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Correction des bugs de saisie, de clics et de raccourcis clavier dans le panneau de chat VSCode."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed the session list showing deleted sessions, and sometimes failing to load Web sessions",
+          "cleanText": "Fixed the session list showing deleted sessions, and sometimes failing to load Web sessions",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de l'affichage des sessions supprimées et du chargement des sessions Web dans VSCode."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed suggested tasks starting in your default mode instead of the one their session uses",
+          "cleanText": "Fixed suggested tasks starting in your default mode instead of the one their session uses",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Les tâches suggérées dans VSCode utilisent désormais le mode correct de la session."
+          }
+        },
+        {
+          "text": "[VSCode] Improved memory use, mostly in long sessions, and fixed a short freeze when a very long session opens",
+          "cleanText": "Improved memory use, mostly in long sessions, and fixed a short freeze when a very long session opens",
+          "scope": "VSCode",
+          "actionType": "Improved",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Amélioration de la mémoire et correction des gels lors de l'ouverture de longues sessions VSCode."
+          }
+        },
+        {
+          "text": "[VSCode] Improved how quickly Claude Code first starts after you install the extension, on macOS 14 or later",
+          "cleanText": "Improved how quickly Claude Code first starts after you install the extension, on macOS 14 or later",
+          "scope": "VSCode",
+          "actionType": "Improved",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Démarrage plus rapide de l'extension VSCode sur macOS 14 ou version ultérieure."
+          }
+        },
+        {
+          "text": "[VSCode] Improved the start screen in the new look: recent sessions now show which one needs your input",
+          "cleanText": "Improved the start screen in the new look: recent sessions now show which one needs your input",
+          "scope": "VSCode",
+          "actionType": "Improved",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "L'écran d'accueil VSCode indique désormais quelles sessions récentes attendent une action."
+          }
+        },
+        {
+          "text": "[Claude Code on the web] Added live output for more commands in some cloud sessions, so you can follow them while they run",
+          "cleanText": "Added live output for more commands in some cloud sessions, so you can follow them while they run",
+          "scope": "Claude Code on the web",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Affichage en direct de la sortie de plus de commandes dans les sessions cloud sur le web."
+          }
+        },
+        {
+          "text": "[Claude Code on the web] Fixed Claude sometimes starting again just after you press Stop in a cloud session",
+          "cleanText": "Fixed Claude sometimes starting again just after you press Stop in a cloud session",
+          "scope": "Claude Code on the web",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction d'un bug où Claude redémarrait immédiatement après l'arrêt d'une session web."
+          }
+        },
+        {
+          "text": "[Claude Code on the web] Fixed scheduled tasks for draft pull requests often not running, and one-time tasks missing from the Scheduled tasks page while they run",
+          "cleanText": "Fixed scheduled tasks for draft pull requests often not running, and one-time tasks missing from the Scheduled tasks page while they run",
+          "scope": "Claude Code on the web",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction de l'exécution des tâches planifiées pour les pull requests et l'affichage des tâches."
+          }
+        },
+        {
+          "text": "[Claude Code on the web] Fixed the full output of long commands, and files in sessions without a repository, often not opening",
+          "cleanText": "Fixed the full output of long commands, and files in sessions without a repository, often not opening",
+          "scope": "Claude Code on the web",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Correction de l'affichage des sorties longues et de l'ouverture des fichiers sur le web."
+          }
+        },
+        {
+          "text": "[Claude Code on the web] Fixed `/output-style` being refused in cloud and Remote Control sessions",
+          "cleanText": "Fixed `/output-style` being refused in cloud and Remote Control sessions",
+          "scope": "Claude Code on the web",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "High",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "La commande /output-style est désormais acceptée dans les sessions cloud et Remote Control."
+          }
+        },
+        {
+          "text": "[Claude Code on the web] Improved files you have open: they now usually update while Claude edits them, not only when it finishes",
+          "cleanText": "Improved files you have open: they now usually update while Claude edits them, not only when it finishes",
+          "scope": "Claude Code on the web",
+          "actionType": "Improved",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Les fichiers ouverts sur le web se mettent à jour en temps réel pendant les modifications de Claude."
+          }
+        },
+        {
+          "text": "[Claude Code on the web] Improved cloud sessions to accept more images in one message",
+          "cleanText": "Improved cloud sessions to accept more images in one message",
+          "scope": "Claude Code on the web",
+          "actionType": "Improved",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Possibilité d'envoyer plus d'images en un seul message dans les sessions cloud sur le web."
+          }
+        },
+        {
+          "text": "[Claude Code on the web] Improved scheduled tasks that can't run because GitHub isn't connected: their page now usually says so",
+          "cleanText": "Improved scheduled tasks that can't run because GitHub isn't connected: their page now usually says so",
+          "scope": "Claude Code on the web",
+          "actionType": "Improved",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Meilleure indication sur le web lorsque les tâches planifiées échouent à cause de GitHub."
+          }
+        },
+        {
+          "text": "[Claude Code on the web] Changed archiving an idle cloud session to usually skip the confirmation when background tasks are running; archiving can stop them",
+          "cleanText": "Changed archiving an idle cloud session to usually skip the confirmation when background tasks are running; archiving can stop them",
+          "scope": "Claude Code on the web",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "L'archivage des sessions cloud inactives saute la confirmation si des tâches tournent en fond."
+          }
+        },
+        {
+          "text": "[Remote Control] Fixed sessions seeming stuck while they wait for an answer that you can only give on your computer; they now say so (requires Claude Code v2.1.326 or later)",
+          "cleanText": "Fixed sessions seeming stuck while they wait for an answer that you can only give on your computer; they now say so (requires Claude Code v2.1.326 or later)",
+          "scope": "Remote Control",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Le mode Remote Control indique désormais quand une session attend une réponse locale."
+          }
+        },
+        {
+          "text": "[Remote Control] Fixed Open in Terminal and `/teleport` sometimes giving you a command that opens an empty session",
+          "cleanText": "Fixed Open in Terminal and `/teleport` sometimes giving you a command that opens an empty session",
+          "scope": "Remote Control",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction des commandes d'ouverture de terminal et /teleport qui créaient des sessions vides."
+          }
+        },
+        {
+          "text": "[Remote Control] Fixed claude.ai/code showing a cost of $0.00 for terminal sessions, and hiding unchanged lines with no way to show them",
+          "cleanText": "Fixed claude.ai/code showing a cost of $0.00 for terminal sessions, and hiding unchanged lines with no way to show them",
+          "scope": "Remote Control",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Correction de l'affichage des coûts et de la visibilité des lignes inchangées en Remote Control."
+          }
+        },
+        {
+          "text": "[Claude Tag] Added a record in the Compliance API, on Enterprise plans and with Slack IDs, when Claude is first added to or used in a Slack channel",
+          "cleanText": "Added a record in the Compliance API, on Enterprise plans and with Slack IDs, when Claude is first added to or used in a Slack channel",
+          "scope": "Claude Tag",
+          "actionType": "Added",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "mineur",
+            "resume": "Enregistrement de l'ajout de Claude dans un canal Slack via l'API Compliance (Enterprise)."
+          }
+        },
+        {
+          "text": "[Claude Tag] Fixed an environment's setup script running again for most new Slack threads, so Claude can often start sooner",
+          "cleanText": "Fixed an environment's setup script running again for most new Slack threads, so Claude can often start sooner",
+          "scope": "Claude Tag",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Réduction du temps de démarrage de Claude dans les nouveaux fils Slack."
+          }
+        },
+        {
+          "text": "[Claude Tag] Fixed Claude sometimes being unable to use a channel's GitHub repositories when the environment has limited network access",
+          "cleanText": "Fixed Claude sometimes being unable to use a channel's GitHub repositories when the environment has limited network access",
+          "scope": "Claude Tag",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.340",
+          "date": "2026-12-08",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Correction d'un problème d'accès aux dépôts GitHub dans les environnements réseau limités."
+          }
+        }
+      ]
+    },
     {
       "version": "2.1.339",
       "date": "December 7, 2026",
@@ -52144,8 +53446,8 @@
           }
         },
         {
-          "text": "Changed `--add-dir` directories to register plugin marketplaces only once that directory's own trust dialog has been accepted",
-          "cleanText": "Changed `--add-dir` directories to register plugin marketplaces only once that directory's own trust dialog has been accepted",
+          "text": "Changed `--add-dir` directories to contribute `extraKnownMarketplaces`, and in interactive sessions `enabledPlugins`, only once that directory's own trust dialog has been accepted",
+          "cleanText": "Changed `--add-dir` directories to contribute `extraKnownMarketplaces`, and in interactive sessions `enabledPlugins`, only once that directory's own trust dialog has been accepted",
           "scope": "Core CLI",
           "actionType": "Changed",
           "tags": [
@@ -52157,9 +53459,9 @@
           "version": "2.1.319",
           "date": "2026-11-06",
           "ia": {
-            "domaine": "securite",
+            "domaine": "mcp",
             "impact": "notable",
-            "resume": "L'ajout de répertoires via --add-dir attend désormais l'acceptation du dialogue de confiance du plugin."
+            "resume": "L'ajout de répertoires via --add-dir permet désormais d'activer des plugins et marketplaces après validation de la confiance."
           }
         },
         {

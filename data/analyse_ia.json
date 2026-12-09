@@ -40584,6 +40584,538 @@
    "impact": "mineur",
    "resume": "Correction de l'affichage des tâches planifiées pour les administrateurs de Claude Tag.",
    "le": "2026-12-08T06:14:36Z"
+  },
+  "0989b68e54aea0b4": {
+   "version": "2.1.340",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Les administrateurs peuvent désormais verrouiller le niveau d'effort autorisé pour leur organisation.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "146f50cea4636b66": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Ajout de la connexion Google pour les organisations utilisant Vertex AI via la console Enterprise.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "13351846d60aa7d8": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Affichage d'avertissements en cas d'échec d'installation d'un plugin ou de sauvegarde de transcript.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "8780c7d40cf9144a": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Sécurité renforcée : les requêtes sont refusées si les paramètres de l'organisation ne sont pas chargés.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "9db06338249cec8d": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "L'adresse IP et l'agent utilisateur sont désormais ajoutés aux événements d'audit pour plus de traçabilité.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "92712f1ade7a701a": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Avertissements concernant la fin de support de certains paramètres de Claude Desktop en 2026.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "315ca51464a341ac": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction d'un plantage de Claude Code dans les conteneurs Linux Intel sur Mac Apple Silicon.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "b9da4ae8926a08f8": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de la perte de messages lors de la reprise d'une conversation interrompue.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "884435015f947a64": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction des blocages de Claude Code liés à des réponses lentes de l'outil Git.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "bbe1e467950d6afa": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des problèmes de texte collé perdu ou de caractères non-English mal affichés.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "da56b270dca1a7ac": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'une confusion entre le message de démarrage et la question sur le Remote Control.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "48fc4f15b1c8a4a6": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Correction du problème nécessitant un redémarrage pour activer le 'computer use' après connexion.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "929d478fad81ddc3": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Amélioration de la stabilité du Code Mode pour éviter la fermeture prématurée des questions.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "0c01fc55e0b5271d": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Le Code Mode attend désormais jusqu'à 5 minutes pour lire ou éditer un fichier au lieu de s'arrêter.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "140d4b5c3bc566b7": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction des attentes infinies sans affichage après une erreur API quand la télémétrie est désactivée.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "6f88f6a62534af3b": {
+   "version": "2.1.340",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Correction du mode auto qui refusait des actions modifiées par des hooks.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "b69db6b865f4ccfe": {
+   "version": "2.1.340",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Correction des problèmes de disponibilité et de blocage des outils MCP après des réponses lentes.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "1bf13bd37a609c18": {
+   "version": "2.1.340",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Correction des erreurs de hooks HTTP sur localhost et des problèmes de transmission de données.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "cf644364b3153fc3": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction des erreurs de publication et d'accès aux artefacts après certaines actions.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "8e87c537cbaf13e2": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des plantages de l'application lors de l'exécution de commandes de terminaison de processus.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "14d191a99bc9672b": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des fausses notifications indiquant l'arrêt des commandes en arrière-plan.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "83bf9231c388e484": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'inefficacité de la commande /goal clear dans l'application desktop.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "4da021bcd175ebb4": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction des faux résultats négatifs lors de l'interruption de commandes grep ou diff.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "e9fbf8e1e8e59926": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de l'arrêt accidentel des agents en arrière-plan lors de l'appui sur Échap.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "8341a00c2006ff94": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Correction du refus des messages vers un sous-agent dans les organisations avec le plugin de sécurité.",
+   "le": "2026-12-09T06:05:12Z"
+  },
+  "78a908493ac474bb": {
+   "version": "2.1.340",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Correction d'un bug qui désactivait certains plugins après une mise à jour.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "e5d809aea755dfec": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de la répétition de commandes et de la gestion des sessions en arrière-plan lors d'une mise à jour.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "fb1b04c89b54a451": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Restauration de la réactivité des touches Ctrl+C et Ctrl+D sur certains prompts.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "721313419a043667": {
+   "version": "2.1.340",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Correction de l'ignorance silencieuse de certaines erreurs de configuration dans les paramètres gérés.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "33e3ea49a81063b9": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Rétablissement de la commande de déconnexion pour les utilisateurs Enterprise sur Bedrock, Vertex et Foundry.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "d33a507101eaa360": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction d'un plantage lié à une valeur invalide dans le fichier de configuration utilisateur.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "8dbacbf6e9f88dcf": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction d'un problème empêchant le démarrage de l'outil avec l'option d'inspection Node.js.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "7569aac6ea3e6b60": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction d'erreurs de type 'bad file descriptor' interrompant parfois les workflows.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "ed0709365348e10f": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'un gel de l'affichage lors de la lecture de fichiers longs dans des fenêtres étroites.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "303c4cdee93e9d39": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des descriptions de commandes dans plusieurs langues (Hindi, Thaï, etc.).",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "00e09e4c73353490": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Évite la perte de messages lors d'un redémarrage ou de la fermeture de Claude Code en mode Remote Control.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "da5041b2c4244423": {
+   "version": "2.1.340",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Résolution des blocages des serveurs Python MCP sur Windows lors du lancement d'autres programmes.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "aa37024404f3ed23": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction des commandes qui restent bloquées sur Windows via SSH ou sur un lecteur réseau inaccessible.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "0ce5ba8d141bea75": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Accélération de la génération des diffs pour les petites modifications dans les fichiers volumineux.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "8e2a422c0dfdb4fa": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Amélioration des tâches planifiées : Claude effectue une recherche si vous ne répondez pas pour ouvrir une page web.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "86dacf7d06d429d3": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Optimisation de la mémoire sur Windows et démarrage plus rapide des hooks pour les services cloud.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "69656b89b0125e1c": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Le mode acceptation demande désormais une confirmation avant chaque commande de déplacement de fichier.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "a1ad414edddef131": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Le mode auto bloque désormais les actions navigateur suspectes des serveurs MCP, même si une règle l'autorise.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "d485b204d88a44be": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "L'utilisation de l'ordinateur sur macOS peut désormais se faire en arrière-plan sans bloquer votre usage.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "fba7bb17bd5813b9": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Claude Code s'arrête désormais proprement lorsque la session Team ou Enterprise expire.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "bddbdfd3a1cb0986": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Sécurisation du Remote Control : arrêt automatique lors d'un changement de compte utilisateur.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "cbfd3200d04311a8": {
+   "version": "2.1.340",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Les mises à jour de fiches de plugins tiers nécessitent désormais une réinstallation ou une nouvelle version.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "a4ea7daeb42ca19d": {
+   "version": "2.1.340",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Échec du téléchargement de plugins si la configuration Git 'insteadOf' ne peut pas être appliquée.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "1b62576475fed9ce": {
+   "version": "2.1.340",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Limitation de la taille de l'en-tête des fichiers de configuration pour les agents et commandes.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "50163e240acf10ff": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "La touche Échap permet désormais d'annuler un workflow que vous aviez demandé de reprendre.",
+   "le": "2026-12-09T06:05:53Z"
+  },
+  "fff22c64d38cb790": {
+   "version": "2.1.340",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Le plugin de rappel demande moins souvent la raison de l'ignorance d'une note.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "b3603022ff875e09": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Sous Windows, le traitement des antislashs dans Bash est désormais aligné sur Git Bash.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "b8c7083f698debcf": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "majeur",
+   "resume": "Changement majeur pour les runners auto-hébergés : les sessions utilisent désormais vos identifiants cloud.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "aabefdbd96d4677e": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "L'orchestrateur supprime désormais les fichiers de debug à la fermeture.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "571f8961c7840bdc": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction des bugs de saisie, de clics et de raccourcis clavier dans le panneau de chat VSCode.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "dedefd3d095a83b2": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des sessions supprimées et du chargement des sessions Web dans VSCode.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "aca1cc1ccf94ffb2": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Les tâches suggérées dans VSCode utilisent désormais le mode correct de la session.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "eaeab363e47a238a": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Amélioration de la mémoire et correction des gels lors de l'ouverture de longues sessions VSCode.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "eb0d421c2e63d2c3": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Démarrage plus rapide de l'extension VSCode sur macOS 14 ou version ultérieure.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "093ef7face5a9399": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "L'écran d'accueil VSCode indique désormais quelles sessions récentes attendent une action.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "d8b33aa7cc9e1052": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Affichage en direct de la sortie de plus de commandes dans les sessions cloud sur le web.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "7499cca999ebf00b": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction d'un bug où Claude redémarrait immédiatement après l'arrêt d'une session web.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "bb830114246fd405": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de l'exécution des tâches planifiées pour les pull requests et l'affichage des tâches.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "3efd31cda591d280": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Correction de l'affichage des sorties longues et de l'ouverture des fichiers sur le web.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "c18b4c1afac7c650": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "La commande /output-style est désormais acceptée dans les sessions cloud et Remote Control.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "3d40bb5d2780ce1a": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Les fichiers ouverts sur le web se mettent à jour en temps réel pendant les modifications de Claude.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "c2132728f9f213fd": {
+   "version": "2.1.340",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Possibilité d'envoyer plus d'images en un seul message dans les sessions cloud sur le web.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "4c9e408861f25086": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Meilleure indication sur le web lorsque les tâches planifiées échouent à cause de GitHub.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "f4707937149c525a": {
+   "version": "2.1.340",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "L'archivage des sessions cloud inactives saute la confirmation si des tâches tournent en fond.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "8ecc0a4d91d87b81": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Le mode Remote Control indique désormais quand une session attend une réponse locale.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "421f61d26f32e3f8": {
+   "version": "2.1.340",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des commandes d'ouverture de terminal et /teleport qui créaient des sessions vides.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "84d45bc4268266ed": {
+   "version": "2.1.340",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Correction de l'affichage des coûts et de la visibilité des lignes inchangées en Remote Control.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "e20352acf9b16588": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Enregistrement de l'ajout de Claude dans un canal Slack via l'API Compliance (Enterprise).",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "3aea7fd4903194bb": {
+   "version": "2.1.340",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Réduction du temps de démarrage de Claude dans les nouveaux fils Slack.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "cfafe67a5acb3916": {
+   "version": "2.1.340",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Correction d'un problème d'accès aux dépôts GitHub dans les environnements réseau limités.",
+   "le": "2026-12-09T06:06:31Z"
+  },
+  "bc00ec08276b7b79": {
+   "version": "2.1.319",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "L'ajout de répertoires via --add-dir permet désormais d'activer des plugins et marketplaces après validation de la confiance.",
+   "le": "2026-12-09T06:07:23Z"
   }
  }
 }
