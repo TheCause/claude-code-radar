@@ -41921,6 +41921,741 @@
    "impact": "notable",
    "resume": "Meilleure gestion des erreurs serveur sur Vertex et Foundry avec un système de tentatives espacées.",
    "le": "2026-12-10T06:16:24Z"
+  },
+  "a06d25b2f71a0f6d": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Possibilité de reprendre un workflow interrompu ou échoué en appuyant sur 'p' dans /workflows.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "6f011b61204f13e5": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Sélection de texte facilitée en mode plein écran via la touche Shift et le clic.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "150a7a08cf17faba": {
+   "version": "2.1.345",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Avertissement pour les abonnés indiquant que le mode rapide consomme des crédits d'utilisation.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "75e2e84b57221476": {
+   "version": "2.1.345",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Bascule automatique vers un modèle inférieur si le message est détecté comme de la cryptanalyse.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "f3d449ce0c98348e": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "majeur",
+   "resume": "Nouveaux modes de connexion via Vertex AI et Microsoft Entra ID pour les entreprises.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "6784b19942f5aadf": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Option pour autoriser Claude à consulter certains sites web sans demander de permission à chaque fois.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "b00ebeb6ddb80b1a": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Nouveau réglage permettant aux administrateurs de restreindre l'usage de certaines commandes dans le sandbox.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "190f03931bd3765d": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Les hooks reçoivent désormais des informations sur le modèle et la taille de la fenêtre de contexte.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "63132cc896f775db": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Amélioration du suivi OpenTelemetry avec le coût, le modèle et la taille du contexte par requête.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "2aadb6931cf0f8fb": {
+   "version": "2.1.345",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Alertes sur Bedrock et Vertex en cas de mauvaise configuration de région ou de paramètres de modèle.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "4c5b95285973ceb6": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction de l'installation de npm qui proposait une version obsolète de l'outil.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "45a5b252cbaa9a89": {
+   "version": "2.1.345",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Correction du blocage 'Prompt is too long' lié à la taille excessive des outils MCP.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "6eaec1aa40ce3d6f": {
+   "version": "2.1.345",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Correction des délais de mise à jour des serveurs MCP et des problèmes de timeout après une veille.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "1cf1f6d2ca4960e8": {
+   "version": "2.1.345",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Correction d'un bug fermant accidentellement un autre programme sur macOS et Linux.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "440788bfb17ac1c8": {
+   "version": "2.1.345",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Correction des problèmes de désinstallation ou de chargement des plugins suite à des erreurs de marketplace.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "cf95961f72c7a439": {
+   "version": "2.1.345",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Correction de l'échec de l'installation des plugins officiels lors d'une première utilisation.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "37ae2aa00c9fae33": {
+   "version": "2.1.345",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Correction de l'accès aux marketplaces Bitbucket via SSH.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "b88f5dc55153c8f6": {
+   "version": "2.1.345",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Correction de la sélection de modèles inaccessibles sur Bedrock, Vertex et Foundry.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "6e5940c591cfe59f": {
+   "version": "2.1.345",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Correction du modèle par défaut pour les membres Enterprise ayant des réglages personnalisés.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "a09c84e3de12947a": {
+   "version": "2.1.345",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Correction d'un changement de modèle erroné lors de la reprise de conversations via une passerelle.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "36af3c7d2462a8db": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de la fonction 'rewind' qui écrasait vos modifications locales après un refus d'édition.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "e48a57828f4f4946": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de la suppression silencieuse des images et documents lors d'un refus de l'API.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "f23a4b1fd6fddf23": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Les échecs de hooks en arrière-plan sont désormais signalés explicitement.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "6fab0af006bab06c": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Correction des chemins de répertoire et de la lecture du fichier CLAUDE.md dans les hooks.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "ddc5157ecb6e49bd": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Correction de l'ignorance des règles personnalisées si le dossier contient un lien symbolique.",
+   "le": "2026-12-11T06:04:15Z"
+  },
+  "d6ac9fd81d550602": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Les sous-agents acceptent désormais les commandes Bash classiques comme les boucles ou la commande source.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "b52a747817242a75": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction des lenteurs des sous-agents en parallèle dans les dépôts Git volumineux.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "85feda0d45925531": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction du comportement des sous-agents lors de l'exécution de tâches planifiées.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "894f6e18d9d70963": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Résolution des problèmes de verrouillage ou de suppression prématurée des worktrees des sous-agents.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "acf338b10cc0638e": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Claude ne reste plus bloqué à attendre des agents de fond déjà terminés lors d'un rewind ou retry.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "486fa30d3007bb79": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Les touches Stop et Esc permettent désormais d'arrêter une commande passée en arrière-plan.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "c85a59f3dcca8f03": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "La commande /stop dans les agents indique désormais la session correcte à cibler.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "04e356ea6fe3fa81": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des blocages des sessions de fond lors du premier tour après un redémarrage.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "447807462727bef5": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Réduction des demandes de permission répétitives lors de l'utilisation de /code-review.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "b64be6b8a0eee195": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des erreurs de compétences inconnues lors de l'utilisation de nouvelles fonctions sauvegardées.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "524b5aaa6d9fa345": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Le mode auto ne bloque plus indûment l'accès à certains outils comme PowerShell sur Windows.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "c3b9817c7582730e": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Claude respecte désormais l'arrêt de la mémorisation automatique dans les conversations.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "e2f33e63b150f014": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "La commande purge gère mieux les liens symboliques pour éviter de laisser des données résiduelles.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "50883c9827f331d9": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Réduction de la consommation de mémoire lors de l'édition de fichiers très volumineux.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "4dae72812c8d4985": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Amélioration de l'affichage des options et réglages sur les fenêtres de terminal étroites.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "79bdb3f7b2110f93": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction des problèmes de sélection et de défilement de texte en mode plein écran.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "bcd5882bb0c4d42b": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Suppression des demandes d'accès inutiles aux dossiers sur macOS au démarrage.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "99f6ff2fba9e39fd": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction du lancement des commandes sandboxées sous Linux dans certains cas de permissions.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "fbb7f9a487a9dda3": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction du chargement du fichier .profile sous Linux avec les variables d'environnement.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "443be64c6dedba58": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du mode vocal (/voice on) qui était refusé par erreur.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "e2a64df98f59da40": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage de certains modèles dans le sélecteur /model.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "eff1a06c3b63ff27": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction du calcul du temps d'activité qui incluait les périodes de veille de l'ordinateur.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "a8098d3423747f94": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des blocages et des problèmes de permissions dans les sessions Cloud et Remote Control.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "ffb429337a5ec57e": {
+   "version": "2.1.345",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Amélioration de la stabilité et des logs pour la fonction Remote Control.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "0490c093b19db3f8": {
+   "version": "2.1.345",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Le renommage des sessions Remote Control est désormais correctement pris en compte.",
+   "le": "2026-12-11T06:04:38Z"
+  },
+  "4ff7e314d37594a4": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage des caractères asiatiques et des lenteurs de commandes sous PowerShell sur Windows.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "7e1edcb0805d07e8": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction d'un bug empêchant les sous-agents et workflows de fonctionner après une mise en veille sur Windows.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "99ff85dcf7a4aa4b": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Le démarrage est accéléré avec un affichage de l'invite jusqu'à 2 secondes plus rapide.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "a99ef43e30853afb": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Amélioration de l'accessibilité : les lecteurs d'écran décrivent mieux les formulaires, les onglets et les diffs.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "e0c173e7080e0de4": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Navigation améliorée des suggestions par les flèches et validation plus sûre avec la touche Entrée.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "2a6e2a61a5035ebf": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Les titres de session sont désormais plus explicites en indiquant l'objectif du travail.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "c9e5c668e21af5a5": {
+   "version": "2.1.345",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Réduction de la consommation de tokens pour les lignes de statut des sous-agents via un proxy.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "ebdbefc35d78d234": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "majeur",
+   "resume": "Le mode Plan devient intelligent : Claude décide seul de l'usage des agents d'exploration et de planification.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "2b89175ac79c77ef": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Claude interrompt ses actions prévues pour recalculer sa stratégie après chaque réponse de l'utilisateur.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "80617cea12049f14": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "La mémoire automatique permet à Claude d'appliquer des instructions persistantes sans redemander l'autorisation.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "8f5642db3eb352b6": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "La commande /release-notes devient /changelog, offrant un historique des nouveautés consultable.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "3c308debc75ec3ab": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Les commandes de connexion et déconnexion redirigent désormais vers le nouveau système d'authentification.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "13322d5be47e7c8c": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Le mode auto ignore désormais les approbations des hooks de compétences et d'agents pour plus de fluidité.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "d245dd858615d7e1": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Le mode auto soumet désormais les commandes Bash sandbox à une vérification de sécurité systématique.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "d5ce1f903698ae73": {
+   "version": "2.1.345",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Sur Bedrock et Vertex, la commande /model liste désormais toutes les versions disponibles.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "326b254119698305": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Restauration du comportement précédent concernant l'ignorance de certains profils de préférences macOS.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "4dae45b8a0f80e59": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Sur macOS, Claude peut réutiliser les applications autorisées durant les dernières 24 heures.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "5a2b9dcd7cdd95ee": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Modification de la recherche du runtime de la sandbox dans le PATH de l'utilisateur.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "329b63cadfb05379": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "majeur",
+   "resume": "Les paramètres de sandbox invalides ne sont plus ignorés et peuvent désormais bloquer le démarrage.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "1c588e8ee804830e": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Nécessité pour les admins Workforce Identity de configurer l'URL de redirection pour la connexion.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "e15c5d3047a0c96e": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Les commandes sandbox dans l'onglet Code peuvent à nouveau lire les identifiants SSH et cloud enregistrés.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "208d108e8f1f0e39": {
+   "version": "2.1.345",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "La commande purge sur Windows est plus prudente et liste les fichiers à supprimer manuellement.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "00f7ce1bc800ba70": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Ajout de métriques et de logs détaillés pour le démarrage des sessions sur les runners auto-hébergés.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "f2f3e662fe04fceb": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Ajout d'avertissements sur les échecs de démarrage de runner pour les environnements auto-hébergés.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "15c44a593ed783a1": {
+   "version": "2.1.345",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Correction d'une perte de commits lors de l'utilisation de l'option push sur les runners auto-hébergés.",
+   "le": "2026-12-11T06:05:04Z"
+  },
+  "329ea5f5016568da": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction des erreurs de sortie et de gestion des dossiers temporaires pour les runners auto-hébergés.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "1d7ea5c4945e16ab": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Utilisez un nouveau disque par session pour éviter que d'anciens fichiers n'écrasent le travail d'un collègue.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "01187da84570a05d": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "majeur",
+   "resume": "Changement majeur dans la transmission des commandes git ; attention si vous utilisez un script git personnalisé.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "7e29ac4671069c26": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Nouvelles restrictions sur l'édition du répertoire de base pour les runners sur macOS et Linux.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "a3ca1a4b092a4b98": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Un dossier de hooks bloqué ou lent peut désormais empêcher le démarrage du runner ou de la session.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "42b5aa432f3af6ea": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Le texte du prompt système est désormais ajouté au serveur ; utilisez la version '-file' pour le remplacer.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "cb6f924fd8a57ec4": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Configuration requise de GIT_SSL_CAINFO pour le git géré par Anthropic derrière un proxy inspectant le TLS.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "d015559ca744b2fd": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Prévoyez au moins 110 secondes pour l'arrêt d'un runner lors de l'utilisation de l'option de push de résultat.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "51a1cae86619167b": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Les runners à la demande peuvent bloquer les tests de santé ; augmentez le délai de la sonde de vie.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "c421d3ad58f3bbfe": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Les hooks de l'hôte s'exécutent désormais même s'ils sont listés dans le projet, risquant un double lancement.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "eda9feb053bcb711": {
+   "version": "2.1.345",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Mise à jour des lignes de logs pour faciliter la configuration de vos alertes de surveillance.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "435326b77fa5112e": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Dans VSCode, Claude peut désormais voir vos commandes terminal récentes et vos onglets ouverts.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "e02fc4335b6a3df2": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'un bug de double pression sur Entrée lors de l'approbation d'une permission dans VSCode.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "f5a42844393c8638": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction du redémarrage systématique des serveurs MCP et des hooks à chaque ouverture de fenêtre VSCode.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "67a6b20ae919cde2": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction d'un gel de la fenêtre VSCode lors de la lecture de fichiers très volumineux.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "e8c7dd492bf8b791": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Correction de la commande /model dans le panneau Claude qui ne sauvegardait pas le choix pour les nouveaux chats.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "483feeb9eafe3fde": {
+   "version": "2.1.345",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Correction du sélecteur de modèle sur Bedrock, Vertex et Foundry pour éviter les modèles inaccessibles.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "1b5b3bd5d5b86fda": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'un problème de focus clavier lors de la fermeture automatique d'une demande de permission.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "18b055a769fa2a66": {
+   "version": "2.1.345",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction des problèmes de connexion aux organisations d'entreprise et des pages de connexion MCP mortes.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "515f2904bfd9125c": {
+   "version": "2.1.345",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Amélioration de l'utilisation du CPU pendant les réponses et de la vitesse d'ouverture des sessions longues.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "6f94891d2c8d311c": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Amélioration de la visibilité des boutons de réponse dans le panneau de chat réduit de VSCode.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "6111ae922903b857": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Ajout d'une zone de message dans le panneau des sous-agents pour les sessions cloud et Remote Control.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "b59ac1cc9c29e02a": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Option 'Retry on any runner' pour les administrateurs afin de relancer des sessions en attente.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "6fe6b687d688a80f": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage du dépôt sélectionné dans le panneau latéral lors d'une session cloud.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "003bd0407524061f": {
+   "version": "2.1.345",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "La taille définie par /autocompact est désormais sauvegardée pour vos futures sessions cloud.",
+   "le": "2026-12-11T06:05:26Z"
+  },
+  "93c766b0ff2faa20": {
+   "version": "2.1.345",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Les tâches planifiées ou déclenchées par API sont désormais relancées automatiquement en cas d'erreur temporaire au démarrage.",
+   "le": "2026-12-11T06:05:33Z"
+  },
+  "a54041198ae5f223": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "L'affichage des erreurs d'accès aux dépôts est plus clair et propose un lien direct pour vérifier vos accès GitHub.",
+   "le": "2026-12-11T06:05:33Z"
+  },
+  "e01b86090c4f71fa": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Le message d'erreur lié à l'e-mail GitHub non vérifié inclut désormais un lien vers les paramètres de GitHub.",
+   "le": "2026-12-11T06:05:33Z"
+  },
+  "7005939bcb28f479": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Ajout d'un commutateur pour le mode rapide dans le menu des modèles sur l'interface web.",
+   "le": "2026-12-11T06:05:33Z"
+  },
+  "04b8ef59a5101923": {
+   "version": "2.1.345",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "L'extension Claude Tag pour Slack passe de la version bêta à la disponibilité générale pour les comptes Team et Enterprise.",
+   "le": "2026-12-11T06:05:33Z"
   }
  }
 }
