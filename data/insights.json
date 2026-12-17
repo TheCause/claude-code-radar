@@ -1,15 +1,18 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-16 07:00:08",
-    "latestVersion": "2.1.348",
-    "latestDate": "December 15, 2026",
-    "totalVersions": 460,
-    "totalItems": 12274,
-    "highImpactCount": 2481,
-    "lastUpdatedUtc": "2026-12-16T06:00:08Z",
+    "lastUpdated": "2026-12-17 07:00:09",
+    "latestVersion": "2.1.351",
+    "latestDate": "December 16, 2026",
+    "totalVersions": 463,
+    "totalItems": 12363,
+    "highImpactCount": 2506,
+    "lastUpdatedUtc": "2026-12-17T06:00:09Z",
     "sourceLive": true,
     "analyseIA": {
       "versionsAnalysees": [
+        "2.1.351",
+        "2.1.350",
+        "2.1.349",
         "2.1.348",
         "2.1.347",
         "2.1.346",
@@ -68,34 +71,34 @@
         "2.1.283",
         "2.1.282"
       ],
-      "entreesAnalysees": 6332,
+      "entreesAnalysees": 6419,
       "enAttente": 0,
       "pannes": []
     }
   },
   "actionCounts": {
-    "Added": 1298,
-    "Fixed": 7365,
-    "Other": 1174,
-    "Improved": 1334,
-    "Changed": 1032,
-    "Removed": 71
+    "Other": 1179,
+    "Added": 1304,
+    "Fixed": 7422,
+    "Improved": 1339,
+    "Changed": 1047,
+    "Removed": 72
   },
   "tagCounts": {
-    "Plugins & Skills": 1681,
-    "Terminal & UX": 2891,
-    "General Core": 3643,
-    "Security & Governance": 1503,
-    "MCP & Tools": 851,
-    "Models & Intelligence": 1288,
-    "Multi-Agent & Workflows": 1514,
-    "Performance & Reliability": 1584,
-    "IDE & Cloud Ubiquity": 1127
+    "General Core": 3672,
+    "MCP & Tools": 858,
+    "Plugins & Skills": 1697,
+    "Terminal & UX": 2908,
+    "IDE & Cloud Ubiquity": 1138,
+    "Models & Intelligence": 1293,
+    "Multi-Agent & Workflows": 1529,
+    "Security & Governance": 1523,
+    "Performance & Reliability": 1596
   },
   "scopeCounts": {
-    "Core CLI": 10550,
-    "VSCode": 1082,
-    "Claude Code on the web": 168,
+    "Core CLI": 10621,
+    "VSCode": 1099,
+    "Claude Code on the web": 169,
     "Remote Control": 26,
     "Claude Tag": 271,
     "Code Review": 64,
@@ -267,11 +270,11 @@
     },
     {
       "month": "2026-12",
-      "releases": 11,
-      "items": 1399,
-      "added": 142,
-      "fixed": 857,
-      "improved": 142
+      "releases": 14,
+      "items": 1488,
+      "added": 148,
+      "fixed": 914,
+      "improved": 147
     }
   ],
   "gameChangers": [
@@ -345,7 +348,7 @@
       "title": "1. Multi-Agents & Workflows Asynchrones",
       "icon": "🤖",
       "badge": "Autonomie",
-      "metric": "1514 entrées contenant ces mots-clés",
+      "metric": "1529 entrées contenant ces mots-clés",
       "keywords": [
         "agent",
         "subagent",
@@ -368,7 +371,7 @@
       "title": "2. Écosystème MCP & Extensibilité",
       "icon": "🔌",
       "badge": "Intégration",
-      "metric": "851 entrées contenant ces mots-clés",
+      "metric": "858 entrées contenant ces mots-clés",
       "keywords": [
         "mcp",
         "model context protocol",
@@ -387,7 +390,7 @@
       "title": "3. Sécurité, Passerelle & Sandboxing",
       "icon": "🛡️",
       "badge": "Gouvernance",
-      "metric": "1503 entrées contenant ces mots-clés",
+      "metric": "1523 entrées contenant ces mots-clés",
       "keywords": [
         "sandbox",
         "permission",
@@ -413,7 +416,7 @@
       "title": "4. Interfaces Multiples (CLI, IDE, Web, Slack)",
       "icon": "🌐",
       "badge": "Omnicanal",
-      "metric": "1521 entrées scopées",
+      "metric": "1539 entrées scopées",
       "keywords": [
         "vscode",
         "vs code",
@@ -436,7 +439,7 @@
       "title": "5. Modèles & Lecture de Cache",
       "icon": "⚡",
       "badge": "Modèles",
-      "metric": "1288 entrées contenant ces mots-clés",
+      "metric": "1293 entrées contenant ces mots-clés",
       "keywords": [
         "opus",
         "sonnet",
