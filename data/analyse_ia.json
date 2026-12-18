@@ -45337,6 +45337,790 @@
    "impact": "notable",
    "resume": "Correction de la perte de données de sortie pour les commandes dépassant 30 Ko sur le web.",
    "le": "2026-12-17T06:05:30Z"
+  },
+  "579221a6dbe62ec9": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "La commande /code-review permet d'analyser une branche et ses parents, avec des commentaires automatiques sur chaque PR.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "b41d333aa84bdeb4": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Possibilité de restreindre ou de demander une autorisation sur un paramètre spécifique d'un outil MCP.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "cbebad35d45259ae": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Les organisations peuvent rediriger les utilisateurs vers des versions validées de plugins via un paramètre de gestion.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "843e617af6be1e38": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Ajout d'onglets dans /diff pour naviguer entre les différents dépôts de la session.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "bafb5ba20a33d3fe": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Permet aux commandes en sandbox sur macOS de se connecter à des ports localhost spécifiques.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "6f283af3622819e5": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Nouveau mode rapide (/fast) disponible pour les modèles Claude sur Google Cloud.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "b8b11e427f5af694": {
+   "version": "2.1.352",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Ajout de logs OpenTelemetry pour identifier précisément les outils, compétences et plugins activés.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "f7fc843e3a2c2518": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Claude utilise désormais le SDK Rust officiel pour les projets Rust au lieu de suggérer des commandes cURL.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "978bb70fd9ecddea": {
+   "version": "2.1.352",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Avertissement si le dossier de configuration utilise un chemin avec '~', ce qui empêche le partage entre projets.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "699040ee4b32bbf2": {
+   "version": "2.1.352",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Alertes via /doctor si le service de surveillance de fichiers macOS ou votre shell ralentissent l'outil.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "a358b7796ca6c9d4": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'un bug dans Chrome où une page en cours de saisie pouvait être remplacée par erreur.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "bd7d55b83e0d8cc5": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction des demandes de permission répétitives pour les dépôts Git situés sous un dossier personnel.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "a1f46c46cb7c738a": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'erreurs d'affichage 'builtin: not found' dans les sorties Bash sous certains wrappers.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "b9343e90a4f98edf": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction des demandes de permission intempestives lors de l'utilisation de variables de shell.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "ebcb38e7a5ce151f": {
+   "version": "2.1.352",
+   "domaine": "performance",
+   "impact": "mineur",
+   "resume": "Correction d'une mise à jour npm qui pouvait rendre Claude Code inutilisable en cas d'interruption.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "9b5120ee5f6b7355": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de la perte de l'historique de conversation lors de la reprise de sessions cloud ou SDK.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "4247c59719909af1": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de la perte de messages envoyés juste après une commande /clear.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "b2f7b3dd4bb2605c": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction d'un bug où l'appui sur Échap faisait croire à Claude qu'une tâche avait échoué, provoquant des doublons.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "0cac5929c54dcae5": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Les agents de workflow peuvent désormais reprendre là où ils se sont arrêtés après une limite de quota.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "a270f655d3b0048e": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage incomplet des réponses via la commande 'claude -p'.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "6f419c0016cc8853": {
+   "version": "2.1.352",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Correction d'une suppression de fichiers accidentelle sur les disques montés lors du retrait d'un worktree.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "4ee0093e5b3d76e3": {
+   "version": "2.1.352",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Correction de la commande 'purge' qui supprimait par erreur des sessions de projets aux noms similaires.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "77429c9d1981c567": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "La mise en arrière-plan d'une session ne provoque plus la perte de la conversation non sauvegardée.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "870838b243506d3e": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "mineur",
+   "resume": "Correction de la perte de conversation lors du redémarrage d'une copie en arrière-plan.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "955153d4912a9a66": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Correction d'un bug de limite de taille de prompt causé par un message trop long sur certains services.",
+   "le": "2026-12-18T06:03:44Z"
+  },
+  "b8c4d9ff2c30efd0": {
+   "version": "2.1.352",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Correction de la croissance excessive de la taille des fichiers de session et de la lenteur de reprise.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "284c683f49d2afd0": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "majeur",
+   "resume": "Empêche l'écrasement accidentel du compte utilisateur dans la configuration locale par Claude Desktop.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "98084502df98e3bf": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction de la déconnexion automatique lors de l'utilisation simultanée de plusieurs programmes Claude.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "f8b9c9984b207da9": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Résolution des problèmes de synchronisation des compétences et des plugins entre claude.ai et l'outil.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "579b7c74b16415f8": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Correction de l'état d'authentification erroné des connecteurs claude.ai dans les nouvelles sessions.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "d00a745a9eadeb81": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction d'un message d'erreur de compte erroné lors de l'utilisation de clés Console ou profils spécifiques.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "b67bba3f5b5f947a": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Correction des messages d'erreur trompeurs concernant l'état de l'abonnement ou de l'organisation.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "60611af5a1a5c8b3": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage erroné du type d'abonnement et des messages de limite de dépenses.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "4c852e9a0b1aff1d": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Correction de la sélection automatique des modèles par défaut via la passerelle Claude apps.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "f48572eab044ae81": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Basculement automatique vers un modèle précédent si la passerelle refuse le modèle le plus récent.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "a81193ac5cabaf7a": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "L'agent utilise désormais un modèle inférieur si le modèle principal n'est pas disponible sur les API tierces.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "7f77adfc2fb64410": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des échecs d'appels d'outils causés par la gestion des paramètres via certaines passerelles.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "dccc251c4cb11faa": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Correction des erreurs liées à la désactivation du mode 'thinking' ou aux hooks de prompt.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "27ca17808b988550": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction du problème de reprise des sous-agents en arrière-plan après la fin de leur tâche.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "643d8e1989a1fff5": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction d'un bug où un sous-agent refusait de continuer après un arrêt de Claude.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "a7d24c37ddc207e5": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Amélioration de la gestion de la fin des processus et des résultats des sous-agents sur les plateformes cloud.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "59c81fe98d5e9139": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Empêche un collaborateur arrêté de continuer à exécuter des appels d'outils en attente.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "741ffdaa7d58aa95": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage de l'attente d'entrée utilisateur pendant l'exécution d'un agent.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "1cb4abdff68d8bef": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction du déclenchement automatique de tours de parole après un arrêt de session cloud.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "55a7057eb6c5d7bd": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Amélioration de la réactivité et de l'ouverture des liens dans le mode Remote Control.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "0ef1cfd7ac1958a9": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des réveils programmés qui se lançaient par erreur comme des boucles infinies.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "a99af4788067091c": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction du respect des limites de tours de parole pour la commande /goal.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "d82db65609d2e26d": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction des erreurs de sauvegarde de plan et de perte d'images lors de l'approbation.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "43cb8fe2f44a6418": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de l'absence de contexte initial lors de l'approbation d'un plan avec 'clear context'.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "19542c2e112eca4f": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de l'absence des instructions du mode plan lors du premier tour après une commande spécifique.",
+   "le": "2026-12-18T06:04:11Z"
+  },
+  "eaabaa05206e5dc7": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "La commande /compact et la compaction automatique ne suppriment plus les messages de l'historique visuel.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "3b4b4930e4af4796": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction du gel de l'indicateur de chargement et du temps écoulé en mode plein écran sur macOS et Linux.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "bc573de978c997a7": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Le menu de commande ne se ferme plus lors de la saisie de caractères accentués ou non latins.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "266d9132eaf47cd7": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de bugs d'affichage de caractères et de redessin de fenêtre sous tmux 3.7.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "39e660b9b5ffa8ab": {
+   "version": "2.1.352",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Correction d'une boucle d'erreur de commande inconnue lors du rechargement de profils shell avec mise.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "c6e76fc378ecbb46": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction de l'outil Grep sur macOS qui pouvait répéter des recherches ou perdre des résultats.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "6cf4e8635a4efc30": {
+   "version": "2.1.352",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Correction du refus des appels d'outils intégrés suite à l'utilisation de hooks de modification d'entrée.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "db70eea2dea40f70": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Correction du chargement des plugins et serveurs MCP dans VS Code et l'application desktop.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "00a2a2592d3be00c": {
+   "version": "2.1.352",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Le paramètre de compaction automatique est désormais correctement appliqué aux sessions en cours.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "9723bb78e04cc528": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Amélioration du redémarrage des serveurs MCP via /reload-plugins et correction du curseur de saisie.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "01ac816f2d444be9": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Correction des problèmes d'exclusion du sandbox et de l'outil de diagnostic sur macOS.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "48e1d7f759f0814a": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Empêche Claude de répéter indûment une action (comme l'envoi d'un mail) si votre message l'interrompt.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "cbe9cc97f1165693": {
+   "version": "2.1.352",
+   "domaine": "hooks_config",
+   "impact": "notable",
+   "resume": "Correction de la sauvegarde de la mémoire lorsque le mode automatique est désactivé.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "433f51418a045943": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Correction de l'explication des commandes bloquées pour les modèles Opus 5.5 et supérieurs.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "aa7a0e669e1cd5a6": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Correction d'une erreur de support de pré-remplissage lors de l'utilisation du format JSON stream.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "5f4af5b070156f6f": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "Correction de l'affichage du token de configuration pour éviter les erreurs de copier-coller.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "5607f1dcea8bd0c6": {
+   "version": "2.1.352",
+   "domaine": "autre",
+   "impact": "notable",
+   "resume": "Windows : l'historique des conversations n'est plus perdu si un fichier est verrouillé par un antivirus.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "2549c377c751e05d": {
+   "version": "2.1.352",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Windows : correction de processus (tail, grep) qui restaient actifs après l'arrêt d'une tâche.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "160917320de9c7fb": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Windows : correction des recherches Glob et Grep dans les sous-répertoires.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "fbd6c7ba7fbb0b5b": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Windows : correction d'un décalage de colonnes dans l'affichage des sessions en arrière-plan.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "1443fc8d093763b2": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Amélioration de la stabilité sur macOS lors du collage de texte dans le terminal.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "b691d140e6033660": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "La commande /model affiche désormais les versions disponibles via les passerelles Claude.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "d0090c02ac74fbe4": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "La commande /mcp liste désormais les serveurs en attente d'approbation ou rejetés.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "b6dc23e474767b9a": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Amélioration de la sécurité du mode auto sur Bedrock/Vertex en analysant vos messages récents.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "badd0b3b0801a79a": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Amélioration de la gestion des proxys réseau dans le sandbox macOS et Linux.",
+   "le": "2026-12-18T06:04:36Z"
+  },
+  "d37e6b6c62746d6c": {
+   "version": "2.1.352",
+   "domaine": "performance",
+   "impact": "notable",
+   "resume": "Accélération des recherches Grep et Glob sur Windows via la réutilisation d'un processus unique.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "beafe6211d9878ce": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "mineur",
+   "resume": "Possibilité de fixer un modèle Opus ou Sonnet spécifique via des variables d'environnement.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "a7041a78140962c1": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "La revue de code se concentre désormais sur les bugs critiques en masquant les détails mineurs par défaut.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "0d29adb2dbd96c6e": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Le mode auto bloque désormais les suppressions récursives suspectes, même si une règle l'autorise.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "b8b8d0375ca8f914": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Désactivation par défaut de l'accélération du défilement plein écran dans les terminaux supportés.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "6917f20b351410d9": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Les commandes anciennes passent en arrière-plan lorsqu'un sous-agent envoie un message.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "4612b118d6c2c4a6": {
+   "version": "2.1.352",
+   "domaine": "hooks_config",
+   "impact": "mineur",
+   "resume": "Les hooks PostToolUse affichent un succès vide pour les commandes déplacées en arrière-plan.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "4dfdd1077c979aec": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Mise à jour des chemins de requêtes modèles pour les sessions avec certificats ou proxy personnalisés.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "5d77703470800db7": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Changement à venir des chemins de requêtes pour les abonnements payants utilisant un proxy.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "2e835c67ee49e50a": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Les abonnements aux événements des serveurs MCP ne s'interrompent plus après 30 minutes.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "189f27c96ea5c37e": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "mineur",
+   "resume": "La question de confiance des dossiers utilise désormais un menu débutant par 'Non'.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "ccf723e1afb2d246": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "L'affichage JSON de la liste des plugins inclut désormais les placeholders de configuration utilisateur.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "b99590b2205ac418": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "L'outil Artifact permet désormais de publier des fichiers et pages jusqu'à 32 MiB.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "345f6b17a0c263cb": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Réduction de la fenêtre de compactage automatique sur Claude Desktop pour certains modèles.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "fce38e3872642981": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "mineur",
+   "resume": "Suppression de l'authentification expérimentale XAA au profit de l'OAuth standard pour les serveurs MCP.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "f9fadb400f300ca7": {
+   "version": "2.1.352",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Ajout d'avertissements de logs pour les erreurs de configuration MCP sur les runners auto-hébergés.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "e50a28dabc929a2c": {
+   "version": "2.1.352",
+   "domaine": "autre",
+   "impact": "mineur",
+   "resume": "Changement des messages d'alerte de logs pour les runners auto-hébergés (rupture de compatibilité).",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "cebdeb15b2e7e157": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "majeur",
+   "resume": "Restriction de l'accès aux sous-modules ou dépôts non initiaux pour les runners auto-hébergés.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "0762219859836899": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Ajout d'un avertissement avant l'expiration de la session de connexion.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "61b8726e0614fef0": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Correction d'un bug de recherche de texte avec des caractères directionnels (arabe, hébreu).",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "b223c85367c17a88": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Correction d'un problème de mode manuel lors du rechargement de la session.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "15d3dc0a00656065": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Empêche la perte de texte saisi dans les onglets d'édition proposés.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "9a0f96f94a35896d": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Correction de la perte de modifications lors de la fermeture d'un onglet de diff.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "1ecf2ce0603aec69": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Correction de la perte de prompts lors du rechargement de la fenêtre.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "2c2c04e3035a8e63": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "[VSCode] Correction d'un bug où un chat relançait un tour après avoir atteint la limite d'usage.",
+   "le": "2026-12-18T06:04:57Z"
+  },
+  "31cc2eaa337463c1": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction d'un bug empêchant le démarrage des chats dans VSCode à cause de conflits avec d'autres extensions.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "f252c26463a11d8b": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Suppression de faux avertissements concernant le chargement des diffs ou des plugins dans VSCode.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "c5fb2965d49cfbdd": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Ajout d'un avertissement si le dépôt GitHub choisi n'est pas accessible ou modifiable par votre compte.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "30ba876b1dcaf7e7": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Possibilité de passer l'étape GitHub lors de la configuration d'une session cloud pour les membres Team et Enterprise.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "acaa7710993aa5df": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Amélioration de la reprise des sessions cloud inactives lors de l'édition de messages ou de l'utilisation de Rewind.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "c500a59f2092e7d5": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Correction du clonage automatique des dépôts si la première tentative de session cloud a échoué.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "4154d9ca8679e8e7": {
+   "version": "2.1.352",
+   "domaine": "mcp",
+   "impact": "notable",
+   "resume": "Correction de l'affichage des formulaires de saisie pour les serveurs MCP dans les sessions web.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "b0b7b897cd8830a8": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "mineur",
+   "resume": "Correction de l'état d'inactivité affiché dans la barre latérale pendant que Claude exécute des tâches de fond.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "c65c67eb7470958e": {
+   "version": "2.1.352",
+   "domaine": "modeles",
+   "impact": "notable",
+   "resume": "Optimisation des tâches planifiées pour utiliser le modèle autorisé le plus récent au lieu de basculer sur Opus.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "17627c5a9c37fb91": {
+   "version": "2.1.352",
+   "domaine": "interface",
+   "impact": "notable",
+   "resume": "Nouveau contrôle de l'effort via Slack en mentionnant Claude avec la commande !effort.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "4ea4f165b597a120": {
+   "version": "2.1.352",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Possibilité pour les administrateurs de restreindre l'accès à certains chemins spécifiques sur un domaine autorisé.",
+   "le": "2026-12-18T06:05:09Z"
+  },
+  "4c01e08f53e26848": {
+   "version": "2.1.352",
+   "domaine": "agents",
+   "impact": "notable",
+   "resume": "Fiabilisation du déclenchement des revues de code sur les nouvelles pull requests.",
+   "le": "2026-12-18T06:05:09Z"
   }
  }
 }
