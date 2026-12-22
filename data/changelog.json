@@ -1,15 +1,17 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-21 07:00:07",
-    "latestVersion": "2.1.353",
-    "latestDate": "December 18, 2026",
-    "totalVersions": 465,
-    "totalItems": 12612,
-    "highImpactCount": 2571,
-    "lastUpdatedUtc": "2026-12-21T06:00:07Z",
+    "lastUpdated": "2026-12-22 07:00:08",
+    "latestVersion": "2.1.355",
+    "latestDate": "December 22, 2026",
+    "totalVersions": 467,
+    "totalItems": 12773,
+    "highImpactCount": 2634,
+    "lastUpdatedUtc": "2026-12-22T06:00:08Z",
     "sourceLive": true,
     "analyseIA": {
       "versionsAnalysees": [
+        "2.1.355",
+        "2.1.354",
         "2.1.353",
         "2.1.352",
         "2.1.351",
@@ -73,12 +75,2850 @@
         "2.1.283",
         "2.1.282"
       ],
-      "entreesAnalysees": 6668,
+      "entreesAnalysees": 6828,
       "enAttente": 0,
       "pannes": []
     }
   },
   "versions": [
+    {
+      "version": "2.1.355",
+      "date": "December 22, 2026",
+      "isoDate": "2026-12-22",
+      "yearMonth": "2026-12",
+      "yearQuarter": "2026-Q4",
+      "itemCount": 1,
+      "items": [
+        {
+          "text": "Bug fixes and reliability improvements",
+          "cleanText": "Bug fixes and reliability improvements",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.355",
+          "date": "2026-12-22",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Améliorations générales de la fiabilité et corrections de bugs divers."
+          }
+        }
+      ]
+    },
+    {
+      "version": "2.1.354",
+      "date": "December 21, 2026",
+      "isoDate": "2026-12-21",
+      "yearMonth": "2026-12",
+      "yearQuarter": "2026-Q4",
+      "itemCount": 160,
+      "items": [
+        {
+          "text": "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+          "cleanText": "Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "majeur",
+            "resume": "Arrivée de Claude Opus 5.6 par défaut avec une fenêtre de contexte de 1M de tokens."
+          }
+        },
+        {
+          "text": "Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+          "cleanText": "Added Claude Sonnet 5.6 (`claude-sonnet-5-6`), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "majeur",
+            "resume": "Arrivée de Claude Sonnet 5.6 par défaut avec une fenêtre de contexte de 1M de tokens."
+          }
+        },
+        {
+          "text": "Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use `/model claude-opus-5-5`",
+          "cleanText": "Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use `/model claude-opus-5-5`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Mise à jour automatique des modèles enregistrés vers la version 5.6."
+          }
+        },
+        {
+          "text": "Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over. Set it again with `/effort` or `/autocompact`",
+          "cleanText": "Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over. Set it again with `/effort` or `/autocompact`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Le niveau d'effort est réinitialisé à 'moyen' pour les nouveaux modèles 5.6."
+          }
+        },
+        {
+          "text": "On Enterprise plans, Opus 5.6 and Sonnet 5.6 are off at first, and an admin can turn them on. `opus`, `sonnet` and saved 5.5 picks then use them; the default stays on Opus 5.5 for now",
+          "cleanText": "On Enterprise plans, Opus 5.6 and Sonnet 5.6 are off at first, and an admin can turn them on. `opus`, `sonnet` and saved 5.5 picks then use them; the default stays on Opus 5.5 for now",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Les modèles 5.6 sont désactivés par défaut sur les comptes Enterprise."
+          }
+        },
+        {
+          "text": "Opus 5.6 and Sonnet 5.6 aren't available yet on Amazon Bedrock's Mantle endpoint (`bedrock-mantle`)",
+          "cleanText": "Opus 5.6 and Sonnet 5.6 aren't available yet on Amazon Bedrock's Mantle endpoint (`bedrock-mantle`)",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "Indisponibilité temporaire des modèles 5.6 sur l'endpoint Mantle d'Amazon Bedrock."
+          }
+        },
+        {
+          "text": "Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)",
+          "cleanText": "Added fast mode for Opus 5.6 on Google Cloud's Agent Platform (Vertex) and Claude Models on Google Cloud (Anthropic managed)",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Ajout du mode rapide pour Opus 5.6 sur Google Cloud Vertex et Anthropic managed."
+          }
+        },
+        {
+          "text": "Changed new sessions with fast mode on, in the terminal and VS Code, to stay on Opus 5.5 where Opus 5.6 can't run fast; pick Opus 5.6 in the model menu to switch",
+          "cleanText": "Changed new sessions with fast mode on, in the terminal and VS Code, to stay on Opus 5.5 where Opus 5.6 can't run fast; pick Opus 5.6 in the model menu to switch",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence",
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Maintien sur Opus 5.5 pour les nouvelles sessions si le mode rapide n'est pas disponible."
+          }
+        },
+        {
+          "text": "Changed the default Opus to one that requires data retention, unless your organization is confirmed for zero data retention with it; to stay on Opus 5.5, set `ANTHROPIC_DEFAULT_OPUS_MODEL`",
+          "cleanText": "Changed the default Opus to one that requires data retention, unless your organization is confirmed for zero data retention with it; to stay on Opus 5.5, set `ANTHROPIC_DEFAULT_OPUS_MODEL`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Le modèle Opus par défaut nécessite désormais la rétention des données."
+          }
+        },
+        {
+          "text": "Changed the Claude apps gateway to stay on the 5.5 models: `auto_include_builtin_models` leaves out Opus 5.6 and Sonnet 5.6, which are refused until an admin lists them under `models`",
+          "cleanText": "Changed the Claude apps gateway to stay on the 5.5 models: `auto_include_builtin_models` leaves out Opus 5.6 and Sonnet 5.6, which are refused until an admin lists them under `models`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Les modèles 5.6 sont exclus par défaut de la passerelle d'applications Claude."
+          }
+        },
+        {
+          "text": "Changed the default model on Microsoft Foundry to Sonnet 5.6. Deploy `claude-sonnet-5-6`, or set `ANTHROPIC_DEFAULT_SONNET_MODEL` to a model you have deployed",
+          "cleanText": "Changed the default model on Microsoft Foundry to Sonnet 5.6. Deploy `claude-sonnet-5-6`, or set `ANTHROPIC_DEFAULT_SONNET_MODEL` to a model you have deployed",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Sonnet 5.6 devient le modèle par défaut sur Microsoft Foundry."
+          }
+        },
+        {
+          "text": "Changed Amazon Bedrock to stay on an older Opus and Sonnet in the EU, Japan and Australia while they have no 5.6 profile; `ANTHROPIC_BEDROCK_REGION_PREFIX=global` moves all models to global profiles",
+          "cleanText": "Changed Amazon Bedrock to stay on an older Opus and Sonnet in the EU, Japan and Australia while they have no 5.6 profile; `ANTHROPIC_BEDROCK_REGION_PREFIX=global` moves all models to global profiles",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Maintien des anciens modèles sur Bedrock dans certaines régions (EU, JP, AU)."
+          }
+        },
+        {
+          "text": "Changed Opus and Sonnet to 5.6 on Google Cloud's Agent Platform and most Bedrock regions. With no quota, requests fail or hang: set `ANTHROPIC_DEFAULT_OPUS_MODEL` and `ANTHROPIC_DEFAULT_SONNET_MODEL`",
+          "cleanText": "Changed Opus and Sonnet to 5.6 on Google Cloud's Agent Platform and most Bedrock regions. With no quota, requests fail or hang: set `ANTHROPIC_DEFAULT_OPUS_MODEL` and `ANTHROPIC_DEFAULT_SONNET_MODEL`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Passage aux modèles 5.6 sur Google Cloud et la plupart des régions Bedrock."
+          }
+        },
+        {
+          "text": "Changed `sonnet` and `opusplan` to Sonnet 5.6 in most Bedrock regions (was 4.5) and on Claude Platform on AWS (was 4.6), which turns the to-do list off; `CLAUDE_CODE_ENABLE_TODO_TOOLS=1` keeps it",
+          "cleanText": "Changed `sonnet` and `opusplan` to Sonnet 5.6 in most Bedrock regions (was 4.5) and on Claude Platform on AWS (was 4.6), which turns the to-do list off; `CLAUDE_CODE_ENABLE_TODO_TOOLS=1` keeps it",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Mise à jour vers Sonnet 5.6 sur Bedrock et AWS, avec option pour garder les outils de liste de tâches."
+          }
+        },
+        {
+          "text": "Changed terminal and VS Code sessions moved to Sonnet 5.6 on Amazon Bedrock to start in auto mode if no mode is set; set `disableAutoMode` to `\"disable\"` to stop it",
+          "cleanText": "Changed terminal and VS Code sessions moved to Sonnet 5.6 on Amazon Bedrock to start in auto mode if no mode is set; set `disableAutoMode` to `\"disable\"` to stop it",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance",
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Les sessions Bedrock passent en mode auto par défaut avec Sonnet 5.6."
+          }
+        },
+        {
+          "text": "Added sending local files to connectors that support it (terminal, VS Code, desktop app; not `-p`). Claude asks before the first file to each. On Team and Enterprise, an owner turns on File transfers",
+          "cleanText": "Added sending local files to connectors that support it (terminal, VS Code, desktop app; not `-p`). Claude asks before the first file to each. On Team and Enterprise, an owner turns on File transfers",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "notable",
+            "resume": "Possibilité d'envoyer des fichiers locaux aux connecteurs avec autorisation préalable."
+          }
+        },
+        {
+          "text": "Added saving files that connectors offer, in `connector-downloads` under `~/.claude/projects` (terminal, VS Code, desktop app; not `-p`). On Team and Enterprise, an owner turns on File transfers",
+          "cleanText": "Added saving files that connectors offer, in `connector-downloads` under `~/.claude/projects` (terminal, VS Code, desktop app; not `-p`). On Team and Enterprise, an owner turns on File transfers",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "notable",
+            "resume": "Possibilité de sauvegarder des fichiers via les connecteurs dans un dossier dédié."
+          }
+        },
+        {
+          "text": "Added Shift+Up/Down (Apple Terminal: Ctrl+X then = or -) to set effort (on clouds, newest models only); not on Claude apps gateway or Claude API with telemetry off (anthropics/claude-code#61904)",
+          "cleanText": "Added Shift+Up/Down (Apple Terminal: Ctrl+X then = or -) to set effort (on clouds, newest models only); not on Claude apps gateway or Claude API with telemetry off (anthropics/claude-code#61904)",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Models & Intelligence",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Raccourcis clavier ajoutés pour régler le niveau d'effort sur les nouveaux modèles."
+          }
+        },
+        {
+          "text": "Added `sandbox.filesystem.ask`: paths that sandboxed commands can't open until you allow them on a prompt",
+          "cleanText": "Added `sandbox.filesystem.ask`: paths that sandboxed commands can't open until you allow them on a prompt",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Demande d'autorisation pour ouvrir certains chemins via les commandes sandbox."
+          }
+        },
+        {
+          "text": "Added a notice when you resume a conversation in a terminal while it's still open in the desktop app or another terminal, because the two can't see each other's work",
+          "cleanText": "Added a notice when you resume a conversation in a terminal while it's still open in the desktop app or another terminal, because the two can't see each other's work",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Performance & Reliability",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Avertissement lors de la reprise d'une conversation ouverte sur plusieurs terminaux."
+          }
+        },
+        {
+          "text": "Added a start-up warning and a `/status` line when auto memory's `MEMORY.md` is over its 200-line or 25KB load limit",
+          "cleanText": "Added a start-up warning and a `/status` line when auto memory's `MEMORY.md` is over its 200-line or 25KB load limit",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Performance & Reliability"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "mineur",
+            "resume": "Alerte si le fichier de mémoire automatique dépasse sa limite de taille ou de lignes."
+          }
+        },
+        {
+          "text": "Added horizontal scrolling with the mouse for wide tables and code blocks in fullscreen, except on third-party providers; set `CLAUDE_CODE_HORIZONTAL_SCROLL=0` to wrap them instead",
+          "cleanText": "Added horizontal scrolling with the mouse for wide tables and code blocks in fullscreen, except on third-party providers; set `CLAUDE_CODE_HORIZONTAL_SCROLL=0` to wrap them instead",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Ajout du défilement horizontal à la souris pour les larges tableaux et blocs de code."
+          }
+        },
+        {
+          "text": "Added image thumbnails to the fullscreen transcript in iTerm2 3.7.9 and later, except in tmux and on third-party providers",
+          "cleanText": "Added image thumbnails to the fullscreen transcript in iTerm2 3.7.9 and later, except in tmux and on third-party providers",
+          "scope": "Core CLI",
+          "actionType": "Added",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Affichage de miniatures d'images dans le transcript plein écran sur iTerm2."
+          }
+        },
+        {
+          "text": "Fixed `claude -p --json-schema` and workflow agents with a schema reporting success when the content filter stopped the reply (regression in 2.1.353)",
+          "cleanText": "Fixed `claude -p --json-schema` and workflow agents with a schema reporting success when the content filter stopped the reply (regression in 2.1.353)",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction d'un bug de rapport de succès lors d'un filtrage de contenu."
+          }
+        },
+        {
+          "text": "Fixed updates through npm failing on Linux and macOS when the home folder's path has a backslash (regression in 2.1.353)",
+          "cleanText": "Fixed updates through npm failing on Linux and macOS when the home folder's path has a backslash (regression in 2.1.353)",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Correction de l'échec des mises à jour npm sur Linux/macOS avec des chemins contenant des antislashs."
+          }
+        },
+        {
+          "text": "Fixed `/code-review --base <branch>` often reviewing that branch instead of your own changes (regression in 2.1.349)",
+          "cleanText": "Fixed `/code-review --base <branch>` often reviewing that branch instead of your own changes (regression in 2.1.349)",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction de la commande de revue de code qui analysait la mauvaise branche."
+          }
+        },
+        {
+          "text": "Fixed subagents limited to Read, Grep and Glob receiving your recent messages in auto mode (regression in 2.1.347)",
+          "cleanText": "Fixed subagents limited to Read, Grep and Glob receiving your recent messages in auto mode (regression in 2.1.347)",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Les sous-agents en mode auto reçoivent désormais correctement vos messages récents."
+          }
+        },
+        {
+          "text": "Fixed deleting a background session removing its worktree along with the uncommitted changes of another stopped session that was started inside it",
+          "cleanText": "Fixed deleting a background session removing its worktree along with the uncommitted changes of another stopped session that was started inside it",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction d'un bug supprimant par erreur des changements non validés lors de la fermeture d'une session."
+          }
+        },
+        {
+          "text": "Fixed a background subagent with its own worktree editing your main checkout if it had changed nothing yet and was resumed after a usage limit or its turn limit",
+          "cleanText": "Fixed a background subagent with its own worktree editing your main checkout if it had changed nothing yet and was resumed after a usage limit or its turn limit",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Performance & Reliability"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Empêche un sous-agent de modifier votre code principal s'il n'a encore rien changé."
+          }
+        },
+        {
+          "text": "Fixed worktrees and branches of finished agents sometimes being left behind when several agents end at the same time",
+          "cleanText": "Fixed worktrees and branches of finished agents sometimes being left behind when several agents end at the same time",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Nettoyage automatique des branches et dossiers temporaires après la fin des agents."
+          }
+        },
+        {
+          "text": "Fixed saves over sshfs emptying or corrupting a file when the server could not store the new content; the save now fails and the old file is kept",
+          "cleanText": "Fixed saves over sshfs emptying or corrupting a file when the server could not store the new content; the save now fails and the old file is kept",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Sécurisation des sauvegardes via SSHFS pour éviter la corruption de fichiers en cas d'échec."
+          }
+        },
+        {
+          "text": "Fixed the late or missing warning in the terminal when a broken link or a file in `~/.claude/projects` stops a conversation from being saved: it now shows at the first failed save and names the folder",
+          "cleanText": "Fixed the late or missing warning in the terminal when a broken link or a file in `~/.claude/projects` stops a conversation from being saved: it now shows at the first failed save and names the folder",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Affichage plus clair des avertissements en cas d'erreur de sauvegarde de conversation."
+          }
+        },
+        {
+          "text": "Fixed pressing Up after you queued a slash command such as `/clear` and then a message: it joined the two, so the message was never sent",
+          "cleanText": "Fixed pressing Up after you queued a slash command such as `/clear` and then a message: it joined the two, so the message was never sent",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de l'envoi de messages qui fusionnaient avec les commandes slash lors de l'utilisation de la flèche haut."
+          }
+        },
+        {
+          "text": "Fixed `claude -p` sometimes exiting before a background subagent reported back, when its Monitor or background command ended or it got a message just as it finished",
+          "cleanText": "Fixed `claude -p` sometimes exiting before a background subagent reported back, when its Monitor or background command ended or it got a message just as it finished",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction de l'arrêt prématuré de la commande claude -p lors du retour des sous-agents."
+          }
+        },
+        {
+          "text": "Fixed `claude -p` stopping background subagents and workflows after 10 minutes while a scheduled wakeup still kept the run open",
+          "cleanText": "Fixed `claude -p` stopping background subagents and workflows after 10 minutes while a scheduled wakeup still kept the run open",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction de l'arrêt forcé des tâches de fond après 10 minutes en mode claude -p."
+          }
+        },
+        {
+          "text": "Fixed `claude -p` sometimes staying open after background work had finished, and then ending on a second answer, because of a fallback timer that Claude had set",
+          "cleanText": "Fixed `claude -p` sometimes staying open after background work had finished, and then ending on a second answer, because of a fallback timer that Claude had set",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction de la fermeture prolongée de claude -p après la fin du travail en arrière-plan."
+          }
+        },
+        {
+          "text": "Fixed `claude -p` sometimes printing no reply when it was stopped by SIGTERM or Ctrl+C while waiting for background work",
+          "cleanText": "Fixed `claude -p` sometimes printing no reply when it was stopped by SIGTERM or Ctrl+C while waiting for background work",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de l'absence de réponse lors d'une interruption manuelle (Ctrl+C) de claude -p."
+          }
+        },
+        {
+          "text": "Fixed `claude -p` exiting 1 with \"No messages returned from query\" when a usage-limit update arrived after the result (anthropics/claude-code#103253)",
+          "cleanText": "Fixed `claude -p` exiting 1 with \"No messages returned from query\" when a usage-limit update arrived after the result (anthropics/claude-code#103253)",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "Correction d'une erreur de sortie lors de la mise à jour des limites d'utilisation."
+          }
+        },
+        {
+          "text": "Fixed `claude -p --json-schema` returning no structured output when `--agent` names an agent with a `tools` list",
+          "cleanText": "Fixed `claude -p --json-schema` returning no structured output when `--agent` names an agent with a `tools` list",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction de l'absence de sortie structurée en mode JSON avec des agents utilisant des outils."
+          }
+        },
+        {
+          "text": "Fixed prompt cache misses after a restart in `claude -p` and Agent SDK sessions, caused by a hint about charts in the system prompt that came and went",
+          "cleanText": "Fixed prompt cache misses after a restart in `claude -p` and Agent SDK sessions, caused by a hint about charts in the system prompt that came and went",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Optimisation du cache pour éviter des pertes de performance après un redémarrage."
+          }
+        },
+        {
+          "text": "Fixed a subagent losing the result of its own subagent if that ran over two minutes, in cloud sessions",
+          "cleanText": "Fixed a subagent losing the result of its own subagent if that ran over two minutes, in cloud sessions",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction de la perte de résultats pour les sous-agents longs en session cloud."
+          }
+        },
+        {
+          "text": "Fixed Claude blindly repeating a tool call after a cloud session was shut down mid-reply: it's now told that the call had started and its outcome is unknown",
+          "cleanText": "Fixed Claude blindly repeating a tool call after a cloud session was shut down mid-reply: it's now told that the call had started and its outcome is unknown",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Empêche Claude de répéter inutilement un appel d'outil après la fermeture d'une session."
+          }
+        },
+        {
+          "text": "Fixed Claude stopping partway to ask what to do when you request more subagents than can run at once: it now starts the rest as others finish",
+          "cleanText": "Fixed Claude stopping partway to ask what to do when you request more subagents than can run at once: it now starts the rest as others finish",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Gestion fluide de la file d'attente des sous-agents quand la limite simultanée est atteinte."
+          }
+        },
+        {
+          "text": "Fixed Claude sometimes launching the next batch of subagents right after you stop all agents with Ctrl+X Ctrl+K",
+          "cleanText": "Fixed Claude sometimes launching the next batch of subagents right after you stop all agents with Ctrl+X Ctrl+K",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction du lancement automatique d'agents après un arrêt manuel par raccourci clavier."
+          }
+        },
+        {
+          "text": "Fixed the web search limit not resetting for running subagents after you send a follow-up message in the desktop app, VS Code and cloud sessions",
+          "cleanText": "Fixed the web search limit not resetting for running subagents after you send a follow-up message in the desktop app, VS Code and cloud sessions",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction du renouvellement de la limite de recherche web pour les sous-agents en cours."
+          }
+        },
+        {
+          "text": "Fixed `claude stop`, `attach`, `logs`, `respawn` and `rm` not accepting the full session ID that `/status` shows",
+          "cleanText": "Fixed `claude stop`, `attach`, `logs`, `respawn` and `rm` not accepting the full session ID that `/status` shows",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Les commandes de gestion de session acceptent désormais l'ID complet affiché par /status."
+          }
+        },
+        {
+          "text": "Fixed the reply box in `claude agents` closing when the list re-sorted, which sent the rest of the reply to a new or different session",
+          "cleanText": "Fixed the reply box in `claude agents` closing when the list re-sorted, which sent the rest of the reply to a new or different session",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de la fermeture de la zone de saisie lors du tri de la liste des agents."
+          }
+        },
+        {
+          "text": "Fixed reminders and `/loop` running twice when a session is open in two windows: they now run once, in the window you last wrote in",
+          "cleanText": "Fixed reminders and `/loop` running twice when a session is open in two windows: they now run once, in the window you last wrote in",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Évite le double lancement des rappels et de la boucle /loop si deux fenêtres sont ouvertes."
+          }
+        },
+        {
+          "text": "Fixed Claude sometimes starting again by itself while a `/goal` is active: within a minute after you press Esc, or at a check-in after a usage limit resets when you've turned off auto-continue",
+          "cleanText": "Fixed Claude sometimes starting again by itself while a `/goal` is active: within a minute after you press Esc, or at a check-in after a usage limit resets when you've turned off auto-continue",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Empêche Claude de relancer un objectif automatiquement après un arrêt manuel."
+          }
+        },
+        {
+          "text": "Fixed `/goal` not setting a goal, or losing the file, when sent with a file attached in cloud and Remote Control sessions",
+          "cleanText": "Fixed `/goal` not setting a goal, or losing the file, when sent with a file attached in cloud and Remote Control sessions",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction de la perte de fichiers lors de l'utilisation de la commande /goal en mode distant."
+          }
+        },
+        {
+          "text": "Fixed `claude --model default` failing on Amazon Bedrock, Google Cloud's Agent Platform and Microsoft Foundry when the default model isn't enabled",
+          "cleanText": "Fixed `claude --model default` failing on Amazon Bedrock, Google Cloud's Agent Platform and Microsoft Foundry when the default model isn't enabled",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "Correction de l'échec de l'utilisation du modèle par défaut sur Bedrock, Google Cloud et Microsoft Foundry."
+          }
+        },
+        {
+          "text": "Fixed turns failing on Foundry, Bedrock and Vertex when a model alias and its `--fallback-model` or `fallbackModel` list were all unavailable: an older version of the model now answers",
+          "cleanText": "Fixed turns failing on Foundry, Bedrock and Vertex when a model alias and its `--fallback-model` or `fallbackModel` list were all unavailable: an older version of the model now answers",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "En cas d'indisponibilité d'un modèle et de ses alternatives, une version plus ancienne répond désormais au lieu de bloquer."
+          }
+        },
+        {
+          "text": "Fixed skills and commands with `model: opus` or `sonnet` using the session's model when `availableModels` or your organization allows only an older version",
+          "cleanText": "Fixed skills and commands with `model: opus` or `sonnet` using the session's model when `availableModels` or your organization allows only an older version",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence",
+            "Plugins & Skills"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Correction du comportement des commandes utilisant Opus ou Sonnet quand seules des versions plus anciennes sont autorisées."
+          }
+        },
+        {
+          "text": "Fixed the offer of a newer model on Bedrock and Vertex: a Yes could move a pinned model to another region, such as from `eu.` to `global.`, and the offer came back if project settings pin the model",
+          "cleanText": "Fixed the offer of a newer model on Bedrock and Vertex: a Yes could move a pinned model to another region, such as from `eu.` to `global.`, and the offer came back if project settings pin the model",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "Correction d'une boucle de suggestion de nouveau modèle qui modifiait les modèles épinglés sur Bedrock et Vertex."
+          }
+        },
+        {
+          "text": "Fixed `/model` replacing a saved alias such as `sonnet` or `opus[1m]` with a fixed model ID when you pressed Enter on its row with a third-party provider, so it stopped following newer models",
+          "cleanText": "Fixed `/model` replacing a saved alias such as `sonnet` or `opus[1m]` with a fixed model ID when you pressed Enter on its row with a third-party provider, so it stopped following newer models",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "La commande /model ne remplace plus vos alias personnalisés par des IDs fixes chez les fournisseurs tiers."
+          }
+        },
+        {
+          "text": "Fixed picking Sonnet in `/model` on Microsoft Foundry or Bedrock Mantle making later sessions fail when the newest Sonnet isn't available",
+          "cleanText": "Fixed picking Sonnet in `/model` on Microsoft Foundry or Bedrock Mantle making later sessions fail when the newest Sonnet isn't available",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "Correction des échecs de session sur Foundry ou Bedrock lorsque le dernier Sonnet est indisponible."
+          }
+        },
+        {
+          "text": "Fixed requests failing when a Claude apps gateway lists a model only under a provider's ID, such as `eu.anthropic.claude-opus-5-5`, and `haiku` and background requests when it lists only Haiku 5.5",
+          "cleanText": "Fixed requests failing when a Claude apps gateway lists a model only under a provider's ID, such as `eu.anthropic.claude-opus-5-5`, and `haiku` and background requests when it lists only Haiku 5.5",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Amélioration de la détection des modèles via leurs identifiants spécifiques sur certaines passerelles Claude."
+          }
+        },
+        {
+          "text": "Fixed conversations on the default model sometimes switching models when the login expired partway through and was renewed with `/login`",
+          "cleanText": "Fixed conversations on the default model sometimes switching models when the login expired partway through and was renewed with `/login`",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "Correction des changements de modèle inattendus lors du renouvellement de la session via /login."
+          }
+        },
+        {
+          "text": "Fixed a session staying on a skill's or command's `model`, meant for one turn, after you move it to the background or use `--continue` or `--resume`",
+          "cleanText": "Fixed a session staying on a skill's or command's `model`, meant for one turn, after you move it to the background or use `--continue` or `--resume`",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence",
+            "Plugins & Skills",
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction de la persistance du modèle d'une commande spécifique lors du passage en arrière-plan ou de la reprise."
+          }
+        },
+        {
+          "text": "Fixed fast mode staying on for the rest of the turn and in subagents after it was switched off",
+          "cleanText": "Fixed fast mode staying on for the rest of the turn and in subagents after it was switched off",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Le mode rapide s'arrête désormais correctement lorsqu'il est désactivé, y compris pour les sous-agents."
+          }
+        },
+        {
+          "text": "Fixed long replies on Microsoft Foundry and Google Vertex AI being cut off after 5 minutes while the server was still sending keep-alive pings",
+          "cleanText": "Fixed long replies on Microsoft Foundry and Google Vertex AI being cut off after 5 minutes while the server was still sending keep-alive pings",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Correction des réponses longues qui étaient coupées prématurément sur Microsoft Foundry et Google Vertex."
+          }
+        },
+        {
+          "text": "Fixed long answers on Amazon Bedrock never arriving, or being given up after 5 minutes and requested again, with `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS` set or after a stream fails",
+          "cleanText": "Fixed long answers on Amazon Bedrock never arriving, or being given up after 5 minutes and requested again, with `CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS` set or after a stream fails",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Résolution des problèmes de réception des réponses longues sur Amazon Bedrock."
+          }
+        },
+        {
+          "text": "Fixed every message and `/compact` failing with \"does not support image input\" after an image reached a model that takes none; it now answers without images instead of using `--fallback-model`",
+          "cleanText": "Fixed every message and `/compact` failing with \"does not support image input\" after an image reached a model that takes none; it now answers without images instead of using `--fallback-model`",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Si un modèle ne supporte pas les images, Claude répond désormais sans l'image au lieu de générer une erreur."
+          }
+        },
+        {
+          "text": "Fixed an API error when a damaged PNG was read or pasted, and good images being dropped from the conversation when the Claude API refused a damaged one beside them",
+          "cleanText": "Fixed an API error when a damaged PNG was read or pasted, and good images being dropped from the conversation when the Claude API refused a damaged one beside them",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction des erreurs liées à la lecture de fichiers PNG corrompus ou au rejet d'images par l'API."
+          }
+        },
+        {
+          "text": "Fixed every later message failing behind some gateways after a command printed NUL bytes, as `find -print0` does",
+          "cleanText": "Fixed every later message failing behind some gateways after a command printed NUL bytes, as `find -print0` does",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "autre",
+            "impact": "mineur",
+            "resume": "Correction d'un bug de communication causé par l'affichage de caractères NUL par certaines commandes."
+          }
+        },
+        {
+          "text": "Fixed sign-in failing for some MCP servers that use Microsoft Entra ID, because Claude Code added a slash to the server's address",
+          "cleanText": "Fixed sign-in failing for some MCP servers that use Microsoft Entra ID, because Claude Code added a slash to the server's address",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "notable",
+            "resume": "Correction de l'échec de connexion pour les serveurs MCP utilisant Microsoft Entra ID."
+          }
+        },
+        {
+          "text": "Fixed `claude mcp login` signing you out of the MCP server when run without a terminal, such as in CI or over `ssh` without `-t`",
+          "cleanText": "Fixed `claude mcp login` signing you out of the MCP server when run without a terminal, such as in CI or over `ssh` without `-t`",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "notable",
+            "resume": "La commande de connexion MCP fonctionne désormais correctement en environnement CI ou via SSH."
+          }
+        },
+        {
+          "text": "Fixed `/mcp` and `claude mcp list`, `get` and `login` showing raw HTML when an MCP server answers client registration with an error page; they now say what to check, such as the API key",
+          "cleanText": "Fixed `/mcp` and `claude mcp list`, `get` and `login` showing raw HTML when an MCP server answers client registration with an error page; they now say what to check, such as the API key",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "notable",
+            "resume": "Les erreurs de serveur MCP affichent désormais des messages explicites au lieu de code HTML brut."
+          }
+        },
+        {
+          "text": "Fixed `mcp_tool` hooks sometimes being skipped just after their MCP server's session expired, mainly in `claude -p` and the SDK, and staying off after a remote HTTPS server had refused connections; set `\"onFailure\": \"block\"` to block the action when the hook gives no answer",
+          "cleanText": "Fixed `mcp_tool` hooks sometimes being skipped just after their MCP server's session expired, mainly in `claude -p` and the SDK, and staying off after a remote HTTPS server had refused connections; set `\"onFailure\": \"block\"` to block the action when the hook gives no answer",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools",
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "notable",
+            "resume": "Amélioration de la gestion des hooks mcp_tool en cas d'expiration de session ou de refus de connexion."
+          }
+        },
+        {
+          "text": "Fixed SessionStart, Setup, CwdChanged and FileChanged hooks being skipped when the config folder is read-only",
+          "cleanText": "Fixed SessionStart, Setup, CwdChanged and FileChanged hooks being skipped when the config folder is read-only",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "notable",
+            "resume": "Correction des hooks de configuration qui étaient ignorés si le dossier de configuration était en lecture seule."
+          }
+        },
+        {
+          "text": "Fixed prompt hooks giving no verdict behind a gateway that doesn't serve the default model yet: they now also try the older model that the conversation falls back to",
+          "cleanText": "Fixed prompt hooks giving no verdict behind a gateway that doesn't serve the default model yet: they now also try the older model that the conversation falls back to",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence",
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "notable",
+            "resume": "Les hooks de prompt tentent désormais d'utiliser le modèle de secours si le modèle principal est indisponible."
+          }
+        },
+        {
+          "text": "Fixed a plugin newly enabled in server-managed settings staying off in VS Code and the desktop app while older settings were cached",
+          "cleanText": "Fixed a plugin newly enabled in server-managed settings staying off in VS Code and the desktop app while older settings were cached",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "mineur",
+            "resume": "Correction du cache des paramètres pour les nouveaux plugins activés dans VS Code et l'app desktop."
+          }
+        },
+        {
+          "text": "Fixed a missing warning for MCP deny and ask rules with a `C:/` path and no parameter name, and Claude not being told when a rule it saves, such as a `Write(path)` deny rule, won't work",
+          "cleanText": "Fixed a missing warning for MCP deny and ask rules with a `C:/` path and no parameter name, and Claude not being told when a rule it saves, such as a `Write(path)` deny rule, won't work",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "MCP & Tools"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Ajout d'avertissements concernant les règles de refus MCP et les chemins de fichiers Windows."
+          }
+        },
+        {
+          "text": "Fixed auto mode blocking safe actions behind gateways that send the stop reason `END_TURN` in capitals",
+          "cleanText": "Fixed auto mode blocking safe actions behind gateways that send the stop reason `END_TURN` in capitals",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "L'auto mode ne bloque plus les actions sûres à cause d'un format de signal de fin de tour spécifique."
+          }
+        },
+        {
+          "text": "Fixed auto mode asking for permission when `cp`, or `sed -n` with `$` or a pattern, only reads a file through a symlink that leads out of the working directories",
+          "cleanText": "Fixed auto mode asking for permission when `cp`, or `sed -n` with `$` or a pattern, only reads a file through a symlink that leads out of the working directories",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "L'auto mode demande désormais la permission lors de la lecture de fichiers via des liens symboliques."
+          }
+        },
+        {
+          "text": "Fixed auto mode making parallel subagents repeat Claude in Chrome actions when they work on different sites",
+          "cleanText": "Fixed auto mode making parallel subagents repeat Claude in Chrome actions when they work on different sites",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction des répétitions d'actions Chrome par les sous-agents en mode auto sur différents sites."
+          }
+        },
+        {
+          "text": "Fixed memory growing with every tool call in auto mode in repositories with many tracked branches",
+          "cleanText": "Fixed memory growing with every tool call in auto mode in repositories with many tracked branches",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "Performance & Reliability"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Correction d'une fuite de mémoire liée à la gestion des branches dans les grands dépôts en mode auto."
+          }
+        },
+        {
+          "text": "Fixed needless Bash permission prompts on Bedrock, Vertex, Foundry and gateways: for a `cd` and then only allowed reads when a `Read` deny rule is set, and for `$$(` that is only text",
+          "cleanText": "Fixed needless Bash permission prompts on Bedrock, Vertex, Foundry and gateways: for a `cd` and then only allowed reads when a `Read` deny rule is set, and for `$$(` that is only text",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Réduction des demandes de permission Bash inutiles sur les plateformes cloud et les commandes de lecture."
+          }
+        },
+        {
+          "text": "Fixed `/permissions` sometimes showing none of a project's saved rules in an open session",
+          "cleanText": "Fixed `/permissions` sometimes showing none of a project's saved rules in an open session",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "mineur",
+            "resume": "Correction de l'affichage des règles de permission enregistrées dans la commande /permissions."
+          }
+        },
+        {
+          "text": "Fixed Claude asking you to approve entering a worktree, then failing with \"Cannot enter an existing worktree\", in sessions that started outside a git repository",
+          "cleanText": "Fixed Claude asking you to approve entering a worktree, then failing with \"Cannot enter an existing worktree\", in sessions that started outside a git repository",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction d'un échec lors de l'accès à un worktree dans les sessions démarrées hors d'un dépôt git."
+          }
+        },
+        {
+          "text": "Fixed some healthy worktrees being refused, with advice to remove their `.git` entry, when `git` was briefly slow to answer, as on a busy Windows machine",
+          "cleanText": "Fixed some healthy worktrees being refused, with advice to remove their `.git` entry, when `git` was briefly slow to answer, as on a busy Windows machine",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction du refus injustifié de certains worktree sains sur les machines Windows lentes."
+          }
+        },
+        {
+          "text": "Fixed `grep` in the Bash tool hiding lines or keeping blank ones with filters such as `grep -vE '(^#|^\\s*$)'`",
+          "cleanText": "Fixed `grep` in the Bash tool hiding lines or keeping blank ones with filters such as `grep -vE '(^#|^\\s*$)'`",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction du comportement de grep dans l'outil Bash qui masquait ou gardait des lignes incorrectement."
+          }
+        },
+        {
+          "text": "Fixed `module`, `ml` and `spack` not being found in Bash commands on accounts that have no `~/.bashrc` or `~/.zshrc`",
+          "cleanText": "Fixed `module`, `ml` and `spack` not being found in Bash commands on accounts that have no `~/.bashrc` or `~/.zshrc`",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction de l'indisponibilité de certains modules (spack, ml) dans Bash sans fichiers de config utilisateur."
+          }
+        },
+        {
+          "text": "Fixed `fnm use` having no effect in Claude Desktop's Code tab on Macs with fnm set up in `~/.zshrc`",
+          "cleanText": "Fixed `fnm use` having no effect in Claude Desktop's Code tab on Macs with fnm set up in `~/.zshrc`",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de l'inefficacité de la commande fnm use dans l'onglet Code de Claude Desktop sur Mac."
+          }
+        },
+        {
+          "text": "Fixed Claude not being told that a command's long output was cut when it couldn't be saved, or that Grep and Glob results are partial when a message sent with \"Send now\" stopped the search",
+          "cleanText": "Fixed Claude not being told that a command's long output was cut when it couldn't be saved, or that Grep and Glob results are partial when a message sent with \"Send now\" stopped the search",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Claude est désormais informé quand les sorties de commandes ou les résultats de recherche sont tronqués."
+          }
+        },
+        {
+          "text": "Fixed sandboxed commands sometimes failing to start on Linux when several sessions run at once, and continuing to run on macOS after Claude Code was killed or crashed",
+          "cleanText": "Fixed sandboxed commands sometimes failing to start on Linux when several sessions run at once, and continuing to run on macOS after Claude Code was killed or crashed",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "Performance & Reliability",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Correction des problèmes de lancement de commandes sandboxées sur Linux et de processus persistants sur macOS."
+          }
+        },
+        {
+          "text": "Fixed a cause of unexpected logouts: an idle session renewing its login while a sleeping laptop was briefly awake",
+          "cleanText": "Fixed a cause of unexpected logouts: an idle session renewing its login while a sleeping laptop was briefly awake",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "mineur",
+            "resume": "Correction des déconnexions inattendues lors de la réactivation d'un ordinateur portable en veille."
+          }
+        },
+        {
+          "text": "Fixed every prompt failing with a 401 once the sign-in expired, when a leftover `.oauth_refresh.lock` folder had a file in it",
+          "cleanText": "Fixed every prompt failing with a 401 once the sign-in expired, when a leftover `.oauth_refresh.lock` folder had a file in it",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "mineur",
+            "resume": "Correction des erreurs d'authentification 401 causées par un fichier de verrouillage OAuth résiduel."
+          }
+        },
+        {
+          "text": "Fixed your subscription plan not being saved after a brief server or network error during sign-in, which could make Sonnet the default model",
+          "cleanText": "Fixed your subscription plan not being saved after a brief server or network error during sign-in, which could make Sonnet the default model",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Correction de la perte du plan d'abonnement lors de l'authentification suite à une erreur réseau."
+          }
+        },
+        {
+          "text": "Fixed `/usage` Stats showing token totals two to three times too high: each response now counts once, so your totals drop; saved ones are corrected for days whose transcripts are still on disk",
+          "cleanText": "Fixed `/usage` Stats showing token totals two to three times too high: each response now counts once, so your totals drop; saved ones are corrected for days whose transcripts are still on disk",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Correction de la surévaluation des jetons consommés dans les statistiques /usage."
+          }
+        },
+        {
+          "text": "Fixed `/usage` Stats leaving out Workflow agents and the start of sessions whose transcript is over 100 MB",
+          "cleanText": "Fixed `/usage` Stats leaving out Workflow agents and the start of sessions whose transcript is over 100 MB",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de l'omission des agents Workflow et des sessions volumineuses dans les stats /usage."
+          }
+        },
+        {
+          "text": "Fixed `/feedback` saving a file instead of sending your report, and the session survey not showing in VS Code, on a Console sign-in without an API key",
+          "cleanText": "Fixed `/feedback` saving a file instead of sending your report, and the session survey not showing in VS Code, on a Console sign-in without an API key",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de l'envoi des rapports /feedback et de l'affichage des sondages dans VS Code."
+          }
+        },
+        {
+          "text": "Fixed Macs failing to connect with `NODE_OPTIONS=--use-system-ca`: on every OS it now keeps the built-in certificates, unless `CLAUDE_CODE_CERT_STORE=system` is set (anthropics/claude-code#91426)",
+          "cleanText": "Fixed Macs failing to connect with `NODE_OPTIONS=--use-system-ca`: on every OS it now keeps the built-in certificates, unless `CLAUDE_CODE_CERT_STORE=system` is set (anthropics/claude-code#91426)",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Amélioration de la gestion des certificats SSL sur Mac avec des options de configuration spécifiques."
+          }
+        },
+        {
+          "text": "Fixed push notification switches in `/config` overwriting each other's value across devices, and not saving after the sign-in expired; a failed save now shows a warning",
+          "cleanText": "Fixed push notification switches in `/config` overwriting each other's value across devices, and not saving after the sign-in expired; a failed save now shows a warning",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "mineur",
+            "resume": "Correction de la synchronisation et de la sauvegarde des réglages de notifications push."
+          }
+        },
+        {
+          "text": "Fixed a queued message taking the lines you had selected in your IDE for your next message",
+          "cleanText": "Fixed a queued message taking the lines you had selected in your IDE for your next message",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction d'un bug où un message en attente récupérait la sélection de texte de l'IDE."
+          }
+        },
+        {
+          "text": "Fixed CLAUDE.md imports that go through a link to a file outside the project being left out without asking (anthropics/claude-code#113267)",
+          "cleanText": "Fixed CLAUDE.md imports that go through a link to a file outside the project being left out without asking (anthropics/claude-code#113267)",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "notable",
+            "resume": "Correction de l'exclusion silencieuse des imports CLAUDE.md pointant vers l'extérieur du projet."
+          }
+        },
+        {
+          "text": "Fixed background command and monitor output staying in the temp folder after a normal exit with `--no-session-persistence` or `CLAUDE_CODE_SKIP_PROMPT_HISTORY`; background sessions keep theirs",
+          "cleanText": "Fixed background command and monitor output staying in the temp folder after a normal exit with `--no-session-persistence` or `CLAUDE_CODE_SKIP_PROMPT_HISTORY`; background sessions keep theirs",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Nettoyage automatique des fichiers temporaires de sortie des commandes en arrière-plan."
+          }
+        },
+        {
+          "text": "Fixed the end of a long prompt being cut off below the task list in fullscreen mode",
+          "cleanText": "Fixed the end of a long prompt being cut off below the task list in fullscreen mode",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction du texte coupé en bas de l'écran lors de l'utilisation du mode plein écran."
+          }
+        },
+        {
+          "text": "Fixed Claude Desktop's Code tab asking for permission to read a file that you attached while Claude was working",
+          "cleanText": "Fixed Claude Desktop's Code tab asking for permission to read a file that you attached while Claude was working",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "mineur",
+            "resume": "Suppression des demandes de permission redondantes pour les fichiers déjà joints dans Claude Desktop."
+          }
+        },
+        {
+          "text": "Fixed Claude Desktop's Code tab showing no diff for files that a shell command edited when a `PostToolUse` hook runs for Bash, and sometimes ignoring a project's `alwaysThinkingEnabled` setting",
+          "cleanText": "Fixed Claude Desktop's Code tab showing no diff for files that a shell command edited when a `PostToolUse` hook runs for Bash, and sometimes ignoring a project's `alwaysThinkingEnabled` setting",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence",
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Correction de l'affichage des diffs et du respect des réglages de réflexion dans Claude Desktop."
+          }
+        },
+        {
+          "text": "Fixed model switching failing, and auto mode blocking a command, in Claude Desktop after a third-party provider's token expired",
+          "cleanText": "Fixed model switching failing, and auto mode blocking a command, in Claude Desktop after a third-party provider's token expired",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "mineur",
+            "resume": "Correction du changement de modèle et du mode auto après l'expiration d'un jeton tiers sur Claude Desktop."
+          }
+        },
+        {
+          "text": "Linux: Fixed some copied text, such as certificates and Perl code, not pasting in other apps on Wayland when `wl-copy` is installed",
+          "cleanText": "Linux: Fixed some copied text, such as certificates and Perl code, not pasting in other apps on Wayland when `wl-copy` is installed",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction du copier-coller de certains textes (certificats, code Perl) sous Linux Wayland avec wl-copy."
+          }
+        },
+        {
+          "text": "Remote Control: Fixed a failed start deleting a returning session's worktree and unpushed commits. Folders from a `WorktreeCreate` hook stay too; if that hook then fails, back up and remove the folder",
+          "cleanText": "Remote Control: Fixed a failed start deleting a returning session's worktree and unpushed commits. Folders from a `WorktreeCreate` hook stay too; if that hook then fails, back up and remove the folder",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Plugins & Skills"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Amélioration de la gestion des sessions distantes pour éviter la perte de travail et de commits non poussés."
+          }
+        },
+        {
+          "text": "Remote Control: Fixed files sent from sessions served by `claude remote-control` not opening in the Claude mobile apps",
+          "cleanText": "Remote Control: Fixed files sent from sessions served by `claude remote-control` not opening in the Claude mobile apps",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "IDE & Cloud Ubiquity"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Correction de l'ouverture des fichiers envoyés via le contrôle distant dans les applications mobiles Claude."
+          }
+        },
+        {
+          "text": "Remote Control: Fixed sessions looking idle in the Claude apps after an API error or usage limit, or appearing to keep working after Claude Code couldn't load your organization's required settings",
+          "cleanText": "Remote Control: Fixed sessions looking idle in the Claude apps after an API error or usage limit, or appearing to keep working after Claude Code couldn't load your organization's required settings",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "Correction de l'affichage erroné de l'état des sessions (inactif ou en cours) après une erreur API."
+          }
+        },
+        {
+          "text": "Remote Control: Fixed faults under `ALL_PROXY` alone: a bare domain in `NO_PROXY` not covering its requests, slow quitting behind a silent proxy, and a stray `%` in a proxy login stopping start-up",
+          "cleanText": "Remote Control: Fixed faults under `ALL_PROXY` alone: a bare domain in `NO_PROXY` not covering its requests, slow quitting behind a silent proxy, and a stray `%` in a proxy login stopping start-up",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Correction des problèmes de configuration et de lenteur liés à l'utilisation de proxys (ALL_PROXY/NO_PROXY)."
+          }
+        },
+        {
+          "text": "Windows: Fixed long commands being refused or failing to start: Bash over about 30,000 characters, such as one that writes a long file, and PowerShell over about 32,000",
+          "cleanText": "Windows: Fixed long commands being refused or failing to start: Bash over about 30,000 characters, such as one that writes a long file, and PowerShell over about 32,000",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Correction de l'échec des commandes très longues sur Windows (Bash et PowerShell)."
+          }
+        },
+        {
+          "text": "Windows: Fixed \"EMFILE: too many open files\" errors in auto mode in repositories with hundreds of git worktrees (regression in 2.1.348)",
+          "cleanText": "Windows: Fixed \"EMFILE: too many open files\" errors in auto mode in repositories with hundreds of git worktrees (regression in 2.1.348)",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Correction d'une erreur de limite de fichiers ouverts en mode auto sur les gros dépôts Git sous Windows."
+          }
+        },
+        {
+          "text": "Windows: Fixed some Grep and Glob searches, mostly in subagents, failing with \"Refusing to search\" when a relative `Read` deny rule is set",
+          "cleanText": "Windows: Fixed some Grep and Glob searches, mostly in subagents, failing with \"Refusing to search\" when a relative `Read` deny rule is set",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Correction des échecs de recherche (Grep/Glob) sous Windows lors de l'utilisation de règles de lecture relatives."
+          }
+        },
+        {
+          "text": "Windows: Fixed Claude's reply briefly disappearing or showing late when a background task or queued prompt started the next turn",
+          "cleanText": "Windows: Fixed Claude's reply briefly disappearing or showing late when a background task or queued prompt started the next turn",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction d'un bug d'affichage où la réponse de Claude disparaissait brièvement sous Windows."
+          }
+        },
+        {
+          "text": "Windows: Fixed `/desktop` and `claude --desktop` saying that Claude Desktop isn't installed on PCs where company policy blocks registry tools",
+          "cleanText": "Windows: Fixed `/desktop` and `claude --desktop` saying that Claude Desktop isn't installed on PCs where company policy blocks registry tools",
+          "scope": "Core CLI",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de la détection de Claude Desktop sur Windows lorsque les politiques d'entreprise bloquent le registre."
+          }
+        },
+        {
+          "text": "Reverted letting `SubagentStop` hooks block structured output or read it in `last_assistant_message` (added in 2.1.353); use a `PreToolUse` hook on `StructuredOutput`",
+          "cleanText": "Reverted letting `SubagentStop` hooks block structured output or read it in `last_assistant_message` (added in 2.1.353); use a `PreToolUse` hook on `StructuredOutput`",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Plugins & Skills"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "notable",
+            "resume": "Retour à l'ancien comportement des hooks pour éviter de bloquer les sorties structurées."
+          }
+        },
+        {
+          "text": "Improved `/goal`: it takes up to 8,000 characters, up from 4,000, Claude stops sooner once the goal is met, and it says when only a limit such as \"or stop after 20 turns\" ended the goal",
+          "cleanText": "Improved `/goal`: it takes up to 8,000 characters, up from 4,000, Claude stops sooner once the goal is met, and it says when only a limit such as \"or stop after 20 turns\" ended the goal",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Amélioration de la commande /goal : capacité accrue et meilleure gestion de l'arrêt des tâches."
+          }
+        },
+        {
+          "text": "Improved subagents after you decline one of their tool calls: they're less likely to look for another way to do it",
+          "cleanText": "Improved subagents after you decline one of their tool calls: they're less likely to look for another way to do it",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "Multi-Agent & Workflows"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Amélioration de la pertinence des sous-agents après le refus d'un appel d'outil."
+          }
+        },
+        {
+          "text": "Improved subagents resumed after your plan's usage limit: they're now told that files may have changed, so they're less likely to overwrite edits you made during the wait",
+          "cleanText": "Improved subagents resumed after your plan's usage limit: they're now told that files may have changed, so they're less likely to overwrite edits you made during the wait",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Performance & Reliability"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Les sous-agents reprennent mieux le travail après une limite d'usage en tenant compte des changements de fichiers."
+          }
+        },
+        {
+          "text": "Improved sandbox permission prompts in fullscreen mode: you can now click a choice to answer, as well as press its keys",
+          "cleanText": "Improved sandbox permission prompts in fullscreen mode: you can now click a choice to answer, as well as press its keys",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Amélioration de l'interaction avec les demandes de permission de sandbox en mode plein écran."
+          }
+        },
+        {
+          "text": "Improved `/doctor prompt-audit` to check saved memories and find writing-style rules, such as \"sacrifice grammar\", that make Claude's writing worse",
+          "cleanText": "Improved `/doctor prompt-audit` to check saved memories and find writing-style rules, such as \"sacrifice grammar\", that make Claude's writing worse",
+          "scope": "Core CLI",
+          "actionType": "Improved",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "hooks_config",
+            "impact": "notable",
+            "resume": "Amélioration de l'audit des prompts pour détecter les règles de style qui dégradent la qualité d'écriture."
+          }
+        },
+        {
+          "text": "Updated the `/claude-api` skill for Opus 5.6 and Sonnet 5.6, with migration and prompting guidance, and to offer a one-line install of the `ant` CLI on Linux, WSL and macOS",
+          "cleanText": "Updated the `/claude-api` skill for Opus 5.6 and Sonnet 5.6, with migration and prompting guidance, and to offer a one-line install of the `ant` CLI on Linux, WSL and macOS",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "Models & Intelligence",
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Mise à jour de la compétence API pour les modèles 5.6 et aide à l'installation de l'outil ant."
+          }
+        },
+        {
+          "text": "On Amazon Bedrock, a full model ID such as `claude-opus-5-6` can go to the `global.` profile if your region has none; to stay in your region, map it to a regional profile in `modelOverrides`",
+          "cleanText": "On Amazon Bedrock, a full model ID such as `claude-opus-5-6` can go to the `global.` profile if your region has none; to stay in your region, map it to a regional profile in `modelOverrides`",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "Précision sur la gestion des profils régionaux pour Amazon Bedrock lors de l'utilisation de modèles spécifiques."
+          }
+        },
+        {
+          "text": "Changed Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed) and Amazon Bedrock (Mantle) to switch to an older Opus or Sonnet when your account lacks the new one",
+          "cleanText": "Changed Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed) and Amazon Bedrock (Mantle) to switch to an older Opus or Sonnet when your account lacks the new one",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence",
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Basculement automatique vers un modèle plus ancien si le nouveau n'est pas disponible sur votre compte Cloud."
+          }
+        },
+        {
+          "text": "Changed `enforceAvailableModels` to keep the previous default model when the list allows it but not the new one, instead of taking the first entry",
+          "cleanText": "Changed `enforceAvailableModels` to keep the previous default model when the list allows it but not the new one, instead of taking the first entry",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "Changement de la logique de sélection du modèle par défaut pour privilégier la stabilité."
+          }
+        },
+        {
+          "text": "Changed skills and commands with `model: opus`, `sonnet` or `haiku` on Amazon Bedrock, Google Cloud's Agent Platform and Microsoft Foundry to use the session's version of that family",
+          "cleanText": "Changed skills and commands with `model: opus`, `sonnet` or `haiku` on Amazon Bedrock, Google Cloud's Agent Platform and Microsoft Foundry to use the session's version of that family",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence",
+            "Security & Governance",
+            "Plugins & Skills"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Utilisation de la version de la famille de modèles de la session sur Bedrock et Google Cloud."
+          }
+        },
+        {
+          "text": "Changed the 5.6 models on Google Cloud's Agent Platform to use the region set for 5.5 (5.5 stays if it lacks them), unless `VERTEX_REGION_CLAUDE_5_6_OPUS` or `VERTEX_REGION_CLAUDE_5_6_SONNET` is set",
+          "cleanText": "Changed the 5.6 models on Google Cloud's Agent Platform to use the region set for 5.5 (5.5 stays if it lacks them), unless `VERTEX_REGION_CLAUDE_5_6_OPUS` or `VERTEX_REGION_CLAUDE_5_6_SONNET` is set",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "Gestion de la région pour les modèles 5.6 sur Google Cloud Agent Platform."
+          }
+        },
+        {
+          "text": "Changed `/fast` in the terminal on Google Cloud's Agent Platform to switch to Opus 5.6 where it can run fast",
+          "cleanText": "Changed `/fast` in the terminal on Google Cloud's Agent Platform to switch to Opus 5.6 where it can run fast",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "La commande /fast sur Google Cloud utilise désormais Opus 5.6 pour plus de rapidité."
+          }
+        },
+        {
+          "text": "Changed `\"fastMode\": true` in `--settings`, which Opus 5.5 ignored on Google Cloud's Agent Platform, to run Opus 5.6 fast there at double the price (`global`, `us` and `eu` regions; no notice in `-p`)",
+          "cleanText": "Changed `\"fastMode\": true` in `--settings`, which Opus 5.5 ignored on Google Cloud's Agent Platform, to run Opus 5.6 fast there at double the price (`global`, `us` and `eu` regions; no notice in `-p`)",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Activation du mode rapide pour Opus 5.6 sur Google Cloud (attention : doublement du coût)."
+          }
+        },
+        {
+          "text": "Changed (breaking) `sonnet`: Sonnet 5.6 gives an error if `CLAUDE_CODE_EXTRA_BODY` sets thinking to `disabled` or `between_tools`; drop that setting, or pin Sonnet 5.5, which accepts `between_tools`",
+          "cleanText": "Changed (breaking) `sonnet`: Sonnet 5.6 gives an error if `CLAUDE_CODE_EXTRA_BODY` sets thinking to `disabled` or `between_tools`; drop that setting, or pin Sonnet 5.5, which accepts `between_tools`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "majeur",
+            "resume": "Sonnet 5.6 n'accepte plus le paramètre de réflexion désactivé ou entre les outils via CLAUDE_CODE_EXTRA_BODY."
+          }
+        },
+        {
+          "text": "Changed MCP sign-ins that Claude starts to finish from your browser again, without the second question in Claude Code that 2.1.353 added",
+          "cleanText": "Changed MCP sign-ins that Claude starts to finish from your browser again, without the second question in Claude Code that 2.1.353 added",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "MCP & Tools"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "mineur",
+            "resume": "La connexion aux serveurs MCP via le navigateur est simplifiée en supprimant une étape de confirmation."
+          }
+        },
+        {
+          "text": "Changed `mcp_tool` hooks to retry, so they may run twice, instead of blocking when their server restarts or its connection keeps dropping; set `\"onFailure\": \"block\"` to block if the retry fails",
+          "cleanText": "Changed `mcp_tool` hooks to retry, so they may run twice, instead of blocking when their server restarts or its connection keeps dropping; set `\"onFailure\": \"block\"` to block if the retry fails",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "MCP & Tools",
+            "Plugins & Skills",
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "notable",
+            "resume": "Les hooks d'outils MCP tentent désormais de se reconnecter automatiquement au lieu de bloquer en cas d'erreur."
+          }
+        },
+        {
+          "text": "Changed managed `PostToolUse` hooks: a failed tool call now stays an error when they rewrite its output, so they can't turn it into a success",
+          "cleanText": "Changed managed `PostToolUse` hooks: a failed tool call now stays an error when they rewrite its output, so they can't turn it into a success",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Un échec d'appel d'outil reste désormais marqué comme erreur, même après réécriture par un hook."
+          }
+        },
+        {
+          "text": "Changed Bedrock requests with betas off or after a failed stream to wait up to 15 minutes and retry less, unless `CLAUDE_CODE_RETRY_WATCHDOG` is set; `CLAUDE_STREAM_IDLE_TIMEOUT_MS=300000` undoes it",
+          "cleanText": "Changed Bedrock requests with betas off or after a failed stream to wait up to 15 minutes and retry less, unless `CLAUDE_CODE_RETRY_WATCHDOG` is set; `CLAUDE_STREAM_IDLE_TIMEOUT_MS=300000` undoes it",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Security & Governance",
+            "Performance & Reliability"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Amélioration de la gestion des tentatives et de l'attente lors des requêtes Bedrock instables."
+          }
+        },
+        {
+          "text": "Changed plugins installed from npm to need npm 7 or later; a wrapper around `npm` has to pass on `NODE_OPTIONS` and stay in the same folder",
+          "cleanText": "Changed plugins installed from npm to need npm 7 or later; a wrapper around `npm` has to pass on `NODE_OPTIONS` and stay in the same folder",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Plugins & Skills"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "mineur",
+            "resume": "Les plugins installés via npm nécessitent désormais la version 7 ou supérieure."
+          }
+        },
+        {
+          "text": "Changed `forceLoginOrgUUID`: with `forceRemoteSettingsRefresh`, some sessions with a login from another organization no longer start; run `claude auth logout`, then `claude auth login`",
+          "cleanText": "Changed `forceLoginOrgUUID`: with `forceRemoteSettingsRefresh`, some sessions with a login from another organization no longer start; run `claude auth logout`, then `claude auth login`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Correction des problèmes de session lors du changement d'organisation via une reconnexion complète."
+          }
+        },
+        {
+          "text": "Changed `/rewind` to keep the current permission mode when you pick a prompt from before a resume or `/branch`; a plan mode prompt still turns plan mode on (anthropics/claude-code#104342)",
+          "cleanText": "Changed `/rewind` to keep the current permission mode when you pick a prompt from before a resume or `/branch`; a plan mode prompt still turns plan mode on (anthropics/claude-code#104342)",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Security & Governance",
+            "Performance & Reliability",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "La commande /rewind conserve désormais votre mode de permission actuel lors d'une reprise."
+          }
+        },
+        {
+          "text": "Changed @-mentions to leave out some symlinks that lead outside the project; to attach one, add a `Read` allow rule for the file that it leads to",
+          "cleanText": "Changed @-mentions to leave out some symlinks that lead outside the project; to attach one, add a `Read` allow rule for the file that it leads to",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Les mentions @ excluent désormais les liens symboliques hors du projet pour plus de sécurité."
+          }
+        },
+        {
+          "text": "Changed status summaries and `--bg` names to send an `inference_geo` set in `CLAUDE_CODE_EXTRA_BODY`, using the session's model if the small model (`ANTHROPIC_DEFAULT_HAIKU_MODEL`) is Haiku 4.5",
+          "cleanText": "Changed status summaries and `--bg` names to send an `inference_geo` set in `CLAUDE_CODE_EXTRA_BODY`, using the session's model if the small model (`ANTHROPIC_DEFAULT_HAIKU_MODEL`) is Haiku 4.5",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Multi-Agent & Workflows",
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "Envoi de la géolocalisation d'inférence dans les résumés de statut et les noms de mode arrière-plan."
+          }
+        },
+        {
+          "text": "Changed detailed beta tracing so that `OTEL_LOG_ASSISTANT_RESPONSES=0` also leaves `response.model_output` off request spans; unset it or set it to `1` to keep the attribute",
+          "cleanText": "Changed detailed beta tracing so that `OTEL_LOG_ASSISTANT_RESPONSES=0` also leaves `response.model_output` off request spans; unset it or set it to `1` to keep the attribute",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Ajustement du traçage bêta pour mieux contrôler l'inclusion des sorties de modèle dans les logs."
+          }
+        },
+        {
+          "text": "Changed most animations to hold still on Linux when GNOME is set to reduce motion. To bring them back, turn off \"Reduce motion\" in `/config`",
+          "cleanText": "Changed most animations to hold still on Linux when GNOME is set to reduce motion. To bring them back, turn off \"Reduce motion\" in `/config`",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Les animations s'arrêtent automatiquement sur Linux si l'option 'Réduire le mouvement' est activée."
+          }
+        },
+        {
+          "text": "Changed cloud and Remote Control sessions to skip a connector with a reserved name, such as `workspace`, when the connector list updates, as they do at startup. Rename the connector to use it",
+          "cleanText": "Changed cloud and Remote Control sessions to skip a connector with a reserved name, such as `workspace`, when the connector list updates, as they do at startup. Rename the connector to use it",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Performance & Reliability"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "mcp",
+            "impact": "mineur",
+            "resume": "Évite les conflits de noms en ignorant les connecteurs réservés comme 'workspace' au démarrage."
+          }
+        },
+        {
+          "text": "Windows: Changed project agents, commands and `.mcp.json` files that link to a network share to load once the folder is trusted",
+          "cleanText": "Windows: Changed project agents, commands and `.mcp.json` files that link to a network share to load once the folder is trusted",
+          "scope": "Core CLI",
+          "actionType": "Changed",
+          "tags": [
+            "MCP & Tools",
+            "Multi-Agent & Workflows",
+            "Security & Governance"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Sur Windows, les agents et fichiers MCP sur partage réseau sont chargés dès la confiance du dossier."
+          }
+        },
+        {
+          "text": "Removed the \"Sandbox blocked\" line above the input: blocked sites show under the command that was blocked, and the notice that a background command ended gives their number",
+          "cleanText": "Removed the \"Sandbox blocked\" line above the input: blocked sites show under the command that was blocked, and the notice that a background command ended gives their number",
+          "scope": "Core CLI",
+          "actionType": "Removed",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Simplification de l'affichage des blocages de sites pour épurer l'interface de saisie."
+          }
+        },
+        {
+          "text": "Self-hosted runner: Fixed `git status`, `git diff` and other git reads failing without workspace trust on a split index, unless `index.sparse` is in use too (regression in 2.1.353)",
+          "cleanText": "Self-hosted runner: Fixed `git status`, `git diff` and other git reads failing without workspace trust on a split index, unless `index.sparse` is in use too (regression in 2.1.353)",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "autre",
+            "impact": "mineur",
+            "resume": "Correction des erreurs Git sur les runners auto-hébergés sans confiance de l'espace de travail."
+          }
+        },
+        {
+          "text": "Self-hosted runner: Fixed start-up reporting `found <none>`, as if git were missing, when `git --version` fails or hangs, for example on a malformed git config file",
+          "cleanText": "Self-hosted runner: Fixed start-up reporting `found <none>`, as if git were missing, when `git --version` fails or hangs, for example on a malformed git config file",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "autre",
+            "impact": "mineur",
+            "resume": "Correction du rapport de démarrage Git sur les runners auto-hébergés en cas de config corrompue."
+          }
+        },
+        {
+          "text": "Self-hosted runner: Changed the error for a refused repository setting to name the file and the entry. Update alerts that match the old text: look for `[runner:session] repo-committed`",
+          "cleanText": "Self-hosted runner: Changed the error for a refused repository setting to name the file and the entry. Update alerts that match the old text: look for `[runner:session] repo-committed`",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "autre",
+            "impact": "mineur",
+            "resume": "Les erreurs de dépôt refusé sont désormais plus précises sur le fichier et l'entrée concernés."
+          }
+        },
+        {
+          "text": "Self-hosted runner: Changed the default Opus and Sonnet; without access or quota, sessions can fail, hang or switch model. Set both `ANTHROPIC_DEFAULT_OPUS_MODEL` and `ANTHROPIC_DEFAULT_SONNET_MODEL`",
+          "cleanText": "Self-hosted runner: Changed the default Opus and Sonnet; without access or quota, sessions can fail, hang or switch model. Set both `ANTHROPIC_DEFAULT_OPUS_MODEL` and `ANTHROPIC_DEFAULT_SONNET_MODEL`",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Changement des modèles Opus et Sonnet par défaut pour les runners auto-hébergés."
+          }
+        },
+        {
+          "text": "Self-hosted runner: Those two variables don't cover a session sent `claude-opus-5-6` by name. If your gateway lacks it, add it, or set `\"fallbackModel\": [\"claude-opus-5-5\"]` in the runner's settings",
+          "cleanText": "Self-hosted runner: Those two variables don't cover a session sent `claude-opus-5-6` by name. If your gateway lacks it, add it, or set `\"fallbackModel\": [\"claude-opus-5-5\"]` in the runner's settings",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "Models & Intelligence"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "notable",
+            "resume": "Possibilité de définir un modèle de secours pour éviter les échecs sur les runners auto-hébergés."
+          }
+        },
+        {
+          "text": "[VSCode] Added optional system notifications to the new look for when Claude needs you while you're in another window (turn on `claudeCode.systemNotifications`)",
+          "cleanText": "Added optional system notifications to the new look for when Claude needs you while you're in another window (turn on `claudeCode.systemNotifications`)",
+          "scope": "VSCode",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "[VSCode] Ajout de notifications système optionnelles pour signaler quand Claude a besoin de vous."
+          }
+        },
+        {
+          "text": "[VSCode] Added a dismissible warning when `DISABLE_PROMPT_CACHING` or a per-model variable such as `DISABLE_PROMPT_CACHING_OPUS` turns prompt caching off",
+          "cleanText": "Added a dismissible warning when `DISABLE_PROMPT_CACHING` or a per-model variable such as `DISABLE_PROMPT_CACHING_OPUS` turns prompt caching off",
+          "scope": "VSCode",
+          "actionType": "Added",
+          "tags": [
+            "Models & Intelligence",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "modeles",
+            "impact": "mineur",
+            "resume": "[VSCode] Ajout d'un avertissement si le cache des prompts est désactivé."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed number keys not answering permission prompts from the message box: type the number, then press Enter to confirm (anthropics/claude-code#117825, anthropics/claude-code#118211)",
+          "cleanText": "Fixed number keys not answering permission prompts from the message box: type the number, then press Enter to confirm (anthropics/claude-code#117825, anthropics/claude-code#118211)",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "[VSCode] Correction de la validation des touches numériques pour les demandes de permission."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed a case where saving a terminal diff to accept it lost Claude's edit or unsaved text you had typed in the file",
+          "cleanText": "Fixed a case where saving a terminal diff to accept it lost Claude's edit or unsaved text you had typed in the file",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "[VSCode] Correction d'une perte de texte lors de l'acceptation d'un diff dans le terminal."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed an unsent prompt in the side bar sometimes being lost when VS Code crashes or is closed and reopened",
+          "cleanText": "Fixed an unsent prompt in the side bar sometimes being lost when VS Code crashes or is closed and reopened",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "IDE & Cloud Ubiquity",
+            "Performance & Reliability",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "[VSCode] Correction de la perte de prompts non envoyés lors d'un crash de l'éditeur."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed Claude finishing a rewound prompt, or redoing a rewound edit when a background task ended, in the original session that you had rewound from",
+          "cleanText": "Fixed Claude finishing a rewound prompt, or redoing a rewound edit when a background task ended, in the original session that you had rewound from",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "mineur",
+            "resume": "Correction d'un bug où Claude terminait des actions de réécriture de manière incorrecte après la fin d'une tâche de fond."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed Rewind leaving out prompts from before a compaction after a window reload (see \"Show older messages\" in its list), and rewind or fork just after `/compact` losing skills and `/goal`",
+          "cleanText": "Fixed Rewind leaving out prompts from before a compaction after a window reload (see \"Show older messages\" in its list), and rewind or fork just after `/compact` losing skills and `/goal`",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Plugins & Skills",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction de la perte d'historique et de compétences lors de l'utilisation des fonctions de rewind, fork ou compaction."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed plan mode being lost on a rewind or fork at a session's first prompt, or turning into auto mode when a new session with an unsent message is reloaded or moved to another window",
+          "cleanText": "Fixed plan mode being lost on a rewind or fork at a session's first prompt, or turning into auto mode when a new session with an unsent message is reloaded or moved to another window",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "agents",
+            "impact": "notable",
+            "resume": "Correction des problèmes de perte du mode plan ou bascule involontaire en mode auto lors de rechargements de session."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed the chat jumping to the end when you answer a permission prompt or question after scrolling up, and the new look scrolling away from what you read when a command finished",
+          "cleanText": "Fixed the chat jumping to the end when you answer a permission prompt or question after scrolling up, and the new look scrolling away from what you read when a command finished",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "Security & Governance",
+            "Terminal & UX"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction des sauts de défilement intempestifs dans le chat lors de l'apparition de questions ou de commandes."
+          }
+        },
+        {
+          "text": "[VSCode] Fixed the panel giving no sign that a failed request is waiting to be retried when the new look is off",
+          "cleanText": "Fixed the panel giving no sign that a failed request is waiting to be retried when the new look is off",
+          "scope": "VSCode",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Correction de l'absence d'indicateur visuel pour les requêtes échouées en attente de nouvel essai."
+          }
+        },
+        {
+          "text": "[VSCode] Improved the sandbox question under a blocked command: text typed while it has focus goes to the message box, and isn't lost when the question closes",
+          "cleanText": "Improved the sandbox question under a blocked command: text typed while it has focus goes to the message box, and isn't lost when the question closes",
+          "scope": "VSCode",
+          "actionType": "Improved",
+          "tags": [
+            "Security & Governance"
+          ],
+          "impact": "High",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Amélioration de la gestion du texte saisi lors de l'apparition d'une question sur la sandbox pour éviter les pertes."
+          }
+        },
+        {
+          "text": "[VSCode] Changed Session history in an editor tab to open the picked session in a new tab while Claude is working, so closing that tab no longer stops the work",
+          "cleanText": "Changed Session history in an editor tab to open the picked session in a new tab while Claude is working, so closing that tab no longer stops the work",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "notable",
+            "resume": "L'ouverture d'une session depuis l'historique ne coupe plus le travail en cours de Claude."
+          }
+        },
+        {
+          "text": "[VSCode] Changed chat text in the new look to use your theme's text color instead of a stronger one, with bold one step stronger (anthropics/claude-code#118341)",
+          "cleanText": "Changed chat text in the new look to use your theme's text color instead of a stronger one, with bold one step stronger (anthropics/claude-code#118341)",
+          "scope": "VSCode",
+          "actionType": "Changed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "interface",
+            "impact": "mineur",
+            "resume": "Adaptation de la couleur du texte du chat pour mieux respecter le thème visuel de l'utilisateur."
+          }
+        },
+        {
+          "text": "[Remote Control] Fixed some sessions ending for good if you opened them while your computer had been asleep for several hours; they can now continue once it wakes up",
+          "cleanText": "Fixed some sessions ending for good if you opened them while your computer had been asleep for several hours; they can now continue once it wakes up",
+          "scope": "Remote Control",
+          "actionType": "Fixed",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "performance",
+            "impact": "notable",
+            "resume": "Les sessions en contrôle à distance ne se ferment plus systématiquement après une mise en veille prolongée de l'ordinateur."
+          }
+        },
+        {
+          "text": "[Code Review] Added optional monthly spend limits per repository in Code Review admin settings: set a default for each repository, or a limit for just one, so a busy one doesn't use up your budget",
+          "cleanText": "Added optional monthly spend limits per repository in Code Review admin settings: set a default for each repository, or a limit for just one, so a busy one doesn't use up your budget",
+          "scope": "Code Review",
+          "actionType": "Added",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Medium",
+          "version": "2.1.354",
+          "date": "2026-12-21",
+          "ia": {
+            "domaine": "securite",
+            "impact": "notable",
+            "resume": "Possibilité de définir des limites de dépenses mensuelles par dépôt pour mieux contrôler le budget en Code Review."
+          }
+        }
+      ]
+    },
     {
       "version": "2.1.353",
       "date": "December 18, 2026",
