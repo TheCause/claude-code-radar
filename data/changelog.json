@@ -1,15 +1,17 @@
 {
   "metadata": {
-    "lastUpdated": "2026-12-22 07:00:08",
-    "latestVersion": "2.1.355",
-    "latestDate": "December 22, 2026",
-    "totalVersions": 467,
-    "totalItems": 12773,
+    "lastUpdated": "2026-12-23 07:00:08",
+    "latestVersion": "2.1.357",
+    "latestDate": "December 23, 2026",
+    "totalVersions": 469,
+    "totalItems": 12775,
     "highImpactCount": 2634,
-    "lastUpdatedUtc": "2026-12-22T06:00:08Z",
+    "lastUpdatedUtc": "2026-12-23T06:00:08Z",
     "sourceLive": true,
     "analyseIA": {
       "versionsAnalysees": [
+        "2.1.357",
+        "2.1.356",
         "2.1.355",
         "2.1.354",
         "2.1.353",
@@ -81,6 +83,60 @@
     }
   },
   "versions": [
+    {
+      "version": "2.1.357",
+      "date": "December 23, 2026",
+      "isoDate": "2026-12-23",
+      "yearMonth": "2026-12",
+      "yearQuarter": "2026-Q4",
+      "itemCount": 1,
+      "items": [
+        {
+          "text": "Bug fixes and reliability improvements",
+          "cleanText": "Bug fixes and reliability improvements",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.357",
+          "date": "2026-12-23",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Améliorations générales de la fiabilité et corrections de bugs divers."
+          }
+        }
+      ]
+    },
+    {
+      "version": "2.1.356",
+      "date": "December 22, 2026",
+      "isoDate": "2026-12-22",
+      "yearMonth": "2026-12",
+      "yearQuarter": "2026-Q4",
+      "itemCount": 1,
+      "items": [
+        {
+          "text": "Bug fixes and reliability improvements",
+          "cleanText": "Bug fixes and reliability improvements",
+          "scope": "Core CLI",
+          "actionType": "Other",
+          "tags": [
+            "General Core"
+          ],
+          "impact": "Standard",
+          "version": "2.1.356",
+          "date": "2026-12-22",
+          "ia": {
+            "domaine": "performance",
+            "impact": "mineur",
+            "resume": "Améliorations générales de la fiabilité et corrections de bugs divers."
+          }
+        }
+      ]
+    },
     {
       "version": "2.1.355",
       "date": "December 22, 2026",
