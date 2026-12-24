@@ -48200,6 +48200,13 @@
    "impact": "notable",
    "resume": "Possibilité de définir des limites de dépenses mensuelles par dépôt pour mieux contrôler le budget en Code Review.",
    "le": "2026-12-22T06:05:49Z"
+  },
+  "9d55fab1f3a83a90": {
+   "version": "2.1.358",
+   "domaine": "securite",
+   "impact": "notable",
+   "resume": "Sous Windows, le mode auto gère mieux les commandes de suppression Git Bash sans demander de confirmation systématique.",
+   "le": "2026-12-24T06:03:46Z"
   }
  }
 }
